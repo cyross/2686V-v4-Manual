@@ -13,7 +13,7 @@ sidebar:
 | **表記（format）** | `opl` |
 | **版（version）** | `1` |
 | **書き出し・読み込み** | UTILITY の [EX] / [IM] |
-| **音源の説明** | [opl](/2686V_2686VFX/chips/opl/) |
+| **音源の説明** | [opl](/2686V-v4-Manual/chips/opl/) |
 
 ## かたち
 
@@ -40,13 +40,13 @@ sidebar:
 | 鍵 | 中身 |
 | --- | --- |
 | `level` | チャンネルの音量と再生遅延。`level` と `delay` を持ちます |
-| `ssgHwEnv` | [ssgHwEnv](/2686V_2686VFX/reference/file-spec/ssghwenv/) と同じ |
-| `ssgSwEnv256` | [ssgSwEnv256](/2686V_2686VFX/reference/file-spec/ssgswenv256/) と同じ |
-| `quality` | [quality](/2686V_2686VFX/reference/file-spec/quality/) と同じ |
-| `unison` | [unison](/2686V_2686VFX/reference/file-spec/unison/) と同じ |
-| `ampEnv` | [ampEnv](/2686V_2686VFX/reference/file-spec/ampenv/) と同じ |
-| `ssgSwPEnv256` | [ssgSwPEnv256](/2686V_2686VFX/reference/file-spec/ssgswpenv256/) と同じ |
-| `wtMod` | [wtMod](/2686V_2686VFX/reference/file-spec/wtmod/) と同じ |
+| `ssgHwEnv` | [ssgHwEnv](/2686V-v4-Manual/reference/file-spec/ssghwenv/) と同じ |
+| `ssgSwEnv256` | [ssgSwEnv256](/2686V-v4-Manual/reference/file-spec/ssgswenv256/) と同じ |
+| `quality` | [quality](/2686V-v4-Manual/reference/file-spec/quality/) と同じ |
+| `unison` | [unison](/2686V-v4-Manual/reference/file-spec/unison/) と同じ |
+| `ampEnv` | [ampEnv](/2686V-v4-Manual/reference/file-spec/ampenv/) と同じ |
+| `ssgSwPEnv256` | [ssgSwPEnv256](/2686V-v4-Manual/reference/file-spec/ssgswpenv256/) と同じ |
+| `wtMod` | [wtMod](/2686V-v4-Manual/reference/file-spec/wtmod/) と同じ |
 
 ## `ops` の並び
 
@@ -80,10 +80,10 @@ sidebar:
 
 | 鍵 | 中身 |
 | --- | --- |
-| `pitchEnv` | [pitchEnv](/2686V_2686VFX/reference/file-spec/pitchenv/) と同じ |
-| `ssgSwEnv` | 3.6.3 までの 6 段の SSG SW AMP ENV。4.0.0 では書き出さない。読み込むと `ssgSwEnv256` へ写す（[ssgSwEnv](/2686V_2686VFX/reference/file-spec/ssgswenv/)） |
-| `ssgSwEnv256` | [ssgSwEnv256](/2686V_2686VFX/reference/file-spec/ssgswenv256/) と同じ |
-| `ssgSwPEnv256` | [ssgSwPEnv256](/2686V_2686VFX/reference/file-spec/ssgswpenv256/) と同じ |
+| `pitchEnv` | [pitchEnv](/2686V-v4-Manual/reference/file-spec/pitchenv/) と同じ |
+| `ssgSwEnv` | 3.6.3 までの 6 段の SSG SW AMP ENV。4.0.0 では書き出さない。読み込むと `ssgSwEnv256` へ写す（[ssgSwEnv](/2686V-v4-Manual/reference/file-spec/ssgswenv/)） |
+| `ssgSwEnv256` | [ssgSwEnv256](/2686V-v4-Manual/reference/file-spec/ssgswenv256/) と同じ |
+| `ssgSwPEnv256` | [ssgSwPEnv256](/2686V-v4-Manual/reference/file-spec/ssgswpenv256/) と同じ |
 
 :::note
 `ops` の中の**ファイルの場所**（`filePath` / `pcmFile` /
@@ -91,4 +91,4 @@ sidebar:
 絶対パスで書かれていればそのまま使います。
 :::
 
-置き場所は [ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

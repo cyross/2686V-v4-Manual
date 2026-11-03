@@ -15,22 +15,22 @@ has curve editing.**
 
 | Plugin | Channels |
 | --- | --- |
-| [**OPNV**](/2686V_2686VFX/en/plugins/opnv/) | OPNA / OPN |
-| [**OPLV**](/2686V_2686VFX/en/plugins/oplv/) | OPL / OPL3 |
-| [**OPMV**](/2686V_2686VFX/en/plugins/opmv/) | OPM |
-| [**WTV**](/2686V_2686VFX/en/plugins/wtv/) | WT / WT2 / WT+ |
-| [**PCMV**](/2686V_2686VFX/en/plugins/pcmv/) | RHYTHM (8 pads) / ADPCM |
-| [**PULSEV**](/2686V_2686VFX/en/plugins/pulsev/) | SSG / BEEP |
+| [**OPNV**](/2686V-v4-Manual/en/plugins/opnv/) | OPNA / OPN |
+| [**OPLV**](/2686V-v4-Manual/en/plugins/oplv/) | OPL / OPL3 |
+| [**OPMV**](/2686V-v4-Manual/en/plugins/opmv/) | OPM |
+| [**WTV**](/2686V-v4-Manual/en/plugins/wtv/) | WT / WT2 / WT+ |
+| [**PCMV**](/2686V-v4-Manual/en/plugins/pcmv/) | RHYTHM (8 pads) / ADPCM |
+| [**PULSEV**](/2686V-v4-Manual/en/plugins/pulsev/) | SSG / BEEP |
 
 Carrying fewer channels means **a lighter load when you run several at once** —
 which is the point, if stacking copies of 2686V has felt heavy.
 
 The screens and the way you work are unchanged. Only the preset extension and
 folder differ per plugin
-([File formats and locations](/2686V_2686VFX/en/files/format/)). Parameter files
+([File formats and locations](/2686V-v4-Manual/en/files/format/)). Parameter files
 still **read across plugins**, so patches built in 2686V carry straight over.
 
-[Choosing a plugin](/2686V_2686VFX/en/plugins/compare/) lays out which to reach
+[Choosing a plugin](/2686V-v4-Manual/en/plugins/compare/) lays out which to reach
 for.
 
 ## New modulation
@@ -38,7 +38,7 @@ for.
 ### SSG HW PITCH ENV
 
 It drives pitch with the **same shapes** as
-[SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-amp-env). The hardware
+[SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-amp-env). The hardware
 envelope on the real chip only touched level, but pointing the same shape at
 pitch gives repeating arpeggios and trills.
 
@@ -49,13 +49,13 @@ pitch gives repeating arpeggios and trills.
 - Available on every channel (FM included), every operator and every RHYTHM pad
 - Reads and writes its own file (`.ssgHwPEnv`)
 
-See [SSG HW PITCH ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-pitch-env) for the
+See [SSG HW PITCH ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-pitch-env) for the
 details.
 
 ### WT AMP MOD
 
 It uses the **same modulation shapes** as
-[WT PITCH MOD](/2686V_2686VFX/en/chips/common/#wt-pitch-mod), but drives level
+[WT PITCH MOD](/2686V-v4-Manual/en/chips/common/#wt-pitch-mod), but drives level
 instead of pitch. The output moves between MIN and MAX.
 
 - MIN and MAX default to 0.0 and 1.0, and are held **once for the whole
@@ -66,7 +66,7 @@ instead of pitch. The output moves between MIN and MAX.
 - Available on every channel (FM included), every operator and every RHYTHM pad
 - Reads and writes its own file (`.wtampmod`)
 
-See [WT AMP MOD](/2686V_2686VFX/en/chips/common/#wt-amp-mod) for the details.
+See [WT AMP MOD](/2686V-v4-Manual/en/chips/common/#wt-amp-mod) for the details.
 
 ### FDS TABLE is now two tables
 

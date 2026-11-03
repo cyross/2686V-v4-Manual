@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_wt.png" alt="WT channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_wt.png" alt="WT channel" style="width:600px;" />
 	<figcaption>WT channel</figcaption>
 </figure>
 
@@ -50,9 +50,9 @@ How many points make up one cycle.
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **SIZE** | Samples in one cycle. 32 / 64 / 128 / 256 | [`WT_SIZE`](/2686V_2686VFX/en/reference/automation/wt/#wt-size) |
-| **STEP** | The value increment while drawing | [`WT_STEPS`](/2686V_2686VFX/en/reference/automation/wt/#wt-steps) |
-| **FORM** | A built-in wave, or one you drew | [`WT_WAVE`](/2686V_2686VFX/en/reference/automation/wt/#wt-wave) |
+| **SIZE** | Samples in one cycle. 32 / 64 / 128 / 256 | [`WT_SIZE`](/2686V-v4-Manual/en/reference/automation/wt/#wt-size) |
+| **STEP** | The value increment while drawing | [`WT_STEPS`](/2686V-v4-Manual/en/reference/automation/wt/#wt-steps) |
+| **FORM** | A built-in wave, or one you drew | [`WT_WAVE`](/2686V-v4-Manual/en/reference/automation/wt/#wt-wave) |
 
 ### Drawing the wave
 
@@ -112,27 +112,27 @@ SPEED being a ratio against the carrier is exactly as the hardware was. **Whole-
 ## Shared sections
 
 The following do not belong to any one chip. They are all described under
-[Shared sections](/2686V_2686VFX/en/chips/common/).
+[Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 | Section | What it does |
 | --- | --- |
-| [**QUALITY**](/2686V_2686VFX/en/chips/common/#quality) | Drops bit depth and sample rate for texture |
-| [**ENVELOPE**](/2686V_2686VFX/en/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-pitch-env256) |
-| [**LFO**](/2686V_2686VFX/en/chips/common/#lfo) | Wobbles level and pitch at a steady rate (the OPZX7S one) |
-| [**MUL/DET**](/2686V_2686VFX/en/chips/common/#muldet) | Shifts the pitch |
-| [**UNISON/HARMONY**](/2686V_2686VFX/en/chips/common/#unisonharmony) | Stacks copies of the note to thicken it |
-| [**UTILITY**](/2686V_2686VFX/en/chips/common/#utility) | Reading and writing parameters |
+| [**QUALITY**](/2686V-v4-Manual/en/chips/common/#quality) | Drops bit depth and sample rate for texture |
+| [**ENVELOPE**](/2686V-v4-Manual/en/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-pitch-env256) |
+| [**LFO**](/2686V-v4-Manual/en/chips/common/#lfo) | Wobbles level and pitch at a steady rate (the OPZX7S one) |
+| [**MUL/DET**](/2686V-v4-Manual/en/chips/common/#muldet) | Shifts the pitch |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/en/chips/common/#unisonharmony) | Stacks copies of the note to thicken it |
+| [**UTILITY**](/2686V-v4-Manual/en/chips/common/#utility) | Reading and writing parameters |
 
-For the details of QUALITY, see [the reference](/2686V_2686VFX/en/reference/lists-quality/).
+For the details of QUALITY, see [the reference](/2686V-v4-Manual/en/reference/lists-quality/).
 
 ## Related pages
 
-- [WT2](/2686V_2686VFX/en/chips/wt2/) — the version that holds values in steps
-- [WT+](/2686V_2686VFX/en/chips/wtplus/) — switches between several waves as it plays
-- [Keyboard shortcuts](/2686V_2686VFX/en/reference/shortcuts/) — the increments while drawing
+- [WT2](/2686V-v4-Manual/en/chips/wt2/) — the version that holds values in steps
+- [WT+](/2686V-v4-Manual/en/chips/wtplus/) — switches between several waves as it plays
+- [Keyboard shortcuts](/2686V-v4-Manual/en/reference/shortcuts/) — the increments while drawing
 
 ## Automation
 
 The full list of what WT exposes to the DAW is under
-[WT automation](/2686V_2686VFX/en/reference/automation/wt/), with IDs, types, ranges and
+[WT automation](/2686V-v4-Manual/en/reference/automation/wt/), with IDs, types, ranges and
 defaults.

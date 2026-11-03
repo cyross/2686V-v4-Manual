@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_ssg.png" alt="SSG channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_ssg.png" alt="SSG channel" style="width:600px;" />
 	<figcaption>SSG channel</figcaption>
 </figure>
 
@@ -38,7 +38,7 @@ What appears below changes with the waveform you pick.
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **FORM** | Pulse or triangle | [`SSG_WAVEFORM`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-waveform) |
+| **FORM** | Pulse or triangle | [`SSG_WAVEFORM`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-waveform) |
 
 ### Pulse (duty cycle) settings
 
@@ -93,20 +93,20 @@ PRESET offers these eight duty cycles.
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **MODE** | Pick from fixed ratios, or set one freely | [`SSG_DUTY_MODE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-mode) |
-| **PRESET** | The ratios the hardware used. 9 of them | [`SSG_DUTY_PRESET`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-preset) |
-| **RATIO** | The ratio when you set it freely | [`SSG_DUTY_VAR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-var) |
-| **Invert Phrase** | Turn the wave upside down | [`SSG_DUTY_INV`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-inv) |
-| **FC Mode** | Make the ratio waver slightly, the way the FC's did (**ours**) | [`SSG_DUTY_FC_MODE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-fc-mode) |
-| **FC FLUC** | How large that wavering is | [`SSG_DUTY_FC_FLUC`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-fc-fluc) |
-| **More Real FC** | Sound like the FC's pulse channel (**ours**) | [`SSG_DUTY_MORE_FC`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-more-fc) |
-| **More Real NES** | Sound like the NES's pulse channel (**ours**) | [`SSG_DUTY_MORE_NES`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-more-nes) |
-| **More Real SSG** | Sound like the SSG's pulse channel (**ours**, 4.3.0) | [`SSG_DUTY_MORE_SSG`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-duty-more-ssg) |
+| **MODE** | Pick from fixed ratios, or set one freely | [`SSG_DUTY_MODE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-mode) |
+| **PRESET** | The ratios the hardware used. 9 of them | [`SSG_DUTY_PRESET`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-preset) |
+| **RATIO** | The ratio when you set it freely | [`SSG_DUTY_VAR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-var) |
+| **Invert Phrase** | Turn the wave upside down | [`SSG_DUTY_INV`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-inv) |
+| **FC Mode** | Make the ratio waver slightly, the way the FC's did (**ours**) | [`SSG_DUTY_FC_MODE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-fc-mode) |
+| **FC FLUC** | How large that wavering is | [`SSG_DUTY_FC_FLUC`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-fc-fluc) |
+| **More Real FC** | Sound like the FC's pulse channel (**ours**) | [`SSG_DUTY_MORE_FC`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-more-fc) |
+| **More Real NES** | Sound like the NES's pulse channel (**ours**) | [`SSG_DUTY_MORE_NES`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-more-nes) |
+| **More Real SSG** | Sound like the SSG's pulse channel (**ours**, 4.3.0) | [`SSG_DUTY_MORE_SSG`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-duty-more-ssg) |
 
 #### DUTY RATIO ENVELOPE (ours, 4.0.0)
 
 A 256-step envelope at the bottom of the group that moves the duty cycle over time.
-It works like [SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256),
+It works like [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256),
 except that the value is a **duty cycle (%)** instead of a level.
 
 - Switch it on with **Enable** at the top. While it is on, its value replaces MODE, PRESET,
@@ -150,10 +150,10 @@ More Real FC mimics the 2A03 triangle like this (4.3.0):
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **Key Track (Pitch)** | Sound the pitch of the key. Switched off, it stays at FQ | [`SSG_TRI_KEYTRK`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tri-keytrk) |
-| **FREQ** | The frequency it is fixed at | [`SSG_TRI_FREQ`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tri-freq) |
-| **PEAK** | Where the peak of the triangle sits. 0.5 is symmetrical | [`SSG_TRI_PEAK`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tri-peak) |
-| **More Real FC** | Sound like the FC's triangle channel (**ours**, 4.3.0) | [`SSG_TRI_MORE_FC`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tri-more-fc) |
+| **Key Track (Pitch)** | Sound the pitch of the key. Switched off, it stays at FQ | [`SSG_TRI_KEYTRK`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tri-keytrk) |
+| **FREQ** | The frequency it is fixed at | [`SSG_TRI_FREQ`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tri-freq) |
+| **PEAK** | Where the peak of the triangle sits. 0.5 is symmetrical | [`SSG_TRI_PEAK`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tri-peak) |
+| **More Real FC** | Sound like the FC's triangle channel (**ours**, 4.3.0) | [`SSG_TRI_MORE_FC`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tri-more-fc) |
 
 #### PEAK RATIO ENVELOPE (ours, 4.0.0)
 
@@ -186,7 +186,7 @@ More Real FC mimics the 2A03 noise like this:
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **More Real FC** | Sound like the FC's noise channel (**ours**) | [`SSG_NOISE_MORE_FC`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noise-more-fc) |
+| **More Real FC** | Sound like the FC's noise channel (**ours**) | [`SSG_NOISE_MORE_FC`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noise-more-fc) |
 
 ## TONE / NOISE / MIX — blending the sound (hardware)
 
@@ -205,15 +205,15 @@ More Real FC mimics the 2A03 noise like this:
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **T.LEVEL** | How much of the tone side | [`SSG_TONE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tone) |
-| **N.LEVEL** | How much of the grit side | [`SSG_NOISE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noise) |
-| **N.FREQ** | How high the grit sits | [`SSG_NOISEFREQ`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noisefreq) |
-| **TONE: Use VALUE** | Multiply the played pitch by a ratio set with T.VALUE | [`SSG_TONE_VALUE_ON`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tone-value-on) |
-| **T.VALUE** | The chip's tone value To (0–4095). The ratio is 47 ÷ To (1× at the default 47) | [`SSG_TONE_VALUE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-tone-value) |
-| **NOISE: Use VALUE** | Set the grit's pitch with N.VALUE instead of N.FREQ | [`SSG_NOISE_VALUE_ON`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noise-value-on) |
-| **N.VALUE** | The chip's noise value Tn (0–31): 667000 ÷ (32 × Tn) Hz | [`SSG_NOISE_VALUE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noise-value) |
-| **Noise On Note** | Track the grit to the keyboard (**ours**) | [`SSG_NOISE_ON_NOTE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noise-on-note) |
-| **MIX** | Blend of the two. 0 is tone only, 1 is grit only | [`SSG_NOISEMIX`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-noisemix) |
+| **T.LEVEL** | How much of the tone side | [`SSG_TONE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tone) |
+| **N.LEVEL** | How much of the grit side | [`SSG_NOISE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noise) |
+| **N.FREQ** | How high the grit sits | [`SSG_NOISEFREQ`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noisefreq) |
+| **TONE: Use VALUE** | Multiply the played pitch by a ratio set with T.VALUE | [`SSG_TONE_VALUE_ON`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tone-value-on) |
+| **T.VALUE** | The chip's tone value To (0–4095). The ratio is 47 ÷ To (1× at the default 47) | [`SSG_TONE_VALUE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-tone-value) |
+| **NOISE: Use VALUE** | Set the grit's pitch with N.VALUE instead of N.FREQ | [`SSG_NOISE_VALUE_ON`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noise-value-on) |
+| **N.VALUE** | The chip's noise value Tn (0–31): 667000 ÷ (32 × Tn) Hz | [`SSG_NOISE_VALUE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noise-value) |
+| **Noise On Note** | Track the grit to the keyboard (**ours**) | [`SSG_NOISE_ON_NOTE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noise-on-note) |
+| **MIX** | Blend of the two. 0 is tone only, 1 is grit only | [`SSG_NOISEMIX`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-noisemix) |
 
 ### Setting them with the chip's values — VALUE
 
@@ -253,28 +253,28 @@ The hardware had eight shapes; here you can pick from **43**. Everything past th
 
 ## The other sections
 
-The following do not belong to any one chip. They are all described under [Shared sections](/2686V_2686VFX/en/chips/common/).
+The following do not belong to any one chip. They are all described under [Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 | Section | Marked | What it does |
 | --- | --- | --- |
-| [**ENVELOPE**](/2686V_2686VFX/en/chips/common/#envelope) | ours | [AMP ENV](/2686V_2686VFX/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-pitch-env256) |
-| [**LFO**](/2686V_2686VFX/en/chips/common/#lfo) | ours | Wobbles level and pitch at a steady rate |
-| [**MUL/DET**](/2686V_2686VFX/en/chips/common/#muldet) | hardware / ours | Shifts the pitch |
-| [**UNISON/HARMONY**](/2686V_2686VFX/en/chips/common/#unisonharmony) | ours | Stacks copies of the note to thicken it |
-| [**QUALITY**](/2686V_2686VFX/en/chips/common/#quality) | — | Drops bit depth and sample rate for texture |
-| [**EDIT**](/2686V_2686VFX/en/chips/common/#edit) | shared | Cut, copy, paste and clear, and setting levels across channels |
-| [**UTILITY**](/2686V_2686VFX/en/chips/common/#utility) | shared | Reading and writing files |
+| [**ENVELOPE**](/2686V-v4-Manual/en/chips/common/#envelope) | ours | [AMP ENV](/2686V-v4-Manual/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-pitch-env256) |
+| [**LFO**](/2686V-v4-Manual/en/chips/common/#lfo) | ours | Wobbles level and pitch at a steady rate |
+| [**MUL/DET**](/2686V-v4-Manual/en/chips/common/#muldet) | hardware / ours | Shifts the pitch |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/en/chips/common/#unisonharmony) | ours | Stacks copies of the note to thicken it |
+| [**QUALITY**](/2686V-v4-Manual/en/chips/common/#quality) | — | Drops bit depth and sample rate for texture |
+| [**EDIT**](/2686V-v4-Manual/en/chips/common/#edit) | shared | Cut, copy, paste and clear, and setting levels across channels |
+| [**UTILITY**](/2686V-v4-Manual/en/chips/common/#utility) | shared | Reading and writing files |
 
-For the details of QUALITY, see [the reference](/2686V_2686VFX/en/reference/lists-quality/).
+For the details of QUALITY, see [the reference](/2686V-v4-Manual/en/reference/lists-quality/).
 
 ## UTILITY — reading and writing files (shared)
 
 `[IM]` imports and `[EX]` exports. What can be moved in and out: LFO, AMP ENV, PITCH ENV, SSG SW ENV, DETUNE, UNISON, QUALITY, TONE/NOISE, and the channel as a whole.
 
-**Level -> All Ch** (copies this channel's level to every other channel at once) moved to [EDIT](/2686V_2686VFX/en/chips/common/#edit) in 3.6.3.
+**Level -> All Ch** (copies this channel's level to every other channel at once) moved to [EDIT](/2686V-v4-Manual/en/chips/common/#edit) in 3.6.3.
 
-For the formats and where they live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For the formats and where they live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).
 
 ## Automation
 
-The full list of what SSG exposes to the DAW is under [SSG automation](/2686V_2686VFX/en/reference/automation/ssg/), with IDs, types, ranges and defaults.
+The full list of what SSG exposes to the DAW is under [SSG automation](/2686V-v4-Manual/en/reference/automation/ssg/), with IDs, types, ranges and defaults.

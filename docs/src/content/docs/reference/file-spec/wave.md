@@ -50,6 +50,6 @@ sidebar:
 - WT / WT2 チャンネルの WAVE FILE
 - WT+ の枠（最大 32）
 - OPZX7 のオペレータ（WS で `.wt` / `.wt2` を選んだとき）
-- [WT PITCH MOD](/2686V_2686VFX/chips/common/#wt-pitch-mod) の変調波形
+- [WT PITCH MOD](/2686V-v4-Manual/chips/common/#wt-pitch-mod) の変調波形
 
-置き場所は [ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

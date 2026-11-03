@@ -12,7 +12,7 @@ sidebar:
 音源のプラグインは、**左のタブと右の FX ペイン**に分かれています。
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/tab_area.png" alt="画面の大きな区分け" />
+	<img src="/2686V-v4-Manual/ui/parts/tab_area.png" alt="画面の大きな区分け" />
 	<figcaption>タブとペイン</figcaption>
 </figure>
 
@@ -32,12 +32,12 @@ FX が常に見えているのは、どの音源を触っていてもエフェ�
 ## タブ
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/tabs.png" alt="各種タブ" />
+	<img src="/2686V-v4-Manual/ui/parts/tabs.png" alt="各種タブ" />
 	<figcaption>タブの一覧(2686V)</figcaption>
 </figure>
 
 左から順に並びます。収録されるものはプラグインによって違います
-（[プラグインの選び方](/2686V_2686VFX/plugins/compare/)）。
+（[プラグインの選び方](/2686V-v4-Manual/plugins/compare/)）。
 
 ### 音源のタブ
 
@@ -65,7 +65,7 @@ PCM 系が色で見分けられます。
 OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / RHYTHM のタブは、**上にエンベロープグラフ、下に設定ひとそろい**という作りです。設定はオペレーター（パッド）の数だけ並べず 1 組だけ置き、**TARGET** でどれを指すかを切り替えます。
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_opzx7s.png" alt="OPZX7Sチャンネル" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_opzx7s.png" alt="OPZX7Sチャンネル" style="width:600px;" />
 	<figcaption>OPZX7S。上の枠に WAVE SHAPE の波形とエンベロープが出る</figcaption>
 </figure>
 
@@ -99,7 +99,7 @@ FM 音源のタブでは、KEY SCALE / MUL/DET の列が AMP ENV / OPTIONAL の�
 並びます（4.3.0 から）。音色を作るときに一緒に触ることが多いためです。
 
 TARGET は **Ctrl + ← / →** でひとつずつ、**Ctrl + 数字**でその番号へ動かせます
-（[ショートカットキー](/2686V_2686VFX/reference/shortcuts/)）。
+（[ショートカットキー](/2686V-v4-Manual/reference/shortcuts/)）。
 
 ## 共通の部品
 
@@ -153,7 +153,7 @@ TARGET で指し先を切り替えたときや、プリセットを読み込ん�
 区分の数が多く、縦に並べると目で追いにくいためです。3.4.0 で足しました。
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/major_category.png" alt="大区分" style="width:212px;" />
+	<img src="/2686V-v4-Manual/ui/parts/major_category.png" alt="大区分" style="width:212px;" />
 	<figcaption>SSG の [[AMP ENV]] を開いたところ。[[PITCH ENV]] は閉じている</figcaption>
 </figure>
 
@@ -192,7 +192,7 @@ TARGET で指し先を切り替えたときや、プリセットを読み込ん�
 変わりません。** 隠した区分の値もそのまま残ります。
 
 はじめて画面を開いたときに、入れるかどうかを尋ねます
-（[初期設定の問い](/2686V_2686VFX/guide/install/#初期設定の問い)）。
+（[初期設定の問い](/2686V-v4-Manual/guide/install/#初期設定の問い)）。
 
 何を隠すかはタブごとに決めてあり、**そのチャンネルが実機の機能として
 持っている区分は残します。** SSG では SSG HW AMP ENV が、WT / WT2 / WT+ では
@@ -255,7 +255,7 @@ N88-BASIC(86) と同じく**大小を逆にして**見せます（初期状態�
 - AR（0〜31）なら、画面で 0 にすると内部では 31、1 なら 30、31 なら 0 です。
   TL（0〜127、OPL / OPL3 は 0〜63）も同じく逆で、画面の 0 が内部の 127 です
 - 帯の塗りとドラッグの向きも逆になります
-- [MML 入力](/2686V_2686VFX/reference/mml/) の AR / DR / SR / RR / SL / TL（D1R /
+- [MML 入力](/2686V-v4-Manual/reference/mml/) の AR / DR / SR / RR / SL / TL（D1R /
   D2R / D1L）も、同じく逆にして読みます
 - **見え方だけの切り替えです。** 内部ではいつも切っているときの値で処理する
   ので、音もパラメータの値（プリセット・オートメーション）も変わりません。
@@ -314,7 +314,7 @@ LEVEL には **Steps** による段階入力もあります。LEVEL の N で出
 ### 波形プレビュー
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/parts/wave_preview.png" alt="波形プレビュー" />
+	<img src="/2686V-v4-Manual/ui/parts/wave_preview.png" alt="波形プレビュー" />
 	<figcaption>波形プレビュー</figcaption>
 </figure>
 
@@ -380,7 +380,7 @@ LEVEL には **Steps** による段階入力もあります。LEVEL の N で出
 ## システムボタン群(画面右上)
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/buttons.png" alt="画面右上ボタン群" />
+	<img src="/2686V-v4-Manual/ui/parts/buttons.png" alt="画面右上ボタン群" />
 	<figcaption>画面右上ボタン群</figcaption>
 </figure>
 
@@ -396,12 +396,12 @@ LEVEL には **Steps** による段階入力もあります。LEVEL の N で出
 ## 表示モード
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/parts/mini_player_view.png" alt="ミニプレイヤーモード" />
+	<img src="/2686V-v4-Manual/ui/parts/mini_player_view.png" alt="ミニプレイヤーモード" />
 	<figcaption>ミニプレイヤーモード</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/parts/minimum_view.png" alt="ミニマムモード" />
+	<img src="/2686V-v4-Manual/ui/parts/minimum_view.png" alt="ミニマムモード" />
 	<figcaption>ミニマムモード</figcaption>
 </figure>
 
@@ -422,7 +422,7 @@ SETTINGS の「壁紙」区分で画像ファイルを指定すると、プラ�
 ※v3.4.0 から、この画像も壁紙としてりようできるようになりました。
 
 <p align="center">
-  <img alt="壁紙元画像" src="/2686V_2686VFX/figures/wp/wp_sample0.png">
+  <img alt="壁紙元画像" src="/2686V-v4-Manual/figures/wp/wp_sample0.png">
 </p>
 
 ## 壁紙の表示モード
@@ -430,7 +430,7 @@ SETTINGS の「壁紙」区分で画像ファイルを指定すると、プラ�
 ### Stretch
 
 <p align="center">
-  <img alt="Stretch設定" src="/2686V_2686VFX/figures/wp/wp_sample1.png">
+  <img alt="Stretch設定" src="/2686V-v4-Manual/figures/wp/wp_sample1.png">
 </p>
 
 - 画像を画面に収まるように縦横ともに拡大・縮小させて表示します。
@@ -438,7 +438,7 @@ SETTINGS の「壁紙」区分で画像ファイルを指定すると、プラ�
 ### Fill
 
 <p align="center">
-  <img alt="Fill設定" src="/2686V_2686VFX/figures/wp/wp_sample2.png">
+  <img alt="Fill設定" src="/2686V-v4-Manual/figures/wp/wp_sample2.png">
 </p>
 
 - 画像の縦横比を守りながら、拡大・縮小表示させます。
@@ -447,7 +447,7 @@ SETTINGS の「壁紙」区分で画像ファイルを指定すると、プラ�
 ### Fit
 
 <p align="center">
-  <img alt="Fit設定" src="/2686V_2686VFX/figures/wp/wp_sample3.png">
+  <img alt="Fit設定" src="/2686V-v4-Manual/figures/wp/wp_sample3.png">
 </p>
 
 - 「Fit」：「Fill」と同様ですが、逆に背景が見切れることがあります。
@@ -456,7 +456,7 @@ SETTINGS の「壁紙」区分で画像ファイルを指定すると、プラ�
 ### Original
 
 <p align="center">
-  <img alt="Orignal設定" src="/2686V_2686VFX/figures/wp/wp_sample4.png">
+  <img alt="Orignal設定" src="/2686V-v4-Manual/figures/wp/wp_sample4.png">
 </p>
 
 - 元の画像の解像度のまま、中心に貼り付けます。
@@ -467,5 +467,5 @@ SETTINGS の「壁紙」区分で画像ファイルを指定すると、プラ�
 確かめられます。SETTINGS で出し入れします。
 
 キーボードからの操作は
-[キーボードショートカット](/2686V_2686VFX/reference/shortcuts/) を参照して
+[キーボードショートカット](/2686V-v4-Manual/reference/shortcuts/) を参照して
 ください。

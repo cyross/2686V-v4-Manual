@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/fx/fx_filter.png" alt="フィルター" style="width:400px;" />
+	<img src="/2686V-v4-Manual/ui/fx/fx_filter.png" alt="フィルター" style="width:400px;" />
 	<figcaption>フィルター</figcaption>
 </figure>
 
@@ -16,10 +16,10 @@ sidebar:
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **TYPE** | 削り方。ローパス / ハイパス / バンドパス | 1 〜 3 | 1 | [`FX_FIL_TYPE`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-fil-type) |
-| **FREQ** | 境目の高さ（Hz） | 0 〜 20000 | 20000 | [`FX_FIL_FREQ`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-fil-freq) |
-| **Q** | 境目の尖り方。大きいほど境目が強調される | 0.1 〜 10 | 0.71 | [`FX_FIL_Q`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-fil-q) |
-| **MIX** | 原音との混ぜ具合 | 0 〜 1 | 0 | [`FX_FIL_MIX`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-fil-mix) |
+| **TYPE** | 削り方。ローパス / ハイパス / バンドパス | 1 〜 3 | 1 | [`FX_FIL_TYPE`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-fil-type) |
+| **FREQ** | 境目の高さ（Hz） | 0 〜 20000 | 20000 | [`FX_FIL_FREQ`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-fil-freq) |
+| **Q** | 境目の尖り方。大きいほど境目が強調される | 0.1 〜 10 | 0.71 | [`FX_FIL_Q`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-fil-q) |
+| **MIX** | 原音との混ぜ具合 | 0 〜 1 | 0 | [`FX_FIL_MIX`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-fil-mix) |
 
 **MIX** は原音と効果音の混ぜ具合です。0.0 で原音のまま、1.0 で効果だけになります。
 
@@ -36,4 +36,4 @@ sidebar:
 音源 11 本（2686V / 2686VLight / 26V / 86V / OPZX7S / OPNV / OPLV /
 OPMV / WTV / PCMV / PULSEV）と 2686VFX のすべてにあります。
 
-順番の変え方は [FX について](/2686V_2686VFX/fx/) を参照してください。
+順番の変え方は [FX について](/2686V-v4-Manual/fx/) を参照してください。

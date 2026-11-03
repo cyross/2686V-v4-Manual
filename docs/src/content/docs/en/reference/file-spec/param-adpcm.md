@@ -13,7 +13,7 @@ Holds the settings for one whole channel.
 | **format** | `adpcm` |
 | **version** | `1` |
 | **Export / import** | UTILITY's [EX] / [IM] |
-| **The chip's page** | [adpcm](/2686V_2686VFX/en/chips/adpcm/) |
+| **The chip's page** | [adpcm](/2686V-v4-Manual/en/chips/adpcm/) |
 
 ## Shape
 
@@ -54,16 +54,16 @@ the default.
 | --- | --- |
 | `level` | The channel level and start delay. It holds `level` and `delay` |
 | `fix` | Holding the pitch. It holds `enable` and `freq` |
-| `ampEnv` | The same as [ampEnv](/2686V_2686VFX/en/reference/file-spec/ampenv/) |
-| `pitchEnv` | The same as [pitchEnv](/2686V_2686VFX/en/reference/file-spec/pitchenv/) |
-| `ssgHwEnv` | The same as [ssgHwEnv](/2686V_2686VFX/en/reference/file-spec/ssghwenv/) |
-| `ssgSwEnv` | The 6-step SSG SW AMP ENV of 3.6.3 and earlier. Not written from 4.0.0; on load it is carried into `ssgSwEnv256` ([ssgSwEnv](/2686V_2686VFX/en/reference/file-spec/ssgswenv/)) |
-| `ssgSwEnv256` | The same as [ssgSwEnv256](/2686V_2686VFX/en/reference/file-spec/ssgswenv256/) |
-| `ssgSwPEnv256` | The same as [ssgSwPEnv256](/2686V_2686VFX/en/reference/file-spec/ssgswpenv256/) |
-| `mulDetune` | The same as [mulDetune](/2686V_2686VFX/en/reference/file-spec/detune/) |
-| `lfo` | The same as [lfo](/2686V_2686VFX/en/reference/file-spec/lfoopzx7/) |
-| `qualityPcm` | The same as [qualityPcm](/2686V_2686VFX/en/reference/file-spec/pcmquality/) |
-| `unison` | The same as [unison](/2686V_2686VFX/en/reference/file-spec/unison/) |
-| `wtMod` | The same as [wtMod](/2686V_2686VFX/en/reference/file-spec/wtmod/) |
+| `ampEnv` | The same as [ampEnv](/2686V-v4-Manual/en/reference/file-spec/ampenv/) |
+| `pitchEnv` | The same as [pitchEnv](/2686V-v4-Manual/en/reference/file-spec/pitchenv/) |
+| `ssgHwEnv` | The same as [ssgHwEnv](/2686V-v4-Manual/en/reference/file-spec/ssghwenv/) |
+| `ssgSwEnv` | The 6-step SSG SW AMP ENV of 3.6.3 and earlier. Not written from 4.0.0; on load it is carried into `ssgSwEnv256` ([ssgSwEnv](/2686V-v4-Manual/en/reference/file-spec/ssgswenv/)) |
+| `ssgSwEnv256` | The same as [ssgSwEnv256](/2686V-v4-Manual/en/reference/file-spec/ssgswenv256/) |
+| `ssgSwPEnv256` | The same as [ssgSwPEnv256](/2686V-v4-Manual/en/reference/file-spec/ssgswpenv256/) |
+| `mulDetune` | The same as [mulDetune](/2686V-v4-Manual/en/reference/file-spec/detune/) |
+| `lfo` | The same as [lfo](/2686V-v4-Manual/en/reference/file-spec/lfoopzx7/) |
+| `qualityPcm` | The same as [qualityPcm](/2686V-v4-Manual/en/reference/file-spec/pcmquality/) |
+| `unison` | The same as [unison](/2686V-v4-Manual/en/reference/file-spec/unison/) |
+| `wtMod` | The same as [wtMod](/2686V-v4-Manual/en/reference/file-spec/wtmod/) |
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

@@ -45,7 +45,7 @@ DUTY の More Real FC / More Real NES を入れているときは、2A03 の DAC
 チャンネルパラメータ・区分のパラメータファイル（QUALITY）・プリセット・DAW の状態に
 保存します（`chipDac`）。持たない古いファイルを読んでも、いまの値のままです。
 
-詳しくは [チャンネル共通の CHIP DAC](/2686V_2686VFX/chips/common/#chip-dac--実機の-dac-を通す) を
+詳しくは [チャンネル共通の CHIP DAC](/2686V-v4-Manual/chips/common/#chip-dac--実機の-dac-を通す) を
 見てください。
 
 対象: 2686V・2686VLight・26V・86V・OPNV・OPLV・OPMV・PULSEV
@@ -120,7 +120,7 @@ FM 音源のオペレーターの列（OPNA / OPN / OPL / OPL3 / OPM / OPZX7）�
 - FIX の周波数、各種の周波数・速さ（LFO・SSG HW ENV の周期・ノイズ・SPEED・TIMER CLOCK・ARP FREQ など）
 
 段の進め方（LOOP・SKIP・INCREMENT / DECREMENT / CLEAR STEP・打鍵 1 回につき 1 段）は TAP AMP / PITCH SEQUENCER と
-同じです。くわしくは [TAP PARAM SEQUENCER](/2686V_2686VFX/chips/common/#tap-param-sequencer) を参照してください。
+同じです。くわしくは [TAP PARAM SEQUENCER](/2686V-v4-Manual/chips/common/#tap-param-sequencer) を参照してください。
 
 ## PARAM ENV[256] を足しました（TL ENV はこの機能にまとめました）
 
@@ -144,7 +144,7 @@ SSG SW AMP ENV[256] と同じ 256 段のエンベロープで、**TARGET** で�
 その代わり、これらの値を書き換えると Undo / Redo で戻せ、DAW にも変わったことを知らせます。段の表に持つほかの値
 （SSG SW AMP / PITCH ENV[256] の段の R / L、TAP SEQUENCER の段、段のループの組など）も同じです。
 
-くわしくは [PARAM ENV\[256\]](/2686V_2686VFX/chips/common/#param-env256) を参照してください。
+くわしくは [PARAM ENV\[256\]](/2686V-v4-Manual/chips/common/#param-env256) を参照してください。
 
 ## グラフに、鳴っている位置を動かして出せるようにしました
 
@@ -154,7 +154,7 @@ SSG SW AMP ENV[256] と同じ 256 段のエンベロープで、**TARGET** で�
 速さを 15 / 30 / 60 / 120 FPS から選べます（初期値は入・30 FPS）。
 
 チャンネルのグラフ、FM 音源のオペレーターのグラフ、RHYTHM のパッドのグラフの切り替えに **PRM**（PARAM ENV[256]）を足しました。
-くわしくは [グラフの鳴っている位置](/2686V_2686VFX/guide/screen/#グラフの鳴っている位置) を参照してください。
+くわしくは [グラフの鳴っている位置](/2686V-v4-Manual/guide/screen/#グラフの鳴っている位置) を参照してください。
 
 ## 段のエンベロープに STRICT R を足しました
 
@@ -180,7 +180,7 @@ PARAM ENV[256]・ALG ENV・DUTY RATIO ENVELOPE・PEAK RATIO ENVELOPE の区分�
 
 SSG SW AMP / PITCH ENV[256]・PARAM ENV[256]・ALG ENV・DUTY RATIO ENVELOPE・PEAK RATIO ENVELOPE にあります。初期値はすべて TIME で、
 START NOW と T SYNC も切なので、これまでのパッチの鳴り方は変わりません。くわしくは
-[MODE — 変化量で進む段](/2686V_2686VFX/chips/common/#mode--変化量で進む段-rate) を参照してください。
+[MODE — 変化量で進む段](/2686V-v4-Manual/chips/common/#mode--変化量で進む段-rate) を参照してください。
 
 ## グラフのサスティンの区間を見分けられるようにしました
 
@@ -208,7 +208,7 @@ AMP ENV / PITCH ENV / SSG SW AMP ENV[256] / SSG SW PITCH ENV[256] / PARAM ENV[25
 - 三角波の設定に **More Real FC** を足しました。FC の 4bit × 32 段の階段の三角波を真似ます
 - 矩形波・三角波のグループの下半分を **NOISE** グループにし、**More Real FC**（FC の 15bit LFSR のノイズ）を置きました
 
-どれも初期値は切で、これまでの音は変わりません。くわしくは [SSG](/2686V_2686VFX/chips/ssg/) を参照してください。
+どれも初期値は切で、これまでの音は変わりません。くわしくは [SSG](/2686V-v4-Manual/chips/ssg/) を参照してください。
 
 ## DUTY / PEAK RATIO ENVELOPE に STEPS を足しました
 

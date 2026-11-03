@@ -50,4 +50,4 @@ carry different numbers of effects and nothing shifts into the wrong slot.
 Names it does not know are skipped, and effects the file does not mention go to
 the end. A file written by 2686VFX loads on the instruments without breaking.
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

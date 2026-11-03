@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/fx/fx_sfc_echo.png" alt="SFCエコー" style="width:400px;" />
+	<img src="/2686V-v4-Manual/ui/fx/fx_sfc_echo.png" alt="SFCエコー" style="width:400px;" />
 	<figcaption>SFCエコー</figcaption>
 </figure>
 
@@ -16,9 +16,9 @@ SFC の音源(SPC-700)が持っていたエコーを再現したものです。�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **TIME** | 遅らせる時間（ミリ秒） | 0 〜 240 | 0 | [`FX_SFCECHO_TIME`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-time) |
-| **FB** | 戻す量。**負の値**にすると位相が反転する | -1 〜 1 | 0 | [`FX_SFCECHO_FB`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fb) |
-| **MIX** | 原音との混ぜ具合 | 0 〜 1 | 0 | [`FX_SFCECHO_MIX`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-mix) |
+| **TIME** | 遅らせる時間（ミリ秒） | 0 〜 240 | 0 | [`FX_SFCECHO_TIME`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-time) |
+| **FB** | 戻す量。**負の値**にすると位相が反転する | -1 〜 1 | 0 | [`FX_SFCECHO_FB`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fb) |
+| **MIX** | 原音との混ぜ具合 | 0 〜 1 | 0 | [`FX_SFCECHO_MIX`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-mix) |
 
 **MIX** は原音と効果音の混ぜ具合です。0.0 で原音のまま、1.0 で効果だけになります。
 
@@ -30,14 +30,14 @@ SFC の音源(SPC-700)が持っていたエコーを再現したものです。�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **COEF0** | 0 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF1** | 1 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF2** | 2 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF3** | 3 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF4** | 4 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF5** | 5 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF6** | 6 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF7** | 7 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF0** | 0 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF1** | 1 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF2** | 2 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF3** | 3 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF4** | 4 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF5** | 5 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF6** | 6 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF7** | 7 番目の係数 | -128 〜 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
 
 ## 使いどころ
 
@@ -50,4 +50,4 @@ SFC の音源(SPC-700)が持っていたエコーを再現したものです。�
 音源 11 本（2686V / 2686VLight / 26V / 86V / OPZX7S / OPNV / OPLV /
 OPMV / WTV / PCMV / PULSEV）と 2686VFX のすべてにあります。
 
-順番の変え方は [FX について](/2686V_2686VFX/fx/) を参照してください。
+順番の変え方は [FX について](/2686V-v4-Manual/fx/) を参照してください。

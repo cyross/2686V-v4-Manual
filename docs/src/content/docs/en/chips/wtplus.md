@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_wtp.png" alt="WT+ channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_wtp.png" alt="WT+ channel" style="width:600px;" />
 	<figcaption>WT+ channel</figcaption>
 </figure>
 
@@ -32,9 +32,9 @@ Loaded waves are drawn on screen, so you can see at a glance what is in which sl
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **SLOT** | Which slot sounds. 0–31, switchable from automation | [`WTPLUS_SLOT`](/2686V_2686VFX/en/reference/automation/wtplus/#wtplus-slot) |
-| **Interpolate** | Join the slots as they switch | [`WTPLUS_INTERPOLATE`](/2686V_2686VFX/en/reference/automation/wtplus/#wtplus-interpolate) |
-| **STEP** | The value increment while drawing | [`WTPLUS_STEPS`](/2686V_2686VFX/en/reference/automation/wtplus/#wtplus-steps) |
+| **SLOT** | Which slot sounds. 0–31, switchable from automation | [`WTPLUS_SLOT`](/2686V-v4-Manual/en/reference/automation/wtplus/#wtplus-slot) |
+| **Interpolate** | Join the slots as they switch | [`WTPLUS_INTERPOLATE`](/2686V-v4-Manual/en/reference/automation/wtplus/#wtplus-interpolate) |
+| **STEP** | The value increment while drawing | [`WTPLUS_STEPS`](/2686V-v4-Manual/en/reference/automation/wtplus/#wtplus-steps) |
 
 ## How to switch
 
@@ -71,32 +71,32 @@ The same modulation WT and WT2 have: the FDS, WS and PCE families.
 | **SPEED** | Rate, as a ratio against the carrier frequency | 0.1–10.0 |
 | **SHAPE** | How it modulates | 9 kinds |
 
-For the details, see [the WT page](/2686V_2686VFX/en/chips/wt/).
+For the details, see [the WT page](/2686V-v4-Manual/en/chips/wt/).
 
 ## Shared sections
 
 The following do not belong to any one chip. They are all described under
-[Shared sections](/2686V_2686VFX/en/chips/common/).
+[Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 | Section | What it does |
 | --- | --- |
-| [**QUALITY**](/2686V_2686VFX/en/chips/common/#quality) | Drops bit depth and sample rate for texture |
-| [**ENVELOPE**](/2686V_2686VFX/en/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-pitch-env256) |
-| [**LFO**](/2686V_2686VFX/en/chips/common/#lfo) | Wobbles level and pitch at a steady rate (the OPZX7S one) |
-| [**MUL/DET**](/2686V_2686VFX/en/chips/common/#muldet) | Shifts the pitch |
-| [**UNISON/HARMONY**](/2686V_2686VFX/en/chips/common/#unisonharmony) | Stacks copies of the note to thicken it |
-| [**EDIT**](/2686V_2686VFX/en/chips/common/#edit) | Cut, copy, paste and clear. **Duplicate Targets** / **Clear Targets** copy or clear several targets at once. **Level -> All Ch** sends the level out to the other channels |
-| [**UTILITY**](/2686V_2686VFX/en/chips/common/#utility) | Reading and writing parameters |
+| [**QUALITY**](/2686V-v4-Manual/en/chips/common/#quality) | Drops bit depth and sample rate for texture |
+| [**ENVELOPE**](/2686V-v4-Manual/en/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-pitch-env256) |
+| [**LFO**](/2686V-v4-Manual/en/chips/common/#lfo) | Wobbles level and pitch at a steady rate (the OPZX7S one) |
+| [**MUL/DET**](/2686V-v4-Manual/en/chips/common/#muldet) | Shifts the pitch |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/en/chips/common/#unisonharmony) | Stacks copies of the note to thicken it |
+| [**EDIT**](/2686V-v4-Manual/en/chips/common/#edit) | Cut, copy, paste and clear. **Duplicate Targets** / **Clear Targets** copy or clear several targets at once. **Level -> All Ch** sends the level out to the other channels |
+| [**UTILITY**](/2686V-v4-Manual/en/chips/common/#utility) | Reading and writing parameters |
 
-For the details of QUALITY, see [the reference](/2686V_2686VFX/en/reference/lists-quality/).
+For the details of QUALITY, see [the reference](/2686V-v4-Manual/en/reference/lists-quality/).
 
 ## Related pages
 
-- [WT](/2686V_2686VFX/en/chips/wt/) — draws waves as real numbers
-- [WT2](/2686V_2686VFX/en/chips/wt2/) — draws waves in steps
+- [WT](/2686V-v4-Manual/en/chips/wt/) — draws waves as real numbers
+- [WT2](/2686V-v4-Manual/en/chips/wt2/) — draws waves in steps
 
 ## Automation
 
 The full list of what WT+ exposes to the DAW is under
-[WT+ automation](/2686V_2686VFX/en/reference/automation/wtplus/), with IDs, types, ranges and
+[WT+ automation](/2686V-v4-Manual/en/reference/automation/wtplus/), with IDs, types, ranges and
 defaults.

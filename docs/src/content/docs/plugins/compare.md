@@ -7,7 +7,7 @@ sidebar:
 
 このシリーズには 12 のプラグインがあります。このうち、11 種類は**音を作る音源**で、残る 1 つは、**音を加工するエフェクト**です。
 
-音源どうしは、**収録するタブの数だけが違います。** 共通の画面と操作はすべて同じです。 FX は音源側ではタブではなく、右端に出しっぱなしのペインです（[画面の見かた](/2686V_2686VFX/guide/screen/)）。
+音源どうしは、**収録するタブの数だけが違います。** 共通の画面と操作はすべて同じです。 FX は音源側ではタブではなく、右端に出しっぱなしのペインです（[画面の見かた](/2686V-v4-Manual/guide/screen/)）。
 
 ## まずはここから
 
@@ -23,7 +23,7 @@ sidebar:
 
 ## プラグインと構成チャンネルの一覧表
 
-| タブ | <img src="/2686V_2686VFX/logos/2686V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686V | <img src="/2686V_2686VFX/logos/2686VLight.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VLight | <img src="/2686V_2686VFX/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />26V | <img src="/2686V_2686VFX/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />86V | <img src="/2686V_2686VFX/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPZX7S |
+| タブ | <img src="/2686V-v4-Manual/logos/2686V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686V | <img src="/2686V-v4-Manual/logos/2686VLight.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VLight | <img src="/2686V-v4-Manual/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />26V | <img src="/2686V-v4-Manual/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />86V | <img src="/2686V-v4-Manual/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPZX7S |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | OPNA | ✔ | ✔ | — | ✔ | — |
 | OPN | ✔ | ✔ | ✔ | — | — |
@@ -56,7 +56,7 @@ sidebar:
 曲のパート構成に合わせて、必要なチャンネルだけを差せるようにしたものです。
 **どれもカーブ編集が使えます。**
 
-| タブ | <img src="/2686V_2686VFX/logos/OPNV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPNV | <img src="/2686V_2686VFX/logos/OPLV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPLV | <img src="/2686V_2686VFX/logos/OPMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPMV | <img src="/2686V_2686VFX/logos/WTV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />WTV | <img src="/2686V_2686VFX/logos/PCMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PCMV | <img src="/2686V_2686VFX/logos/PULSEV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PULSEV |
+| タブ | <img src="/2686V-v4-Manual/logos/OPNV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPNV | <img src="/2686V-v4-Manual/logos/OPLV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPLV | <img src="/2686V-v4-Manual/logos/OPMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPMV | <img src="/2686V-v4-Manual/logos/WTV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />WTV | <img src="/2686V-v4-Manual/logos/PCMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PCMV | <img src="/2686V-v4-Manual/logos/PULSEV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PULSEV |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | OPNA | ✔ | — | — | — | — | — |
 | OPN | ✔ | — | — | — | — | — |
@@ -77,19 +77,19 @@ sidebar:
 
 ### 選び方の目安
 
-- **[OPNV](/2686V_2686VFX/plugins/opnv/)** — OPNA と OPN。98 系の FM を 1 パートだけ足したいとき
-- **[OPLV](/2686V_2686VFX/plugins/oplv/)** — OPL と OPL3。2 オペレータの軽い音と 4 オペレータの厚い音を行き来したいとき
-- **[OPMV](/2686V_2686VFX/plugins/opmv/)** — OPM だけ。X68K やアーケードの音を 1 パートだけ足したいとき
-- **[WTV](/2686V_2686VFX/plugins/wtv/)** — WT・WT2・WT+。波形メモリらしい音のパートを作りたいとき
-- **[PCMV](/2686V_2686VFX/plugins/pcmv/)** — RHYTHM と ADPCM と ADPCM+。リズムとサンプル再生をまとめて受け持ちたいとき
-- **[PULSEV](/2686V_2686VFX/plugins/pulsev/)** — SSG と BEEP。矩形波のベースやアルペジオを足したいとき
-- **[OPZX7S](/2686V_2686VFX/plugins/opzx7s/)** - レトロFM音源を超越したモダンFM音源も嗜みたくなった時
+- **[OPNV](/2686V-v4-Manual/plugins/opnv/)** — OPNA と OPN。98 系の FM を 1 パートだけ足したいとき
+- **[OPLV](/2686V-v4-Manual/plugins/oplv/)** — OPL と OPL3。2 オペレータの軽い音と 4 オペレータの厚い音を行き来したいとき
+- **[OPMV](/2686V-v4-Manual/plugins/opmv/)** — OPM だけ。X68K やアーケードの音を 1 パートだけ足したいとき
+- **[WTV](/2686V-v4-Manual/plugins/wtv/)** — WT・WT2・WT+。波形メモリらしい音のパートを作りたいとき
+- **[PCMV](/2686V-v4-Manual/plugins/pcmv/)** — RHYTHM と ADPCM と ADPCM+。リズムとサンプル再生をまとめて受け持ちたいとき
+- **[PULSEV](/2686V-v4-Manual/plugins/pulsev/)** — SSG と BEEP。矩形波のベースやアルペジオを足したいとき
+- **[OPZX7S](/2686V-v4-Manual/plugins/opzx7s/)** - レトロFM音源を超越したモダンFM音源も嗜みたくなった時
 
 ## 唯一存在するエフェクトプラグイン
 
 **2686VFX** だけは毛色が違います。音を作らず、**入力を加工します。** 音源に付いている FX タブを取り出して、単体で使えるようにしたものです。
 
-| | 音源の 11 本 | <img src="/2686V_2686VFX/logos/2686VFX.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VFX |  |
+| | 音源の 11 本 | <img src="/2686V-v4-Manual/logos/2686VFX.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VFX |  |
 | --- | :---: | :---: | :---: |
 | 種類 | 音源 (シンセ) | エフェクト |
 | 音声入力 | なし | ステレオ |
@@ -98,9 +98,9 @@ sidebar:
 | 出力への変調 | — | ✔ |
 | PRESET タブ | ✔ | — |
 
-詳しくは [2686VFX (エフェクト)](/2686V_2686VFX/plugins/fx-plugin/) を参照してください。
+詳しくは [2686VFX (エフェクト)](/2686V-v4-Manual/plugins/fx-plugin/) を参照してください。
 
 :::note
 プリセットの拡張子はプラグインごとに違うので、別のプラグインのプリセットは一覧に出ません。ただし **FX の順番とパラメータのファイルは共通**で、音源と2686VFX のあいだで行き来できます。
-詳しくは[ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+詳しくは[ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。
 :::

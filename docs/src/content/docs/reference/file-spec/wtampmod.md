@@ -61,10 +61,10 @@ WT AMP MOD の設定。変調波形は WT PITCH MOD と同じものを使い、�
   設定はありません。
 - `table` は FDS AMP TABLE（`shape` が FDS Table のときに使う 32 段の
   レジスタ値）です。中身の意味は
-  [波形メモリによる音程変調](/2686V_2686VFX/reference/file-spec/wtmod/) と同じです。
+  [波形メモリによる音程変調](/2686V-v4-Manual/reference/file-spec/wtmod/) と同じです。
 - PCE モードで使う 32 サンプルの波形は、このファイルには入りません。
   波形は `.wt` / `.wt2` から読み込み、場所だけがプラグインの状態に残ります。
 - 保存する形は設定で `JSON` と `YAML` を選べます。中身の並びは同じです。
 :::
 
-置き場所は [ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

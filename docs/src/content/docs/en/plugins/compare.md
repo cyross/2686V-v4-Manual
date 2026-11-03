@@ -10,7 +10,7 @@ remaining one, **2686VFX, is an effect** that processes sound you feed it.
 
 Among the instruments, the plugins differ **only in which tabs they carry.**
 Everything else — the shared screens and the way you work — is identical. On the instruments FX is not a tab but a pane that stays
-put at the right ([Reading the screen](/2686V_2686VFX/en/guide/screen/)).
+put at the right ([Reading the screen](/2686V-v4-Manual/en/guide/screen/)).
 
 ## Start here
 
@@ -27,7 +27,7 @@ The narrower plugins exist for exactly that: reach for one per part.
 
 ## Everything, and the period layouts
 
-| Tab | <img src="/2686V_2686VFX/logos/2686V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686V | <img src="/2686V_2686VFX/logos/2686VLight.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VLight | <img src="/2686V_2686VFX/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />26V | <img src="/2686V_2686VFX/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />86V | <img src="/2686V_2686VFX/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPZX7S |
+| Tab | <img src="/2686V-v4-Manual/logos/2686V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686V | <img src="/2686V-v4-Manual/logos/2686VLight.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VLight | <img src="/2686V-v4-Manual/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />26V | <img src="/2686V-v4-Manual/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />86V | <img src="/2686V-v4-Manual/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPZX7S |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | OPNA | ✔ | ✔ | — | ✔ | — |
 | OPN | ✔ | ✔ | ✔ | — | — |
@@ -64,7 +64,7 @@ The narrower plugins exist for exactly that: reach for one per part.
 These carry just the channels a single part needs. **Every one of them has
 curve editing.**
 
-| Tab | <img src="/2686V_2686VFX/logos/OPNV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPNV | <img src="/2686V_2686VFX/logos/OPLV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPLV | <img src="/2686V_2686VFX/logos/OPMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPMV | <img src="/2686V_2686VFX/logos/WTV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />WTV | <img src="/2686V_2686VFX/logos/PCMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PCMV | <img src="/2686V_2686VFX/logos/PULSEV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PULSEV |
+| Tab | <img src="/2686V-v4-Manual/logos/OPNV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPNV | <img src="/2686V-v4-Manual/logos/OPLV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPLV | <img src="/2686V-v4-Manual/logos/OPMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPMV | <img src="/2686V-v4-Manual/logos/WTV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />WTV | <img src="/2686V-v4-Manual/logos/PCMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PCMV | <img src="/2686V-v4-Manual/logos/PULSEV.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />PULSEV |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | OPNA | ✔ | — | — | — | — | — |
 | OPN | ✔ | — | — | — | — | — |
@@ -85,13 +85,13 @@ curve editing.**
 
 ### Which one to pick
 
-- **[OPNV](/2686V_2686VFX/en/plugins/opnv/)** — OPNA and OPN. One 98-flavoured FM part
-- **[OPLV](/2686V_2686VFX/en/plugins/oplv/)** — OPL and OPL3. Moving between the light two-operator sound and the thicker four-operator one
-- **[OPMV](/2686V_2686VFX/en/plugins/opmv/)** — OPM alone. One X68K or arcade part
-- **[WTV](/2686V_2686VFX/en/plugins/wtv/)** — WT, WT2 and WT+. Parts built from waveforms you draw or load
-- **[PCMV](/2686V_2686VFX/en/plugins/pcmv/)** — RHYTHM, ADPCM and ADPCM+. The drum kit and sample playback in one place
-- **[PULSEV](/2686V_2686VFX/en/plugins/pulsev/)** — SSG and BEEP. A square-wave bass line or arpeggio
-- **[OPZX7S](/2686V_2686VFX/en/plugins/opzx7s/)** - For when you want to explore modern FM synthesis that transcends retro FM sounds
+- **[OPNV](/2686V-v4-Manual/en/plugins/opnv/)** — OPNA and OPN. One 98-flavoured FM part
+- **[OPLV](/2686V-v4-Manual/en/plugins/oplv/)** — OPL and OPL3. Moving between the light two-operator sound and the thicker four-operator one
+- **[OPMV](/2686V-v4-Manual/en/plugins/opmv/)** — OPM alone. One X68K or arcade part
+- **[WTV](/2686V-v4-Manual/en/plugins/wtv/)** — WT, WT2 and WT+. Parts built from waveforms you draw or load
+- **[PCMV](/2686V-v4-Manual/en/plugins/pcmv/)** — RHYTHM, ADPCM and ADPCM+. The drum kit and sample playback in one place
+- **[PULSEV](/2686V-v4-Manual/en/plugins/pulsev/)** — SSG and BEEP. A square-wave bass line or arpeggio
+- **[OPZX7S](/2686V-v4-Manual/en/plugins/opzx7s/)** - For when you want to explore modern FM synthesis that transcends retro FM sounds
 
 ## The one effect
 
@@ -99,7 +99,7 @@ curve editing.**
 audio you feed into it.** It is the FX tab from the instruments, lifted out so
 you can use it on its own.
 
-| | The eleven instruments | <img src="/2686V_2686VFX/logos/2686VFX.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VFX | |
+| | The eleven instruments | <img src="/2686V-v4-Manual/logos/2686VFX.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VFX | |
 | --- | :---: | :---: | :---: |
 | Kind | Instrument (synth) | Effect | |
 | Audio input | none | stereo | |
@@ -108,11 +108,11 @@ you can use it on its own.
 | Modulation of the output | — | ✔ | |
 | PRESET tab | ✔ | — | |
 
-See [2686VFX (the effect)](/2686V_2686VFX/en/plugins/fx-plugin/) for details.
+See [2686VFX (the effect)](/2686V-v4-Manual/en/plugins/fx-plugin/) for details.
 
 :::note
 Preset extensions differ per plugin, so another plugin's presets don't appear in
 the list. **FX order and FX parameter files are shared**, though, and move
 freely between the instruments and 2686VFX. See
-[File formats and locations](/2686V_2686VFX/en/files/format/).
+[File formats and locations](/2686V-v4-Manual/en/files/format/).
 :::

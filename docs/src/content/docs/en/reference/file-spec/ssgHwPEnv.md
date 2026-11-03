@@ -55,7 +55,7 @@ its current value** — it is not reset to the default.
   no harm, but the editor keeps the smaller one in `min`.
 - Knobs that pick from a list are held as **numbers**. For what each number
   means, see the defaults in the
-  [automation reference](/2686V_2686VFX/en/reference/automation/) and the page
+  [automation reference](/2686V-v4-Manual/en/reference/automation/) and the page
   for the chip in question.
 - The saved form can be `JSON` or `YAML`, chosen in the settings. The contents
   are laid out the same either way.
@@ -63,4 +63,4 @@ its current value** — it is not reset to the default.
   OPNA operator.
 :::
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

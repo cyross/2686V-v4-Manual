@@ -6,13 +6,13 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_adpcmp.png" alt="ADPCM+ channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_adpcmp.png" alt="ADPCM+ channel" style="width:600px;" />
 	<figcaption>ADPCM+ channel</figcaption>
 </figure>
 
 ADPCM+ is for **loading up to 32 audio files and switching between them while you play**. It is new in 3.3.0.
 
-Where ADPCM plays one piece of material across the keyboard, ADPCM+ **picks one out of a row and plays that.** Think of it as what [WT+](/2686V_2686VFX/en/chips/wtplus/) does for wavetable memory, moved over to PCM.
+Where ADPCM plays one piece of material across the keyboard, ADPCM+ **picks one out of a row and plays that.** Think of it as what [WT+](/2686V-v4-Manual/en/chips/wtplus/) does for wavetable memory, moved over to PCM.
 
 The big difference from ADPCM is that **the sound shaping is split per file.** FORM, OPTIONAL and PAN are held separately for each of the 32 slots, so switching material switches how it is played as well.
 
@@ -50,7 +50,7 @@ The two knobs at the top of the group have clearly different jobs.
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **SLOT** | Which PCM **sounds**. 0–31 | [`ADPCMP_SLOT`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot) |
+| **SLOT** | Which PCM **sounds**. 0–31 | [`ADPCMP_SLOT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot) |
 | **TARGET** | Which PCM is **shown on screen**. 0–31 | — |
 
 **SLOT affects the sound.** It is an automation target, so you can draw the material changes against time in the DAW.
@@ -74,14 +74,14 @@ The four knobs that follow mix grit into the loaded sound (**ours**).
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **T.LEVEL** | How much of the loaded sound | [`ADPCMP_SLOT[0-31]_TONE`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone) |
-| **N.LEVEL** | How much grit | [`ADPCMP_SLOT[0-31]_NOISE`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise) |
-| **N.FREQ** | How high the grit sits | [`ADPCMP_SLOT[0-31]_NOISEFREQ`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisefreq) |
-| **TONE: Use VALUE** | Multiply the played pitch by a ratio set with T.VALUE | [`ADPCMP_SLOT[0-31]_TONE_VALUE_ON`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value-on) |
-| **T.VALUE** | The chip's tone value To (0–4095). The ratio is 47 ÷ To (1× at the default 47) | [`ADPCMP_SLOT[0-31]_TONE_VALUE`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value) |
-| **NOISE: Use VALUE** | Set the grit's pitch with N.VALUE instead of N.FREQ | [`ADPCMP_SLOT[0-31]_NOISE_VALUE_ON`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value-on) |
-| **N.VALUE** | The chip's noise value Tn (0–31): 667000 ÷ (32 × Tn) Hz | [`ADPCMP_SLOT[0-31]_NOISE_VALUE`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value) |
-| **MIX** | The balance between the two | [`ADPCMP_SLOT[0-31]_NOISEMIX`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisemix) |
+| **T.LEVEL** | How much of the loaded sound | [`ADPCMP_SLOT[0-31]_TONE`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone) |
+| **N.LEVEL** | How much grit | [`ADPCMP_SLOT[0-31]_NOISE`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise) |
+| **N.FREQ** | How high the grit sits | [`ADPCMP_SLOT[0-31]_NOISEFREQ`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisefreq) |
+| **TONE: Use VALUE** | Multiply the played pitch by a ratio set with T.VALUE | [`ADPCMP_SLOT[0-31]_TONE_VALUE_ON`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value-on) |
+| **T.VALUE** | The chip's tone value To (0–4095). The ratio is 47 ÷ To (1× at the default 47) | [`ADPCMP_SLOT[0-31]_TONE_VALUE`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value) |
+| **NOISE: Use VALUE** | Set the grit's pitch with N.VALUE instead of N.FREQ | [`ADPCMP_SLOT[0-31]_NOISE_VALUE_ON`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value-on) |
+| **N.VALUE** | The chip's noise value Tn (0–31): 667000 ÷ (32 × Tn) Hz | [`ADPCMP_SLOT[0-31]_NOISE_VALUE`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value) |
+| **MIX** | The balance between the two | [`ADPCMP_SLOT[0-31]_NOISEMIX`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisemix) |
 
 ### OPTIONAL — how it is played
 
@@ -89,19 +89,19 @@ The four knobs that follow mix grit into the loaded sound (**ours**).
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **SPEED** | Multiplier on the playback rate | [`ADPCMP_SLOT[0-31]_SPEED`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-speed) |
-| **CNT** | How many times to go round LP.START–LP.END before moving on. 0 means forever | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
-| **P.OFFSET** | Where to start, in milliseconds | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
-| **P.RATIO** | How much of the remaining length to play | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
-| **LOOP** | Repeat the whole file | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
-| **Loop Point Enable** | Set the stretch that repeats | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
-| **LP.START / LP.END** | That stretch, as 0.0–1.0 across the whole | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
+| **SPEED** | Multiplier on the playback rate | [`ADPCMP_SLOT[0-31]_SPEED`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-speed) |
+| **CNT** | How many times to go round LP.START–LP.END before moving on. 0 means forever | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
+| **P.OFFSET** | Where to start, in milliseconds | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
+| **P.RATIO** | How much of the remaining length to play | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
+| **LOOP** | Repeat the whole file | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
+| **Loop Point Enable** | Set the stretch that repeats | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
+| **LP.START / LP.END** | That stretch, as 0.0–1.0 across the whole | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
 
 ### PAN
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **PAN** | Position. 0 is left, 0.5 centre, 1 right | [`ADPCMP_SLOT[0-31]_PAN`](/2686V_2686VFX/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pan) |
+| **PAN** | Position. 0 is left, 0.5 centre, 1 right | [`ADPCMP_SLOT[0-31]_PAN`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pan) |
 
 Since it is held per file, **you can spread a row of PCMs across the stereo field as they are.**
 
@@ -111,7 +111,7 @@ Since it is held per file, **you can spread a row of PCMs across the stereo fiel
 
 Ignores the pitch of the key and plays at a set height. Use it when every key should sound at the same pitch, as with percussion.
 
-The knobs are described under [FIX](/2686V_2686VFX/en/chips/common/#fix).
+The knobs are described under [FIX](/2686V-v4-Manual/en/chips/common/#fix).
 
 ### QUALITY(PCM)
 
@@ -130,33 +130,33 @@ Vary P.OFFSET and PAN per slot as well and the switch reads differently again.
 
 ## Shared sections
 
-The following do not depend on the chip. Each is described in full under [shared sections](/2686V_2686VFX/en/chips/common/).
+The following do not depend on the chip. Each is described in full under [shared sections](/2686V-v4-Manual/en/chips/common/).
 
 | Section | What it does |
 | --- | --- |
-| [**QUALITY(PCM)**](/2686V_2686VFX/en/chips/common/#qualitypcm) | Bit depth, encoding and sample rate, plus the interpolation on read-back |
-| [**ENVELOPE**](/2686V_2686VFX/en/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-pitch-env256) |
-| [**WT PITCH MOD**](/2686V_2686VFX/en/chips/common/#wt-pitch-mod) | Pitch modulation from wavetable memory |
-| [**WT AMP MOD**](/2686V_2686VFX/en/chips/common/#wt-amp-mod) | Level modulation from wavetable memory |
-| [**LFO**](/2686V_2686VFX/en/chips/common/#lfo) | Sway the level and pitch periodically |
-| [**MUL/DET**](/2686V_2686VFX/en/chips/common/#muldet) | Shift the pitch |
-| [**UNISON/HARMONY**](/2686V_2686VFX/en/chips/common/#unisonharmony) | Stack the same note to thicken it |
-| [**UTILITY**](/2686V_2686VFX/en/chips/common/#utility) | Read and write parameters |
+| [**QUALITY(PCM)**](/2686V-v4-Manual/en/chips/common/#qualitypcm) | Bit depth, encoding and sample rate, plus the interpolation on read-back |
+| [**ENVELOPE**](/2686V-v4-Manual/en/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-pitch-env256) |
+| [**WT PITCH MOD**](/2686V-v4-Manual/en/chips/common/#wt-pitch-mod) | Pitch modulation from wavetable memory |
+| [**WT AMP MOD**](/2686V-v4-Manual/en/chips/common/#wt-amp-mod) | Level modulation from wavetable memory |
+| [**LFO**](/2686V-v4-Manual/en/chips/common/#lfo) | Sway the level and pitch periodically |
+| [**MUL/DET**](/2686V-v4-Manual/en/chips/common/#muldet) | Shift the pitch |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/en/chips/common/#unisonharmony) | Stack the same note to thicken it |
+| [**UTILITY**](/2686V-v4-Manual/en/chips/common/#utility) | Read and write parameters |
 
-For the detail on QUALITY, see the [reference](/2686V_2686VFX/en/reference/lists-quality/).
+For the detail on QUALITY, see the [reference](/2686V-v4-Manual/en/reference/lists-quality/).
 
 ## About the files
 
 The channel parameter file is `.param.adpcmplus`. It holds **all 32 sets of settings, and where each of them reads its file from**. It is a different kind from ADPCM's `.param.adpcm`, so the two cannot be confused.
 
-The material itself does not go into the file. Only its location is remembered, and it is read back from there. See [file structure](/2686V_2686VFX/en/files/format/) for the detail.
+The material itself does not go into the file. Only its location is remembered, and it is read back from there. See [file structure](/2686V-v4-Manual/en/files/format/) for the detail.
 
 ## Related pages
 
-- [ADPCM](/2686V_2686VFX/en/chips/adpcm/) — plays one piece of material
-- [WT+](/2686V_2686VFX/en/chips/wtplus/) — the same idea for wavetable memory
-- [RHYTHM](/2686V_2686VFX/en/chips/rhythm/) — assigns material to keys and plays several at once
+- [ADPCM](/2686V-v4-Manual/en/chips/adpcm/) — plays one piece of material
+- [WT+](/2686V-v4-Manual/en/chips/wtplus/) — the same idea for wavetable memory
+- [RHYTHM](/2686V-v4-Manual/en/chips/rhythm/) — assigns material to keys and plays several at once
 
 ## Automation
 
-The full list of parameters ADPCM+ exposes to the DAW is at [ADPCM+ automation](/2686V_2686VFX/en/reference/automation/adpcmplus/), with ID, type, range and default.
+The full list of parameters ADPCM+ exposes to the DAW is at [ADPCM+ automation](/2686V-v4-Manual/en/reference/automation/adpcmplus/), with ID, type, range and default.

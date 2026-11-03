@@ -31,7 +31,7 @@ On a Mac, **Command** stands in for **Ctrl**. The plugin sorts that out for you.
 The numeric keypad works too. The number of operators varies by channel, so
 pressing the number of an operator that isn't there does nothing.
 
-For the notation, see [MML input](/2686V_2686VFX/en/reference/mml/).
+For the notation, see [MML input](/2686V-v4-Manual/en/reference/mml/).
 
 ## On a tab that has a TARGET
 

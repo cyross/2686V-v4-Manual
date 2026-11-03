@@ -138,4 +138,4 @@ than lists of values, so they keep their original format.
 - **Presets (`.xml`)** — can be read. Open one and save it again to move it to
   the new format
 - **Parameter files** — converted automatically when you open them. See
-  [Converting older files](/2686V_2686VFX/en/files/convert/)
+  [Converting older files](/2686V-v4-Manual/en/files/convert/)

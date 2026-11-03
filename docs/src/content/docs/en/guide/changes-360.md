@@ -50,7 +50,7 @@ defaults to **C3 (60)**.
   key assignment leave the current assignment untouched.
 - The automation parameters are `MOD_KEYASSIGN_MODE` and `MOD_KEY_*` (one per target).
 
-See [Modulating the output](/2686V_2686VFX/en/fx/mod/#key-assign--which-key-drives-the-modulation) for details.
+See [Modulating the output](/2686V-v4-Manual/en/fx/mod/#key-assign--which-key-drives-the-modulation) for details.
 
 ## Controls in a switched-off section are now disabled
 

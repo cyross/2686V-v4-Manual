@@ -51,6 +51,6 @@ step count.
 - WAVE FILE on the WT / WT2 channels
 - WT+ slots (up to 32)
 - OPZX7 operators (when WS is set to `.wt` / `.wt2`)
-- The modulator wave for [WT PITCH MOD](/2686V_2686VFX/en/chips/common/#wt-pitch-mod)
+- The modulator wave for [WT PITCH MOD](/2686V-v4-Manual/en/chips/common/#wt-pitch-mod)
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

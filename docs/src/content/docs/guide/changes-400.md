@@ -34,7 +34,7 @@ SSG の矩形波（デューティ比）設定で、FC FLUC の下に **More Rea
 
 FC Mode・More Real FC・More Real NES は、どれか 1 つだけ入れられます（すべて切も
 かまいません）。初期状態は切で、既存のパッチの鳴りは変わりません。くわしくは
-[SSG](/2686V_2686VFX/chips/ssg/) を参照してください。
+[SSG](/2686V-v4-Manual/chips/ssg/) を参照してください。
 
 ## 区分の右クリックに複写・読み込み・書き出しを足しました
 
@@ -47,7 +47,7 @@ FC Mode・More Real FC・More Real NES は、どれか 1 つだけ入れられ�
 - **読み込み・書き出し**: UTILITY のその区分の [IM]… / [EX]… と同じです。
   UTILITY のボタンは残しています
 
-くわしくは[区分を右クリック](/2686V_2686VFX/chips/common/#区分を右クリック)を参照してください。
+くわしくは[区分を右クリック](/2686V-v4-Manual/chips/common/#区分を右クリック)を参照してください。
 
 ## SSG SW AMP / PITCH ENV[256] を足しました
 
@@ -63,13 +63,13 @@ FC Mode・More Real FC・More Real NES は、どれか 1 つだけ入れられ�
 
 **[11] で作ったものは読み込むときに [256] へ写します。** R1〜R10 / L1〜L10 が
 1〜10 段に、R11 / L11 が RR / LR になり、同じように鳴ります。くわしくは
-[SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) を
+[SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) を
 参照してください。
 
 ## 6 段の SSG SW AMP ENV をなくしました
 
 3.6.3 までの 6 段（5 段 + リリース）の SSG SW AMP ENV をなくし、
-[SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) にまとめました。
+[SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) にまとめました。
 区分・グラフの「SSG」ボタン・UTILITY の [IM] / [EX]・簡易表示の項目・ADV のカーブの
 対象 SsgSwEnv が無くなっています。
 
@@ -103,7 +103,7 @@ SSG SW AMP ENV[256] と同じ 256 段のエンベロープで、グループの�
   代わりに使います
 
 一番上の **Enable** で入れます。初期状態は切で、既存のパッチの鳴りは変わりません。
-くわしくは [SSG](/2686V_2686VFX/chips/ssg/) を参照してください。
+くわしくは [SSG](/2686V-v4-Manual/chips/ssg/) を参照してください。
 
 ## FM 音源のオペレーターに TL ENV を足しました
 
@@ -112,7 +112,7 @@ SSG SW AMP ENV[256] と同じ 256 段のエンベロープで、グループの�
 レジスタ値です。オペレーターの AMP ENV 区分のすぐ下にあります。
 
 一番上の **Enable** で入れます。初期状態は切で、既存のパッチの鳴りは変わりません。
-くわしくは [PARAM ENV\[256\]](/2686V_2686VFX/chips/common/#param-env256) を参照してください（4.3.0 で TL ENV は PARAM ENV の指し先 TL になりました）。
+くわしくは [PARAM ENV\[256\]](/2686V-v4-Manual/chips/common/#param-env256) を参照してください（4.3.0 で TL ENV は PARAM ENV の指し先 TL になりました）。
 
 ## FM 音源のチャンネルに ALG ENV を足しました
 
@@ -121,7 +121,7 @@ ALG 版で、ALGORITHM/FEEDBACK の FEEDBACK の下にあります。発音の�
 といった使い方ができます。
 
 一番上の **Enable** で入れます。初期状態は切で、既存のパッチの鳴りは変わりません。
-くわしくは [ALG ENV](/2686V_2686VFX/chips/common/#alg-env) を参照してください。
+くわしくは [ALG ENV](/2686V-v4-Manual/chips/common/#alg-env) を参照してください。
 
 ## [[TAP SEQUENCER]] を足しました
 
@@ -135,7 +135,7 @@ ALG 版で、ALGORITHM/FEEDBACK の FEEDBACK の下にあります。発音の�
 **Enable** で入れます。初期状態は切で、既存のパッチの鳴りは変わりません。
 簡易表示モードでは隠れます。出したままにしたいときは、SETTINGS の簡易表示モードカスタマイズで
 **TAP SEQUENCER** を入れてください (2686VFX の AMP / PITCH SEQUENCER の枠も同じです)。
-くわしくは [TAP SEQUENCER](/2686V_2686VFX/chips/common/#tap-sequencer) を参照してください。
+くわしくは [TAP SEQUENCER](/2686V-v4-Manual/chips/common/#tap-sequencer) を参照してください。
 
 ## オペレーター / パッドのグラフを大きくしました
 
@@ -155,7 +155,7 @@ OPZX7S / RHYTHM が横 4 枚ずつで、絵の縦横比は大きな絵とそろ�
 
 ADV のカーブ編集で、パラメータごとに **CUT・COPY・PASTE・DUPLICATE・CLEAR** を使えるように
 しました。PASTE は Position・Target を問わず貼れ、DUPLICATE は同じ Target のほかのパラメータへ
-まとめて写せます。くわしくは [ADV](/2686V_2686VFX/chips/adv/) を参照してください。
+まとめて写せます。くわしくは [ADV](/2686V-v4-Manual/chips/adv/) を参照してください。
 
 ## TARGET の帯に板を敷きました
 

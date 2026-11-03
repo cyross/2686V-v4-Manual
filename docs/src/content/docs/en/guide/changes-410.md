@@ -36,7 +36,7 @@ No / START / END / COUNT. The section grows taller as sets are added.
 - The sets are saved with the step table in presets, the DAW state, channel parameters and the
   section's parameter file (`loopMode` / `loops`)
 
-See [LOOP MODE – Rich Mode](/2686V_2686VFX/en/chips/common/#loop-mode--rich-mode) for details.
+See [LOOP MODE – Rich Mode](/2686V-v4-Manual/en/chips/common/#loop-mode--rich-mode) for details.
 
 ## LOOP for the TAP SEQUENCER
 
@@ -50,7 +50,7 @@ advances on each key press can go back.
 - Off by default, so existing sounds do not change. It is also saved in the section's parameter
   file (`loop` / `loops`)
 
-See [TAP SEQUENCER](/2686V_2686VFX/en/chips/common/#tap-sequencer) for details.
+See [TAP SEQUENCER](/2686V-v4-Manual/en/chips/common/#tap-sequencer) for details.
 
 ## The TAP SEQUENCER shows the current step, and gains SKIP
 

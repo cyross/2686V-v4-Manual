@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/logos/OPLV.png" alt="OPLV ロゴ" width="128" height="128" />
+	<img src="/2686V-v4-Manual/logos/OPLV.png" alt="OPLV ロゴ" width="128" height="128" />
 	<figcaption>ロゴ</figcaption>
 </figure>
 
@@ -17,12 +17,12 @@ YMF262 (OPL3) が入っています。2 オペレータの素直な音と、4 �
 ## プラグイン表示
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/plugin/OPLV.png" alt="OPLV プラグイン全景" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/OPLV.png" alt="OPLV プラグイン全景" width="1426" height="738" />
 	<figcaption>プラグイン全景</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/about/OPLV.png" alt="OPLV ABOUTタブ" width="387" height="504" />
+	<img src="/2686V-v4-Manual/ui/about/OPLV.png" alt="OPLV ABOUTタブ" width="387" height="504" />
 	<figcaption>ABOUTタブ</figcaption>
 </figure>
 
@@ -32,17 +32,17 @@ YMF262 (OPL3) が入っています。2 オペレータの素直な音と、4 �
 
 | チャンネル | |
 | --- | :---: |
-| [OPL](/2686V_2686VFX/chips/opl/) | ✔ |
-| [OPL3](/2686V_2686VFX/chips/opl3/) | ✔ |
+| [OPL](/2686V-v4-Manual/chips/opl/) | ✔ |
+| [OPL3](/2686V-v4-Manual/chips/opl3/) | ✔ |
 
 各チャンネルの中身は、それぞれのページを参照してください。どのチャンネルにも
-同じ形で出てくる区分は [共通の区分](/2686V_2686VFX/chips/common/) にまとめてあります。
+同じ形で出てくる区分は [共通の区分](/2686V-v4-Manual/chips/common/) にまとめてあります。
 
 ## カーブ編集（ADV）
 
 **使えます。**
 
-詳しくは [カーブ編集](/2686V_2686VFX/chips/adv/) を参照してください。
+詳しくは [カーブ編集](/2686V-v4-Manual/chips/adv/) を参照してください。
 
 ## こんなときに
 
@@ -60,9 +60,9 @@ YMF262 (OPL3) が入っています。2 オペレータの素直な音と、4 �
 置いても、そのプラグインのものだけが一覧に出ます。パラメータファイルは
 **プラグインをまたいで読めます**。
 
-置き場所は [ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。
 
 :::note
 チャンネルを絞ったぶん、**同時に何本も挿したときの負荷が軽くなります**。
-全部入りが要るときは [2686V](/2686V_2686VFX/plugins/2686v/) を使ってください。
+全部入りが要るときは [2686V](/2686V-v4-Manual/plugins/2686v/) を使ってください。
 :::

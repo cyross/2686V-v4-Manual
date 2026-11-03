@@ -75,13 +75,13 @@ Available on every channel, operator and rhythm pad.
 | **Noise reduction** | — | ✔ |
 
 The processing order can be rearranged, and the order file
-[can be read across plugins](/2686V_2686VFX/en/files/format/).
+[can be read across plugins](/2686V-v4-Manual/en/files/format/).
 
 ## 2686VFX: modulating the output
 
 This one is unique to 2686VFX. The instruments' envelopes and LFO can be applied
 to the output itself, driven from a MIDI keyboard. See
-[2686VFX (the effect)](/2686V_2686VFX/en/plugins/fx-plugin/) for details.
+[2686VFX (the effect)](/2686V-v4-Manual/en/plugins/fx-plugin/) for details.
 
 | Panel | What it moves |
 | --- | --- |

@@ -21,8 +21,8 @@ existing patches sound the same.
 | FORM's NOISE | **NOISE: Use VALUE** (**N.VALUE** instead of N.FREQ) | Tn: 0–31, Fnois = 667000 ÷ (32 × Tn) |
 
 A value of 0 counts as 1, as on the chip. See
-[SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#setting-it-with-the-chips-value--value) and
-[SSG](/2686V_2686VFX/en/chips/ssg/#setting-them-with-the-chips-values--value).
+[SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#setting-it-with-the-chips-value--value) and
+[SSG](/2686V-v4-Manual/en/chips/ssg/#setting-them-with-the-chips-values--value).
 
 ## STEPS on the level envelopes, WT PITCH MOD and WT AMP MOD
 
@@ -51,7 +51,7 @@ as N88-BASIC(86) numbers them: 0 on screen is 31 inside for AR. MML input reads
 them the same way.
 
 Only the display changes; the sound and the parameter values do not. See
-[N88-BASIC(86)-style display](/2686V_2686VFX/en/guide/screen/#n88-basic86-style-display).
+[N88-BASIC(86)-style display](/2686V-v4-Manual/en/guide/screen/#n88-basic86-style-display).
 
 ## 2686VFX: no more blip when you stop playback
 
@@ -170,11 +170,11 @@ bit depth its hardware decodes to.
 
 The noise reduction from the instruments' QUALITY(PCM) is now available in 2686VFX.
 
-- A new effect, **[Noise reduction](/2686V_2686VFX/en/fx/noise-reduction/)** —
+- A new effect, **[Noise reduction](/2686V-v4-Manual/en/fx/noise-reduction/)** —
   QUALITY(PCM)'s **GATE** (pulls quiet sound down to 0) and **LPF** (high cut).
   **RATE** sets where the LPF cuts (or the host's rate, with **RATE: Bypass** on). Place it after the PCM bit crusher with the
   same RATE and it acts just as it does in the instruments
-- **NR: Resample** in the **[PCM bit crusher](/2686V_2686VFX/en/fx/pcm-bitcrusher/)** —
+- **NR: Resample** in the **[PCM bit crusher](/2686V-v4-Manual/en/fx/pcm-bitcrusher/)** —
   cuts the highs before decimating so they do not alias. It only makes sense
   together with the decimation, so it lives inside the crusher
 
@@ -199,7 +199,7 @@ When you drop several files at once, they load in order.
 ## Cut, copy and paste parameters
 
 Parameters can now be cut, copied, pasted and cleared, by channel, by operator /
-pad, or by section. See [EDIT](/2686V_2686VFX/en/chips/common/#edit) for the
+pad, or by section. See [EDIT](/2686V-v4-Manual/en/chips/common/#edit) for the
 details.
 
 - An **EDIT section** (below MIDI) with **CUT / COPY / PASTE / CLEAR**, working

@@ -74,4 +74,4 @@ Colours you change are saved to a file and are still there next time. They are
 separate from presets, so **loading a preset does not change your colours**.
 
 For where the file lives, see
-[File formats and locations](/2686V_2686VFX/en/files/format/).
+[File formats and locations](/2686V-v4-Manual/en/files/format/).

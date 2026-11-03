@@ -33,7 +33,7 @@ Rich Mode では、組を **LP.TARGET** で選んで START / END / COUNT で直�
 - 組は段の表と一緒に、プリセット・DAW の状態・チャンネルパラメータ・区分のパラメータファイル
   （`loopMode` / `loops`）へ保存します
 
-くわしくは [LOOP MODE — Rich Mode](/2686V_2686VFX/chips/common/#loop-mode--rich-mode) を参照してください。
+くわしくは [LOOP MODE — Rich Mode](/2686V-v4-Manual/chips/common/#loop-mode--rich-mode) を参照してください。
 
 ## TAP SEQUENCER に LOOP を足しました
 
@@ -47,7 +47,7 @@ STEPS の下に **LOOP** を置きました。上と同じ START・END・COUNT �
 - 初期値は切で、これまでの鳴りは変わりません。区分のパラメータファイルにも保存します
   （`loop` / `loops`）
 
-くわしくは [TAP SEQUENCER](/2686V_2686VFX/chips/common/#tap-sequencer) を参照してください。
+くわしくは [TAP SEQUENCER](/2686V-v4-Manual/chips/common/#tap-sequencer) を参照してください。
 
 ## TAP SEQUENCER の段の出し方を改め、SKIP を足しました
 

@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 // GitHub Pages はリポジトリ名の下に置かれるので base が要る。
-// https://cyross.github.io/2686V_2686VFX/
+// https://cyross.github.io/2686V-v4-Manual/
 // サイドバーの表示・非表示。
 //
 // 描き直す前に当てないと、閉じている人の画面で一瞬サイドバーが見えてしまう
@@ -53,7 +53,7 @@ const sidebarToggleScript = `
 
 export default defineConfig({
 	site: 'https://cyross.github.io',
-	base: '/2686V_2686VFX',
+	base: '/2686V-v4-Manual',
 	integrations: [
 		starlight({
 			title: {
@@ -89,7 +89,7 @@ export default defineConfig({
 				{
 					icon: 'github',
 					label: 'GitHub',
-					href: 'https://github.com/cyross/2686V_2686VFX',
+					href: 'https://github.com/cyross/2686V-v4-Manual',
 				},
 			],
 			// 章立ては、書けたページから順に足していく。

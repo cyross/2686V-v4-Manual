@@ -92,7 +92,7 @@ feedback set independently per operator. Curve editing is standard.
 
 A sound built on OPNA / OPN / OPL / OPL3 / OPM can be brought into OPZX7S with
 **[IM]FM Params**, so you can start from a real-chip patch and add operators to
-it ([passing sounds](/2686V_2686VFX/en/chips/common/#passing-sounds-between-the-fm-chips-and-opzx7s)).
+it ([passing sounds](/2686V-v4-Manual/en/chips/common/#passing-sounds-between-the-fm-chips-and-opzx7s)).
 
 ### You want to make audio you already have sound retro
 

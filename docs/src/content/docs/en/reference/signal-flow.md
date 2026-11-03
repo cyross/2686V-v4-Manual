@@ -188,7 +188,7 @@ the delay and reverb pick up.
 The modulation follows the same order as in the instruments, split into a pitch
 side and a level side. The pitch side is built differently, though, because
 there is no oscillator: it **changes how fast buffered audio is read back**. See
-[2686VFX (the effect)](/2686V_2686VFX/en/plugins/fx-plugin/) for details.
+[2686VFX (the effect)](/2686V-v4-Manual/en/plugins/fx-plugin/) for details.
 
 ## When no MIDI key is held
 

@@ -23,7 +23,7 @@ is [What to watch for when you move over](#what-to-watch-for-when-you-move-over)
 | OPZX7S | focused on the OPZX7 chip; curve editing is standard |
 | 2686VFX | an effect that processes audio |
 
-See [Choosing a plugin](/2686V_2686VFX/en/plugins/compare/) to pick one.
+See [Choosing a plugin](/2686V-v4-Manual/en/plugins/compare/) to pick one.
 
 ### Files are now JSON and YAML
 
@@ -114,7 +114,7 @@ applied **to the output itself**.
 - Nine kinds of output modulation added, driven from a MIDI keyboard
 - FX order files move freely between it and the instruments
 
-See [2686VFX (the effect)](/2686V_2686VFX/en/plugins/fx-plugin/) for details.
+See [2686VFX (the effect)](/2686V-v4-Manual/en/plugins/fx-plugin/) for details.
 
 ## Elsewhere
 
@@ -154,5 +154,5 @@ format.**
 - **FX order and parameter files are shared**, though, and move freely between
   every plugin
 
-See [File formats and locations](/2686V_2686VFX/en/files/format/) and
-[Converting from the old formats](/2686V_2686VFX/en/files/convert/) for details.
+See [File formats and locations](/2686V-v4-Manual/en/files/format/) and
+[Converting from the old formats](/2686V-v4-Manual/en/files/convert/) for details.

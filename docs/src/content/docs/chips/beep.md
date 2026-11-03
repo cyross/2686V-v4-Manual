@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_beep.png" alt="BEEPチャンネル" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_beep.png" alt="BEEPチャンネル" style="width:600px;" />
 	<figcaption>BEEPチャンネル</figcaption>
 </figure>
 
@@ -43,8 +43,8 @@ BEEP は、**パソコン本体のビープ音**を鳴らすチャンネルで�
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **CLOCK** | もとにするクロック。実機の 4 種 | [`BEEP_TIMERCLOCK`](/2686V_2686VFX/reference/automation/beep/#beep-timerclock) |
-| **Anti-Alias** | 高い音の折り返しを抑える（**独自**） | [`BEEP_ANTIALIAS`](/2686V_2686VFX/reference/automation/beep/#beep-antialias) |
+| **CLOCK** | もとにするクロック。実機の 4 種 | [`BEEP_TIMERCLOCK`](/2686V-v4-Manual/reference/automation/beep/#beep-timerclock) |
+| **Anti-Alias** | 高い音の折り返しを抑える（**独自**） | [`BEEP_ANTIALIAS`](/2686V-v4-Manual/reference/automation/beep/#beep-antialias) |
 
 ## OPTIONAL — 効果音モード（実機）
 
@@ -57,19 +57,19 @@ BEEP は、**パソコン本体のビープ音**を鳴らすチャンネルで�
 ## 共通の区分
 
 以下は音源に依らない部分です。それぞれの詳しい説明は
-[共通の区分](/2686V_2686VFX/chips/common/) にまとめてあります。
+[共通の区分](/2686V-v4-Manual/chips/common/) にまとめてあります。
 
 音色は単純ですが、**動かす仕組みはひととおり揃っています。**
 
 | 区分 | 内容 |
 | --- | --- |
-| [**ENVELOPE**](/2686V_2686VFX/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-pitch-env256) |
-| [**WT PITCH MOD**](/2686V_2686VFX/chips/common/#wt-pitch-mod) | 波形メモリによる音程の変調 |
-| [**WT AMP MOD**](/2686V_2686VFX/chips/common/#wt-amp-mod) | 波形メモリによる音量の変調 |
-| [**LFO**](/2686V_2686VFX/chips/common/#lfo) | 音量・音程を周期的に揺らす |
-| [**MUL/DET**](/2686V_2686VFX/chips/common/#muldet) | 音程をずらす |
-| [**UNISON/HARMONY**](/2686V_2686VFX/chips/common/#unisonharmony) | 同じ音を重ねて厚くする |
-| [**UTILITY**](/2686V_2686VFX/chips/common/#utility) | パラメータの読み書き |
+| [**ENVELOPE**](/2686V-v4-Manual/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-pitch-env256) |
+| [**WT PITCH MOD**](/2686V-v4-Manual/chips/common/#wt-pitch-mod) | 波形メモリによる音程の変調 |
+| [**WT AMP MOD**](/2686V-v4-Manual/chips/common/#wt-amp-mod) | 波形メモリによる音量の変調 |
+| [**LFO**](/2686V-v4-Manual/chips/common/#lfo) | 音量・音程を周期的に揺らす |
+| [**MUL/DET**](/2686V-v4-Manual/chips/common/#muldet) | 音程をずらす |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/chips/common/#unisonharmony) | 同じ音を重ねて厚くする |
+| [**UTILITY**](/2686V-v4-Manual/chips/common/#utility) | パラメータの読み書き |
 
 :::tip[素朴な音ほど動かしがい]
 BEEP は元の音が単純なぶん、**エンベロープの効果がそのまま聞こえます。**
@@ -82,5 +82,5 @@ SSG ソフトウェアエンベロープで細かく刻む、ピッチエンベ�
 ## オートメーション
 
 BEEP が DAW へ出すパラメータの一覧は
-[BEEP のオートメーション](/2686V_2686VFX/reference/automation/beep/) に
+[BEEP のオートメーション](/2686V-v4-Manual/reference/automation/beep/) に
 あります。ID・型・範囲・初期値が並びます。

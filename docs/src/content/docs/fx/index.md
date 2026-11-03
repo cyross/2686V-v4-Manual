@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/fx_pane.png" alt="FXペイン" style="width:200px;" />
+	<img src="/2686V-v4-Manual/ui/parts/fx_pane.png" alt="FXペイン" style="width:200px;" />
 	<figcaption>FXペイン</figcaption>
 </figure>
 
@@ -18,22 +18,22 @@ sidebar:
 
 | 効果 | 中身 |
 | --- | --- |
-| [フィルター](/2686V_2686VFX/fx/filter/) | 決めた高さから上か下かを削る |
-| [3バンドイコライザー](/2686V_2686VFX/fx/eq3band/) | 低い・真ん中・高いの量を上げ下げする |
-| [トレモロ](/2686V_2686VFX/fx/tremolo/) | 音量を周期的に揺らす |
-| [ビブラート](/2686V_2686VFX/fx/vibrato/) | 音程を周期的に揺らす |
-| [ビットクラッシャー](/2686V_2686VFX/fx/bitcrusher/) | ビット数と間引きで粗くする |
-| [ディレイ](/2686V_2686VFX/fx/delay/) | 音を遅らせて繰り返す |
-| [リバーブ](/2686V_2686VFX/fx/reverb/) | 広さの響きを足す |
-| [SFCエコー](/2686V_2686VFX/fx/sfc-echo/) | 実機ゆずりの、係数で作るエコー |
-| [PCMビットクラッシャー](/2686V_2686VFX/fx/pcm-bitcrusher/) | 音源の QUALITY と同じ刻みで粗くする（**2686VFX だけ**） |
-| [ノイズリダクション](/2686V_2686VFX/fx/noise-reduction/) | QUALITY(PCM) のゲートと高域カット（**2686VFX だけ**） |
+| [フィルター](/2686V-v4-Manual/fx/filter/) | 決めた高さから上か下かを削る |
+| [3バンドイコライザー](/2686V-v4-Manual/fx/eq3band/) | 低い・真ん中・高いの量を上げ下げする |
+| [トレモロ](/2686V-v4-Manual/fx/tremolo/) | 音量を周期的に揺らす |
+| [ビブラート](/2686V-v4-Manual/fx/vibrato/) | 音程を周期的に揺らす |
+| [ビットクラッシャー](/2686V-v4-Manual/fx/bitcrusher/) | ビット数と間引きで粗くする |
+| [ディレイ](/2686V-v4-Manual/fx/delay/) | 音を遅らせて繰り返す |
+| [リバーブ](/2686V-v4-Manual/fx/reverb/) | 広さの響きを足す |
+| [SFCエコー](/2686V-v4-Manual/fx/sfc-echo/) | 実機ゆずりの、係数で作るエコー |
+| [PCMビットクラッシャー](/2686V-v4-Manual/fx/pcm-bitcrusher/) | 音源の QUALITY と同じ刻みで粗くする（**2686VFX だけ**） |
+| [ノイズリダクション](/2686V-v4-Manual/fx/noise-reduction/) | QUALITY(PCM) のゲートと高域カット（**2686VFX だけ**） |
 
-2686VFX にはさらに、[出力への変調](/2686V_2686VFX/fx/mod/) があります。音源が 1 音ごとに
+2686VFX にはさらに、[出力への変調](/2686V-v4-Manual/fx/mod/) があります。音源が 1 音ごとに
 持っているエンベロープや LFO を、入ってきた音そのものへ掛けるものです。
 
 プラグインそのものの紹介は
-[2686VFX (エフェクト)](/2686V_2686VFX/plugins/fx-plugin/) にあります。
+[2686VFX (エフェクト)](/2686V-v4-Manual/plugins/fx-plugin/) にあります。
 
 ## どの効果にもあるもの
 
@@ -47,13 +47,13 @@ MIX を上げてから、つまみを触ってください。バイパスを外�
 変わりません。
 
 全体をまとめて通さない **バイパス**
-（[`FX_BYPASS`](/2686V_2686VFX/reference/automation/fx/#fx-bypass)、初期値オフ）も
+（[`FX_BYPASS`](/2686V-v4-Manual/reference/automation/fx/#fx-bypass)、初期値オフ）も
 別にあります。効果をまとめて外して、元の音と聞き比べるときに使います。
 2686VFX では、入れると効果だけでなく出力への変調と LEVEL も通さず、入って
 きた音をそのまま返します。
 
 2686VFX には、その下に **LEVEL**
-（[`FX_LEVEL`](/2686V_2686VFX/reference/automation/fx-plugin/#fx-level)、0.0〜10.0、初期値 1.0）があり、
+（[`FX_LEVEL`](/2686V-v4-Manual/reference/automation/fx-plugin/#fx-level)、0.0〜10.0、初期値 1.0）があり、
 出力の大きさを倍率で決めます。1.0 でそのままです。つまみの使い方はチャンネルの
 LEVEL と同じで、STEPS で刻みを選べ、N ボタンで値を動かすボタンの並びを出せます。
 
@@ -62,7 +62,7 @@ LEVEL と同じで、STEPS で刻みを選べ、N ボタンで値を動かすボ
 ## 掛かる順番
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/fx/fx_order.png" alt="FXオーダー" style="width:400px;" />
+	<img src="/2686V-v4-Manual/ui/fx/fx_order.png" alt="FXオーダー" style="width:400px;" />
 	<figcaption>FXオーダー</figcaption>
 </figure>
 
@@ -82,11 +82,11 @@ LEVEL と同じで、STEPS で刻みを選べ、N ボタンで値を動かすボ
 
 | 種類 | 拡張子 | 仕様 |
 | --- | --- | --- |
-| 効果の設定 | `.2fx.json` | [エフェクトの設定](/2686V_2686VFX/reference/file-spec/2fx/) |
-| 掛かる順番 | `.fxo.json` | [エフェクトの順番](/2686V_2686VFX/reference/file-spec/fxo/) |
+| 効果の設定 | `.2fx.json` | [エフェクトの設定](/2686V-v4-Manual/reference/file-spec/2fx/) |
+| 掛かる順番 | `.fxo.json` | [エフェクトの順番](/2686V-v4-Manual/reference/file-spec/fxo/) |
 
 ## オートメーション
 
 すべてのつまみは DAW から動かせます。一覧は
-[FX](/2686V_2686VFX/reference/automation/fx/)（音源側）と
-[2686VFX](/2686V_2686VFX/reference/automation/fx-plugin/) にあります。
+[FX](/2686V-v4-Manual/reference/automation/fx/)（音源側）と
+[2686VFX](/2686V-v4-Manual/reference/automation/fx-plugin/) にあります。

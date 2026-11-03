@@ -75,7 +75,7 @@ other base is tried too, so files written either way still load.
 
 **The automation names are used as the keys**, with the values held as text.
 Names, types and ranges are in the
-[automation reference](/2686V_2686VFX/en/reference/automation/).
+[automation reference](/2686V-v4-Manual/en/reference/automation/).
 
 **Any parameter you leave out keeps its current value.** A preset can carry only
 the channels you actually use. Names of channels a plugin does not have are
@@ -84,7 +84,7 @@ skipped, so a preset made on 2686V can be loaded on 26V.
 :::note[Presets from before 3.0.0]
 They used to be XML. Reading them is still supported, so anything you built up
 still works. Writing only produces the new form. See
-[converting the old format](/2686V_2686VFX/en/files/convert/).
+[converting the old format](/2686V-v4-Manual/en/files/convert/).
 :::
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

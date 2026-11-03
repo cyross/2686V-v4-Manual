@@ -36,8 +36,8 @@ once. It is there so that levels stay even while you move between chips.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **LEVEL** | Level of the whole channel | 0 – 10 | 1 | [`SSG_LEVEL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-level) |
-| **DELAY** | Ours. How long after the key before it starts, in seconds | 0 – 60 | 0 | [`SSG_DELAY`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-delay) |
+| **LEVEL** | Level of the whole channel | 0 – 10 | 1 | [`SSG_LEVEL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-level) |
+| **DELAY** | Ours. How long after the key before it starts, in seconds | 0 – 60 | 0 | [`SSG_DELAY`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-delay) |
 
 ## QUALITY
 
@@ -46,8 +46,8 @@ of period gear. Lower numbers are coarser.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **BIT RATE** | Bit depth. 12 steps, from 4-bit (16 levels) to Raw (no drop) | 1 – 12 | 9 | [`SSG_BIT`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-bit) |
-| **SMP.RATE** | Sample rate. 15 steps, from 96kHz down to 2kHz | 1 – 15 | 2 | [`SSG_RATE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-rate) |
+| **BIT RATE** | Bit depth. 12 steps, from 4-bit (16 levels) to Raw (no drop) | 1 – 12 | 9 | [`SSG_BIT`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-bit) |
+| **SMP.RATE** | Sample rate. 15 steps, from 96kHz down to 2kHz | 1 – 15 | 2 | [`SSG_RATE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-rate) |
 
 To lean towards the sound of the 1980s, bring BIT down and take RATE down with
 it.
@@ -57,10 +57,10 @@ it.
 QUALITY and QUALITY(PCM) start with a **DAC** row (since 3.6.3). Pick a machine and
 press **Apply** to set BIT RATE, SMP.RATE and INTERP to match that machine's output in
 one go. The machine itself is not saved, only the values it set. The settings for
-each machine are listed in [What changed in v3.6.3](/2686V_2686VFX/en/guide/changes-363/#quality-gains-a-dac-row).
+each machine are listed in [What changed in v3.6.3](/2686V-v4-Manual/en/guide/changes-363/#quality-gains-a-dac-row).
 
 The full list of what you can pick is under
-[QUALITY lists](/2686V_2686VFX/en/reference/lists-quality/).
+[QUALITY lists](/2686V-v4-Manual/en/reference/lists-quality/).
 
 ### CHIP DAC — run the sound through the real DAC
 
@@ -111,13 +111,13 @@ storage scheme the hardware actually used**.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **BIT RATE** | Bit depth and compression scheme. 21 kinds | 1 – 21 | 13 | [`ADPCM_MODE`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-mode) |
-| **SMP.RATE** | Sample rate. 15 steps | 1 – 15 | 9 | [`ADPCM_RATE`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-rate) |
-| **INTERP** | How the gaps are filled on the way back. 7 kinds | 0 – 6 | 1 | [`ADPCM_INTERP`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-interp) |
-| **NR: Resample** | Uses a clean decimation when converting to a compression scheme | on / off | off | [`ADPCM_NR_RESAMPLE`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-nr-resample) |
-| **NR: Gate** | Removes faint noise and DC offset in near-silent passages | on / off | off | [`ADPCM_NR_GATE`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-nr-gate) |
-| **GATE.LV** | The level (dB) where the gate closes | -96 – -24 | -60 | [`ADPCM_NR_GATE_LV`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-nr-gate-lv) |
-| **NR.LPF** | Cuts the high end to tame the grit. Off / Light / Medium / Strong | 1 – 4 | 1 (Off) | [`ADPCM_NR_LPF`](/2686V_2686VFX/en/reference/automation/adpcm/#adpcm-nr-lpf) |
+| **BIT RATE** | Bit depth and compression scheme. 21 kinds | 1 – 21 | 13 | [`ADPCM_MODE`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-mode) |
+| **SMP.RATE** | Sample rate. 15 steps | 1 – 15 | 9 | [`ADPCM_RATE`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-rate) |
+| **INTERP** | How the gaps are filled on the way back. 7 kinds | 0 – 6 | 1 | [`ADPCM_INTERP`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-interp) |
+| **NR: Resample** | Uses a clean decimation when converting to a compression scheme | on / off | off | [`ADPCM_NR_RESAMPLE`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-nr-resample) |
+| **NR: Gate** | Removes faint noise and DC offset in near-silent passages | on / off | off | [`ADPCM_NR_GATE`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-nr-gate) |
+| **GATE.LV** | The level (dB) where the gate closes | -96 – -24 | -60 | [`ADPCM_NR_GATE_LV`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-nr-gate-lv) |
+| **NR.LPF** | Cuts the high end to tame the grit. Off / Light / Medium / Strong | 1 – 4 | 1 (Off) | [`ADPCM_NR_LPF`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-nr-lpf) |
 
 ### What BIT offers
 
@@ -191,16 +191,16 @@ The basic shape of the level. It runs **start level → attack → decay → sus
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Bypass** | **Ours.** Do not apply this envelope | False / True | False | [`SSG_ADSR_BYPASS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-adsr-bypass) |
-| **STL** | Level at the moment the key goes down | 0 – 1 | 0 | [`SSG_STL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-stl) |
-| **AR** | Time to reach full level (seconds) | 0.001 – 10 | 0.001 | [`SSG_AR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ar) |
-| **DR** | Time to fall to sustain (seconds) | 0.001 – 10 | 0.001 | [`SSG_DR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-dr) |
-| **SL** | Level held while the key is down | 0 – 1 | 1 | [`SSG_SL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-sl) |
+| **Bypass** | **Ours.** Do not apply this envelope | False / True | False | [`SSG_ADSR_BYPASS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-adsr-bypass) |
+| **STL** | Level at the moment the key goes down | 0 – 1 | 0 | [`SSG_STL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-stl) |
+| **AR** | Time to reach full level (seconds) | 0.001 – 10 | 0.001 | [`SSG_AR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ar) |
+| **DR** | Time to fall to sustain (seconds) | 0.001 – 10 | 0.001 | [`SSG_DR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-dr) |
+| **SL** | Level held while the key is down | 0 – 1 | 1 | [`SSG_SL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-sl) |
 | **STEPS** | Snaps SL to a fixed step (screen only, not saved) | Free / 1/2–1/256, 1/3, 1/6, 1/7, 1/10, 1/100 | Free | — |
-| **RR** | Time to fade out after release (seconds) | 0.001 – 10 | 0.001 | [`SSG_RR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-rr) |
-| **KOR** | **Ours.** Play the envelope out even after release | False / True | False | [`SSG_KOR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-kor) |
-| **Use Endl** | Ours. Leave sound behind after the release | False / True | False | [`SSG_ENDL_EN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-endl-en) |
-| **ENDL** | Ours. The level held once it is there | 0 – 1 | 0 | [`SSG_ENDL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-endl) |
+| **RR** | Time to fade out after release (seconds) | 0.001 – 10 | 0.001 | [`SSG_RR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-rr) |
+| **KOR** | **Ours.** Play the envelope out even after release | False / True | False | [`SSG_KOR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-kor) |
+| **Use Endl** | Ours. Leave sound behind after the release | False / True | False | [`SSG_ENDL_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-endl-en) |
+| **ENDL** | Ours. The level held once it is there | 0 – 1 | 0 | [`SSG_ENDL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-endl) |
 
 **STEPS** works like the one on LEVEL: it snaps the value to the step you pick
 (from 3.6.3). As the range is 0–1, there is no "by 1" step. SSG HW AMP ENV,
@@ -217,21 +217,21 @@ hardware it was how you moved a level in steps.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Enable** | Use it or not | False / True | False | [`SSG_SSGHWENV_ENABLE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-enable) |
-| **SHAPE** | Shape of the wave. **0–15 are the hardware's, 16 up are ours** | 0 – 43 | 0 | [`SSG_SSGHWENV_SHAPE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-shape) |
-| **PERIOD** | How fast it repeats | 0.1 – 200 | 1 | [`SSG_SSGHWENV_PERIOD`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-period) |
-| **Use VALUE** | Set the speed with VALUE instead of PERIOD | False / True | False | [`SSG_SSGHWENV_VALUE_ON`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-value-on) |
-| **VALUE** | The chip's envelope value Te: 667000 ÷ (512 × Te) Hz | 0 – 65535 | 1303 | [`SSG_SSGHWENV_VALUE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-value) |
-| **MIN** | **Ours.** Bottom of the range it moves in | 0 – 1 | 0 | [`SSG_SSGHWENV_MIN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-min) |
-| **MAX** | **Ours.** Top of the range it moves in | 0 – 1 | 1 | [`SSG_SSGHWENV_MAX`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-max) |
+| **Enable** | Use it or not | False / True | False | [`SSG_SSGHWENV_ENABLE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-enable) |
+| **SHAPE** | Shape of the wave. **0–15 are the hardware's, 16 up are ours** | 0 – 43 | 0 | [`SSG_SSGHWENV_SHAPE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-shape) |
+| **PERIOD** | How fast it repeats | 0.1 – 200 | 1 | [`SSG_SSGHWENV_PERIOD`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-period) |
+| **Use VALUE** | Set the speed with VALUE instead of PERIOD | False / True | False | [`SSG_SSGHWENV_VALUE_ON`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-value-on) |
+| **VALUE** | The chip's envelope value Te: 667000 ÷ (512 × Te) Hz | 0 – 65535 | 1303 | [`SSG_SSGHWENV_VALUE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-value) |
+| **MIN** | **Ours.** Bottom of the range it moves in | 0 – 1 | 0 | [`SSG_SSGHWENV_MIN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-min) |
+| **MAX** | **Ours.** Top of the range it moves in | 0 – 1 | 1 | [`SSG_SSGHWENV_MAX`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-max) |
 | **STEPS** | Snaps MIN / MAX to a fixed step (screen only, not saved) | Free / 1/2–1/256, 1/3, 1/6, 1/7, 1/10, 1/100 | Free | — |
-| **Smooth** | **Ours.** Round off the corners of the steps | False / True | False | [`SSG_SSGHWENV_SMOOTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwenv-smooth) |
+| **Smooth** | **Ours.** Round off the corners of the steps | False / True | False | [`SSG_SSGHWENV_SMOOTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwenv-smooth) |
 
 The hardware had sixteen shapes over a fixed range. Here there are also versions
 with a different number of steps, sample-and-hold, sine, random, and more.
 
 The full list of shapes is under
-[Waveform lists](/2686V_2686VFX/en/reference/lists-waveform/).
+[Waveform lists](/2686V-v4-Manual/en/reference/lists-waveform/).
 
 #### Setting it with the chip's value — VALUE
 
@@ -248,7 +248,7 @@ The **N** button to the right of VALUE shows value buttons, as on LEVEL: ±1,
 (5211 / 2606 / 1303 / 651 / 326 / 163).
 
 FORM's TONE / NOISE have the same kind of switch (see
-[SSG](/2686V_2686VFX/en/chips/ssg/)).
+[SSG](/2686V-v4-Manual/en/chips/ssg/)).
 
 ### SSG SW AMP ENV[256]
 
@@ -262,29 +262,29 @@ release (sustain; the last step's value is held even with KEEP on). On release i
 
 | Control | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Bypass / Enable** | Use it or not. "Bypass" on a channel, "Enable" on an operator | False / True | True | [`SSG_SSGSW256_BYPASS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-bypass) |
-| **STEP** | Number of steps | 1 – 256 | 10 | [`SSG_SSGSW256_STEPS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-steps) |
-| **KEEP** | Hold each step's starting value instead of sloping between steps | False / True | False | [`SSG_SSGSW256_KEEP`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-keep) |
-| **STRICT R** | End each step after R seconds and the release after RR seconds. When off, a step ends when it reaches its target, so a step with the same value as the previous one ends at once (4.3.0) | False / True | False | [`SSG_SSGSW256_STRICT_R`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-strict-r) |
-| **START NOW** | If the envelope is still running when a key is pressed (such as during the release), start from its current value instead of STL ([below](#start-now--start-from-the-current-value), 4.3.0) | False / True | False | [`SSG_SSGSW256_START_NOW`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-start-now) |
-| **T SYNC** | Take each tick of a RATE step from TICK NOTE (a note length at the host tempo) instead of TICK (seconds) (4.3.0) | False / True | False | [`SSG_SSGSW256_TSYNC`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-tsync) |
-| **LOOP** | Repeat | False / True | False | [`SSG_SSGSW256_LOOP`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-loop) |
-| **LOOP MODE** | How to repeat: Original Mode / Rich Mode ([below](#loop-mode--rich-mode)) | 0 – 1 | 0 (Original) | [`SSG_SSGSW256_LOOPMODE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-loopmode) |
-| **LOOP.TO** | Original Mode. Step to return to | 0 – 254 | 0 | [`SSG_SSGSW256_LOOPTO`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-loopto) |
-| **LOOP.CNT** | Original Mode. How many times. **0 repeats forever** | 0 – 200 | 0 | [`SSG_SSGSW256_LOOPCNT`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-loopcnt) |
+| **Bypass / Enable** | Use it or not. "Bypass" on a channel, "Enable" on an operator | False / True | True | [`SSG_SSGSW256_BYPASS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-bypass) |
+| **STEP** | Number of steps | 1 – 256 | 10 | [`SSG_SSGSW256_STEPS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-steps) |
+| **KEEP** | Hold each step's starting value instead of sloping between steps | False / True | False | [`SSG_SSGSW256_KEEP`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-keep) |
+| **STRICT R** | End each step after R seconds and the release after RR seconds. When off, a step ends when it reaches its target, so a step with the same value as the previous one ends at once (4.3.0) | False / True | False | [`SSG_SSGSW256_STRICT_R`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-strict-r) |
+| **START NOW** | If the envelope is still running when a key is pressed (such as during the release), start from its current value instead of STL ([below](#start-now--start-from-the-current-value), 4.3.0) | False / True | False | [`SSG_SSGSW256_START_NOW`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-start-now) |
+| **T SYNC** | Take each tick of a RATE step from TICK NOTE (a note length at the host tempo) instead of TICK (seconds) (4.3.0) | False / True | False | [`SSG_SSGSW256_TSYNC`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-tsync) |
+| **LOOP** | Repeat | False / True | False | [`SSG_SSGSW256_LOOP`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-loop) |
+| **LOOP MODE** | How to repeat: Original Mode / Rich Mode ([below](#loop-mode--rich-mode)) | 0 – 1 | 0 (Original) | [`SSG_SSGSW256_LOOPMODE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-loopmode) |
+| **LOOP.TO** | Original Mode. Step to return to | 0 – 254 | 0 | [`SSG_SSGSW256_LOOPTO`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-loopto) |
+| **LOOP.CNT** | Original Mode. How many times. **0 repeats forever** | 0 – 200 | 0 | [`SSG_SSGSW256_LOOPCNT`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-loopcnt) |
 | **LP.TARGET** / **START** / **END** / **COUNT** | Rich Mode. The loop set you edit, and its START, END and COUNT | 1 – number of sets / 1 – STEP / 1 – STEP / 0 – 200 | — | — (kept in a table) |
 | **ADD** / **DELETE** | Rich Mode. Add or remove a loop set (up to 256) | — | — | — |
 | **R.TARGET** / **RATE** | The step whose R you edit, and its time (seconds). On a RATE step, the time limit | 1 – STEP / 0.001 – 10 | — / 0.001 | — (kept in a table) |
 | **MODE** | How the R.TARGET step moves: TIME (reach L in R seconds) / RATE (move toward L by DELTA) ([below](#mode--rate-steps-move-by-a-fixed-amount), 4.3.0) | TIME / RATE | TIME | — (kept in a table) |
 | **DELTA** | How far a RATE step moves: per second when TICK is 0, otherwise per tick | 0 – 1 | 0 | — (kept in a table) |
 | **TICK** / **TICK NOTE** | Length of a tick of a RATE step. TICK is in seconds (0 moves smoothly); TICK NOTE is the note length used with T SYNC (LINEAR moves smoothly) | 0 – 10 / LINEAR, 1/1–1/64T | 0 / LINEAR | — (kept in a table) |
-| **L.TARGET** / **LEVEL** | The step whose L you edit (0 is STL), and its volume | 0 – STEP / 0 – 1 | — / 1 | STL only: [`SSG_SSGSW256_STL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-stl) |
+| **L.TARGET** / **LEVEL** | The step whose L you edit (0 is STL), and its volume | 0 – STEP / 0 – 1 | — / 1 | STL only: [`SSG_SSGSW256_STL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-stl) |
 | **STEPS** | Snap LEVEL, LR and ENDL to fixed steps (screen only, not saved) | free / 1/2–1/256, 1/3, 1/6, 1/7, 1/10, 1/100 | free | — |
-| **RR** | Time from release to reaching LR (seconds) | 0.001 – 10 | 0.001 | [`SSG_SSGSW256_RR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-rr) |
-| **LR** | Volume to head for after release | 0 – 1 | 0 | [`SSG_SSGSW256_LR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-lr) |
+| **RR** | Time from release to reaching LR (seconds) | 0.001 – 10 | 0.001 | [`SSG_SSGSW256_RR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-rr) |
+| **LR** | Volume to head for after release | 0 – 1 | 0 | [`SSG_SSGSW256_LR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-lr) |
 | **RR MODE** / **RR DELTA** / **RR TICK** / **RR NOTE** | How the release moves. Same as a step's MODE / DELTA / TICK / TICK NOTE (with RATE, RR is the time limit; with RR DELTA at 0 it works as TIME) (4.3.0) | — | TIME / 0 / 0 / LINEAR | — (kept in a table) |
-| **Use Endl** | After the release, hold ENDL instead of LR | False / True | False | [`SSG_SSGSW256_ENDL_EN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-endl-en) |
-| **ENDL** | The volume to hold then | 0 – 1 | 0 | [`SSG_SSGSW256_ENDL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgsw256-endl) |
+| **Use Endl** | After the release, hold ENDL instead of LR | False / True | False | [`SSG_SSGSW256_ENDL_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-endl-en) |
+| **ENDL** | The volume to hold then | 0 – 1 | 0 | [`SSG_SSGSW256_ENDL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-endl) |
 
 With 256 × 2 values per envelope, the per-step R / L **are saved as a table in
 presets and channel parameters, not as parameters**, so they can't be automated
@@ -412,7 +412,7 @@ TARGET lists the same parameters as [TAP PARAM SEQUENCER](#tap-param-sequencer).
   name as well, so a file from another channel lands on the same target when the name matches
 - **PRM** in the graph switch shows it on the channel (operator / pad) graph, drawn with the values of the current TARGET.
   While notes play, a **yellow vertical line** shows where the most recent note is (switch it and choose its rate in
-  SETTINGS; see [Screen layout](/2686V_2686VFX/en/guide/screen/#where-the-sound-is-playing-on-the-graphs))
+  SETTINGS; see [Screen layout](/2686V-v4-Manual/en/guide/screen/#where-the-sound-is-playing-on-the-graphs))
 
 #### From TL ENV in 4.2.x and earlier
 
@@ -448,17 +448,17 @@ Moves the pitch over time. Values are in **cents**, from **−4800 to +4800**
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Bypass** | Use it or not | False / True | False | [`SSG_PITCHENV_BYPASS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitchenv-bypass) |
-| **STL** | Pitch at the moment the key goes down | -4800 – 4800 | 0 | [`SSG_PITCH_STL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-stl) |
-| **AR** | Time to reach ATL (seconds) | 0.001 – 10 | 0.001 | [`SSG_PITCH_AR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-ar) |
-| **ATL** | Pitch at the peak | -4800 – 4800 | 0 | [`SSG_PITCH_ATL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-atl) |
-| **DR** | Time to reach SSL (seconds) | 0.001 – 10 | 0.001 | [`SSG_PITCH_DR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-dr) |
-| **SSL** | Pitch held while the key is down | -4800 – 4800 | 0 | [`SSG_PITCH_SSL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-ssl) |
-| **RR** | Time to reach RLL (seconds) | 0.001 – 10 | 0.001 | [`SSG_PITCH_RR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-rr) |
-| **RLL** | Pitch it ends on | -4800 – 4800 | 0 | [`SSG_PITCH_RLL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-rll) |
-| **Use Endl** | Ours. Leave the pitch offset in place after the release | False / True | False | [`SSG_PITCH_ENDL_EN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-endl-en) |
-| **ENDL** | Ours. The pitch held once it is there | -4800 – 4800 | 0 | [`SSG_PITCH_ENDL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-endl) |
-| **KEEP** | Ours. Hold each stage's value instead of sloping between them | False / True | False | [`SSG_PITCH_KEEP`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-pitch-keep) |
+| **Bypass** | Use it or not | False / True | False | [`SSG_PITCHENV_BYPASS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitchenv-bypass) |
+| **STL** | Pitch at the moment the key goes down | -4800 – 4800 | 0 | [`SSG_PITCH_STL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-stl) |
+| **AR** | Time to reach ATL (seconds) | 0.001 – 10 | 0.001 | [`SSG_PITCH_AR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-ar) |
+| **ATL** | Pitch at the peak | -4800 – 4800 | 0 | [`SSG_PITCH_ATL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-atl) |
+| **DR** | Time to reach SSL (seconds) | 0.001 – 10 | 0.001 | [`SSG_PITCH_DR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-dr) |
+| **SSL** | Pitch held while the key is down | -4800 – 4800 | 0 | [`SSG_PITCH_SSL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-ssl) |
+| **RR** | Time to reach RLL (seconds) | 0.001 – 10 | 0.001 | [`SSG_PITCH_RR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-rr) |
+| **RLL** | Pitch it ends on | -4800 – 4800 | 0 | [`SSG_PITCH_RLL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-rll) |
+| **Use Endl** | Ours. Leave the pitch offset in place after the release | False / True | False | [`SSG_PITCH_ENDL_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-endl-en) |
+| **ENDL** | Ours. The pitch held once it is there | -4800 – 4800 | 0 | [`SSG_PITCH_ENDL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-endl) |
+| **KEEP** | Ours. Hold each stage's value instead of sloping between them | False / True | False | [`SSG_PITCH_KEEP`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-pitch-keep) |
 
 Use it to lift the pitch at the very start of a note, or to drop it away like a
 laser.
@@ -472,14 +472,14 @@ and trills.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Enable** | Use it or not | False / True | False | [`SSG_SSGHWPENV_ENABLE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-enable) |
-| **SHAPE** | Shape. The same 44 as SSG HW AMP ENV | 0 – 43 | 0 | [`SSG_SSGHWPENV_SHAPE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-shape) |
-| **PERIOD** | How fast it repeats | 0.1 – 200 | 1 | [`SSG_SSGHWPENV_PERIOD`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-period) |
-| **Use VALUE** | Set the speed with VALUE instead of PERIOD | False / True | False | [`SSG_SSGHWPENV_VALUE_ON`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-value-on) |
-| **VALUE** | The chip's envelope value Te: 667000 ÷ (512 × Te) Hz | 0 – 65535 | 1303 | [`SSG_SSGHWPENV_VALUE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-value) |
-| **MIN** | Bottom of the range, in cents | -4800 – 4800 | 0 | [`SSG_SSGHWPENV_MIN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-min) |
-| **MAX** | Top of the range, in cents | -4800 – 4800 | 1200 | [`SSG_SSGHWPENV_MAX`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-max) |
-| **Smooth** | Round off the corners of the steps | False / True | False | [`SSG_SSGHWPENV_SMOOTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssghwpenv-smooth) |
+| **Enable** | Use it or not | False / True | False | [`SSG_SSGHWPENV_ENABLE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-enable) |
+| **SHAPE** | Shape. The same 44 as SSG HW AMP ENV | 0 – 43 | 0 | [`SSG_SSGHWPENV_SHAPE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-shape) |
+| **PERIOD** | How fast it repeats | 0.1 – 200 | 1 | [`SSG_SSGHWPENV_PERIOD`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-period) |
+| **Use VALUE** | Set the speed with VALUE instead of PERIOD | False / True | False | [`SSG_SSGHWPENV_VALUE_ON`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-value-on) |
+| **VALUE** | The chip's envelope value Te: 667000 ÷ (512 × Te) Hz | 0 – 65535 | 1303 | [`SSG_SSGHWPENV_VALUE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-value) |
+| **MIN** | Bottom of the range, in cents | -4800 – 4800 | 0 | [`SSG_SSGHWPENV_MIN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-min) |
+| **MAX** | Top of the range, in cents | -4800 – 4800 | 1200 | [`SSG_SSGHWPENV_MAX`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-max) |
+| **Smooth** | Round off the corners of the steps | False / True | False | [`SSG_SSGHWPENV_SMOOTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssghwpenv-smooth) |
 
 MIN and MAX are in **cents**; 1200 cents is one octave, so enabling it with the
 defaults sweeps the pitch over an octave. Swapping the two numbers flips the
@@ -487,7 +487,7 @@ direction.
 
 A step in pitch is heard as a jump, so turn Smooth on once PERIOD is high.
 
-The shapes are listed under [Waveforms](/2686V_2686VFX/en/reference/lists-waveform/).
+The shapes are listed under [Waveforms](/2686V-v4-Manual/en/reference/lists-waveform/).
 
 ### SSG SW PITCH ENV[256]
 
@@ -501,19 +501,19 @@ normal (with Use Endl it holds ENDL).
 
 | Control | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Bypass / Enable** | Use it or not | False / True | True | [`SSG_SSGSWP256_BYPASS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-bypass) |
-| **STEP** | Number of steps | 1 – 256 | 10 | [`SSG_SSGSWP256_STEPS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-steps) |
-| **KEEP** | Hold each step's starting value | False / True | False | [`SSG_SSGSWP256_KEEP`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-keep) |
-| **STRICT R** | End each step after R seconds and the release after RR seconds. When off, a step ends when it reaches its target, so a step with the same value as the previous one ends at once (4.3.0) | False / True | False | [`SSG_SSGSWP256_STRICT_R`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-strict-r) |
-| **START NOW** / **T SYNC** | As on AMP ([START NOW](#start-now--start-from-the-current-value), 4.3.0) | False / True | False | [`SSG_SSGSWP256_START_NOW`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-start-now) / [`SSG_SSGSWP256_TSYNC`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-tsync) |
-| **LOOP** / **LOOP MODE** / **LOOP.TO** / **LOOP.CNT** | Repeat. LOOP MODE ([Rich Mode](#loop-mode--rich-mode)) works as on AMP | — | — | [`SSG_SSGSWP256_LOOP`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-loop) etc. |
+| **Bypass / Enable** | Use it or not | False / True | True | [`SSG_SSGSWP256_BYPASS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-bypass) |
+| **STEP** | Number of steps | 1 – 256 | 10 | [`SSG_SSGSWP256_STEPS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-steps) |
+| **KEEP** | Hold each step's starting value | False / True | False | [`SSG_SSGSWP256_KEEP`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-keep) |
+| **STRICT R** | End each step after R seconds and the release after RR seconds. When off, a step ends when it reaches its target, so a step with the same value as the previous one ends at once (4.3.0) | False / True | False | [`SSG_SSGSWP256_STRICT_R`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-strict-r) |
+| **START NOW** / **T SYNC** | As on AMP ([START NOW](#start-now--start-from-the-current-value), 4.3.0) | False / True | False | [`SSG_SSGSWP256_START_NOW`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-start-now) / [`SSG_SSGSWP256_TSYNC`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-tsync) |
+| **LOOP** / **LOOP MODE** / **LOOP.TO** / **LOOP.CNT** | Repeat. LOOP MODE ([Rich Mode](#loop-mode--rich-mode)) works as on AMP | — | — | [`SSG_SSGSWP256_LOOP`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-loop) etc. |
 | **LP.TARGET** / **START** / **END** / **COUNT** / **ADD** / **DELETE** | The Rich Mode loop sets | — | — | — (kept in a table) |
 | **R.TARGET** / **RATE** | The step whose R you edit, and its time (seconds) | 1 – STEP / 0.001 – 10 | — / 0.001 | — (kept in a table) |
 | **MODE** / **DELTA** / **TICK** / **TICK NOTE** | How each step moves. As on AMP ([MODE](#mode--rate-steps-move-by-a-fixed-amount), 4.3.0). DELTA is in cents | — / 0 – 9600 / 0 – 10 / — | TIME / 0 / 0 / LINEAR | — (kept in a table) |
-| **L.TARGET** / **LEVEL** | The step whose L you edit (0 is STL), and its pitch (cents) | 0 – STEP / -4800 – 4800 | — / 0 | STL only: [`SSG_SSGSWP256_STL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-stl) |
-| **RR** / **LR** | Time from release to LR, and the pitch to head for | 0.001 – 10 / -4800 – 4800 | 0.001 / 0 | [`SSG_SSGSWP256_RR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-rr) / [`SSG_SSGSWP256_LR`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-lr) |
+| **L.TARGET** / **LEVEL** | The step whose L you edit (0 is STL), and its pitch (cents) | 0 – STEP / -4800 – 4800 | — / 0 | STL only: [`SSG_SSGSWP256_STL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-stl) |
+| **RR** / **LR** | Time from release to LR, and the pitch to head for | 0.001 – 10 / -4800 – 4800 | 0.001 / 0 | [`SSG_SSGSWP256_RR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-rr) / [`SSG_SSGSWP256_LR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-lr) |
 | **RR MODE** / **RR DELTA** / **RR TICK** / **RR NOTE** | How the release moves. As on AMP (4.3.0) | — | TIME / 0 / 0 / LINEAR | — (kept in a table) |
-| **Use Endl** / **ENDL** | Keep a pitch after the release | — | — | [`SSG_SSGSWP256_ENDL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ssgswp256-endl) |
+| **Use Endl** / **ENDL** | Keep a pitch after the release | — | — | [`SSG_SSGSWP256_ENDL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgswp256-endl) |
 
 **N** next to LEVEL shows pitch buttons (semitone, octave and so on). [11] data from
 3.6.3 and earlier is converted on load, as with AMP (`.ssgSwPEnv11` files load too).
@@ -628,7 +628,7 @@ was.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **SPEED** | Multiplier on the read rate | 0.0001 – 100 | 1 | [`SSG_SPEED`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-speed) |
+| **SPEED** | Multiplier on the read rate | 0.0001 – 100 | 1 | [`SSG_SPEED`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-speed) |
 
 ## HOLD / KEEP – stopping a wave, or playing part of it
 
@@ -654,11 +654,11 @@ nothing.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **HOLD** | On or off | False / True | False | [`SSG_HOLD_EN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-hold-en) |
-| **COUNT** | How many cycles before it stops | 1 – 3000 | 8 | [`SSG_HOLD_CNT`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-hold-cnt) |
-| **TARGET** | Which side is held once stopped | 0 = MIN / 1 = MAX | 1 | [`SSG_HOLD_TGT`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-hold-tgt) |
-| **HOLD MIN** | The lower value | 0 – 1 | 0 | [`SSG_HOLD_MIN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-hold-min) |
-| **HOLD MAX** | The upper value | 0 – 1 | 1 | [`SSG_HOLD_MAX`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-hold-max) |
+| **HOLD** | On or off | False / True | False | [`SSG_HOLD_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-hold-en) |
+| **COUNT** | How many cycles before it stops | 1 – 3000 | 8 | [`SSG_HOLD_CNT`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-hold-cnt) |
+| **TARGET** | Which side is held once stopped | 0 = MIN / 1 = MAX | 1 | [`SSG_HOLD_TGT`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-hold-tgt) |
+| **HOLD MIN** | The lower value | 0 – 1 | 0 | [`SSG_HOLD_MIN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-hold-min) |
+| **HOLD MAX** | The upper value | 0 – 1 | 1 | [`SSG_HOLD_MAX`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-hold-max) |
 
 **Which side is held is a switch, not a reading of the wave.** Stopping on
 whatever value happened to be passing would give a different sound on every
@@ -672,11 +672,11 @@ they are −1.0 to 1.0.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **KEEP** | On or off | False / True | False | [`SSG_KEEP_EN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-keep-en) |
-| **START** | Where the stretch begins | 0 – 1 | 0 | [`SSG_WAVE_ST`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-wave-st) |
-| **KEEP START** | What happens before START | False / True | False | [`SSG_KEEP_ST`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-keep-st) |
-| **END** | Where it ends | 0 – 1 | 1 | [`SSG_WAVE_ED`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-wave-ed) |
-| **KEEP END** | What happens after END | False / True | False | [`SSG_KEEP_ED`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-keep-ed) |
+| **KEEP** | On or off | False / True | False | [`SSG_KEEP_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-keep-en) |
+| **START** | Where the stretch begins | 0 – 1 | 0 | [`SSG_WAVE_ST`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-wave-st) |
+| **KEEP START** | What happens before START | False / True | False | [`SSG_KEEP_ST`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-keep-st) |
+| **END** | Where it ends | 0 – 1 | 1 | [`SSG_WAVE_ED`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-wave-ed) |
+| **KEEP END** | What happens after END | False / True | False | [`SSG_KEEP_ED`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-keep-ed) |
 
 START and END are positions **across one cycle, from 0.0 to 1.0**. END can only
 sit after START.
@@ -693,12 +693,12 @@ the wobble.**
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Enable** | Use it or not | False / True | False | [`SSG_MOD_ENABLE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mod-enable) |
-| **DEPTH** | How deep the wobble goes | 0.1 – 1 | 0.2 | [`SSG_MOD_DEPTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mod-depth) |
+| **Enable** | Use it or not | False / True | False | [`SSG_MOD_ENABLE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mod-enable) |
+| **DEPTH** | How deep the wobble goes | 0.1 – 1 | 0.2 | [`SSG_MOD_DEPTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mod-depth) |
 | **STEPS** | Snaps DEPTH to a fixed step (screen only, not saved); steps below 0.1 go to 0.1 | Free / 1/2–1/256, 1/3, 1/6, 1/7, 1/10, 1/100 | Free | — |
-| **SPEED** | How fast it wobbles | 0.1 – 10 | 1 | [`SSG_MOD_SPEED`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mod-speed) |
-| **SHAPE** | Shape it wobbles with. 9 kinds | 0 – 8 | 0 | [`SSG_MOD_SHAPE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mod-shape) |
-| **Smooth** | Round off the corners of the steps | False / True | True | [`SSG_MOD_WAVE_SMOOTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mod-wave-smooth) |
+| **SPEED** | How fast it wobbles | 0.1 – 10 | 1 | [`SSG_MOD_SPEED`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mod-speed) |
+| **SHAPE** | Shape it wobbles with. 9 kinds | 0 – 8 | 0 | [`SSG_MOD_SHAPE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mod-shape) |
+| **Smooth** | Round off the corners of the steps | False / True | True | [`SSG_MOD_WAVE_SMOOTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mod-wave-smooth) |
 
 The nine shapes are **Sine / FDS Triangle / FDS Saw / FDS Reset / FDS Pulse /
 WS Sweep Up / WS Sweep Down / PCE Wave / FDS Table**. They come from the
@@ -718,14 +718,14 @@ level instead of pitch. The output moves **between MIN and MAX**.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Enable** | Use it or not | False / True | False | [`SSG_AMPMOD_ENABLE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-enable) |
-| **DEPTH** | How far the level is pulled down from MAX | 0 – 1 | 0.5 | [`SSG_AMPMOD_DEPTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-depth) |
+| **Enable** | Use it or not | False / True | False | [`SSG_AMPMOD_ENABLE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-enable) |
+| **DEPTH** | How far the level is pulled down from MAX | 0 – 1 | 0.5 | [`SSG_AMPMOD_DEPTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-depth) |
 | **STEPS** | Snaps DEPTH to a fixed step (screen only, not saved) | Free / 1/2–1/256, 1/3, 1/6, 1/7, 1/10, 1/100 | Free | — |
-| **SPEED** | How fast it wobbles | 0.1 – 10 | 1 | [`SSG_AMPMOD_SPEED`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-speed) |
-| **SHAPE** | Shape it wobbles with. The same 9 as WT PITCH MOD | 0 – 8 | 0 | [`SSG_AMPMOD_SHAPE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-shape) |
-| **MIN** | Bottom of the range | 0 – 1 | 0 | [`SSG_AMPMOD_MIN`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-min) |
-| **MAX** | Top of the range | 0 – 1 | 1 | [`SSG_AMPMOD_MAX`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-max) |
-| **Smooth** | Round off the corners of the steps | False / True | True | [`SSG_AMPMOD_WAVE_SMOOTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-ampmod-wave-smooth) |
+| **SPEED** | How fast it wobbles | 0.1 – 10 | 1 | [`SSG_AMPMOD_SPEED`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-speed) |
+| **SHAPE** | Shape it wobbles with. The same 9 as WT PITCH MOD | 0 – 8 | 0 | [`SSG_AMPMOD_SHAPE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-shape) |
+| **MIN** | Bottom of the range | 0 – 1 | 0 | [`SSG_AMPMOD_MIN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-min) |
+| **MAX** | Top of the range | 0 – 1 | 1 | [`SSG_AMPMOD_MAX`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-max) |
+| **Smooth** | Round off the corners of the steps | False / True | True | [`SSG_AMPMOD_WAVE_SMOOTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ampmod-wave-smooth) |
 
 **DEPTH is how far the level is pulled down from MAX.** Left at 0 nothing
 moves and the sound is unchanged; at 1 the whole MIN to MAX range is used.
@@ -745,19 +745,19 @@ separately**, and you can use just one of them.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **PM Enable** | Apply the wobble on the pitch side | False / True | False | [`SSG_LFO_PM`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-pm) |
-| **FREQ** | Pitch side: how fast it wobbles (Hz) | 0.1 – 50 | 5 | [`SSG_LFO_PM_FREQ`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-pm-freq) |
-| **SHAPE** | Pitch side: shape. 13 kinds | 0 – 12 | 0 | [`SSG_LFO_PG_SHAPE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-pg-shape) |
-| **SY.DELAY** | Pitch side: wait after key-down before it starts | 0 – 255 | 0 | [`SSG_LFO_PM_SYNC_DELAY`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-pm-sync-delay) |
-| **PMS** | How much it reaches the pitch | 0 – 1 | 0 | [`SSG_LFO_PMS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-pms) |
-| **PMD** | Depth on the pitch | 0 – 1 | 0 | [`SSG_LFO_PMD`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-pmd) |
-| **AM Enable** | Apply the wobble on the level side | False / True | False | [`SSG_LFO_AM`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-am) |
-| **FREQ** | Level side: how fast it wobbles (Hz) | 0.1 – 50 | 5 | [`SSG_LFO_AM_FREQ`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-am-freq) |
-| **SHAPE** | Level side: shape. 13 kinds | 0 – 12 | 0 | [`SSG_LFO_EG_SHAPE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-eg-shape) |
-| **SY.DELAY** | Level side: wait after key-down before it starts | 0 – 255 | 0 | [`SSG_LFO_AM_SYNC_DELAY`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-am-sync-delay) |
-| **AMS** | How much it reaches the level | 0 – 1 | 0 | [`SSG_LFO_AMS`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-ams) |
-| **AMD** | Depth on the level | 0 – 1 | 0 | [`SSG_LFO_AMD`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-amd) |
-| **SM.RATIO** | Level side: rounding of the corners | 0.005 – 0.5 | 0.005 | [`SSG_LFO_ASMRT`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-lfo-asmrt) |
+| **PM Enable** | Apply the wobble on the pitch side | False / True | False | [`SSG_LFO_PM`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-pm) |
+| **FREQ** | Pitch side: how fast it wobbles (Hz) | 0.1 – 50 | 5 | [`SSG_LFO_PM_FREQ`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-pm-freq) |
+| **SHAPE** | Pitch side: shape. 13 kinds | 0 – 12 | 0 | [`SSG_LFO_PG_SHAPE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-pg-shape) |
+| **SY.DELAY** | Pitch side: wait after key-down before it starts | 0 – 255 | 0 | [`SSG_LFO_PM_SYNC_DELAY`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-pm-sync-delay) |
+| **PMS** | How much it reaches the pitch | 0 – 1 | 0 | [`SSG_LFO_PMS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-pms) |
+| **PMD** | Depth on the pitch | 0 – 1 | 0 | [`SSG_LFO_PMD`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-pmd) |
+| **AM Enable** | Apply the wobble on the level side | False / True | False | [`SSG_LFO_AM`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-am) |
+| **FREQ** | Level side: how fast it wobbles (Hz) | 0.1 – 50 | 5 | [`SSG_LFO_AM_FREQ`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-am-freq) |
+| **SHAPE** | Level side: shape. 13 kinds | 0 – 12 | 0 | [`SSG_LFO_EG_SHAPE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-eg-shape) |
+| **SY.DELAY** | Level side: wait after key-down before it starts | 0 – 255 | 0 | [`SSG_LFO_AM_SYNC_DELAY`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-am-sync-delay) |
+| **AMS** | How much it reaches the level | 0 – 1 | 0 | [`SSG_LFO_AMS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-ams) |
+| **AMD** | Depth on the level | 0 – 1 | 0 | [`SSG_LFO_AMD`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-amd) |
+| **SM.RATIO** | Level side: rounding of the corners | 0.005 – 0.5 | 0.005 | [`SSG_LFO_ASMRT`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-lfo-asmrt) |
 
 Besides Sine / Saw Up / Saw Down / Square / Triangle / Sample & Hold there are
 shapes that **move once and stop** (Saw Down & One Shot, Triangle & One Shot)
@@ -776,11 +776,11 @@ The part that shifts the pitch.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **MUL** | Multiple, from x0.5 to x15 | 0 – 21 | 2 | [`SSG_MUL`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mul) |
-| **MUL.RATE** | **Ours.** Set the multiple freely | 0.01 – 100 | 1 | [`SSG_MUL_RATIO`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-mul-ratio) |
-| **DT1** | Detune (the hardware's DT) | 0 – 15 | 0 | [`SSG_DT`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-dt) |
-| **DT2** | Coarse detune (the hardware's DT2) | 0 – 3 | 0 | [`SSG_DT3`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-dt3) |
-| **DT3** | **Ours.** Set it freely in cents | -4800 – 4800 | 0 | [`SSG_DT3`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-dt3) |
+| **MUL** | Multiple, from x0.5 to x15 | 0 – 21 | 2 | [`SSG_MUL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mul) |
+| **MUL.RATE** | **Ours.** Set the multiple freely | 0.01 – 100 | 1 | [`SSG_MUL_RATIO`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-mul-ratio) |
+| **DT1** | Detune (the hardware's DT) | 0 – 15 | 0 | [`SSG_DT`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-dt) |
+| **DT2** | Coarse detune (the hardware's DT2) | 0 – 3 | 0 | [`SSG_DT3`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-dt3) |
+| **DT3** | **Ours.** Set it freely in cents | -4800 – 4800 | 0 | [`SSG_DT3`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-dt3) |
 
 The hardware multiples were mostly whole numbers; **MUL.RATE** lets you set one that
 is not. That is how you get bells and metal, where the overtones sit off the
@@ -792,8 +792,8 @@ whole-number ratios.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **Enable** | Use it or not | False / True | False | [`SSG_FIX`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-fix) |
-| **FREQ** | Frequency to sound (Hz) | 0 – 8000 | 440 | [`SSG_FREQ`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-freq) |
+| **Enable** | Use it or not | False / True | False | [`SSG_FIX`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-fix) |
+| **FREQ** | Frequency to sound (Hz) | 0 – 8000 | 440 | [`SSG_FREQ`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-freq) |
 
 Use it when a sound should come out at the same pitch whatever key is pressed,
 the way a drum does. On FM chips you can set it per operator, so fixing just one
@@ -811,14 +811,14 @@ the real chip does.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **VOICES** | How many voices are stacked | 1 – 8 | 1 | [`SSG_UNI_VOICES`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-voices) |
-| **DETUNE** | Overall amount of shift (cents) | -4800 – 4800 | 0 | [`SSG_UNI_DETUNE`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-detune) |
-| **SPREAD** | Spread across the stereo field | 0 – 1 | 0.5 | [`SSG_UNI_SPREAD`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-spread) |
-| **Arpeggio** | Sound them one after another instead of stacking | False / True | False | [`SSG_UNI_ARP`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-arp) |
-| **AR.FREQ** | How fast the arpeggio runs | 1 – 4000 | 60 | [`SSG_UNI_ARPFREQ`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-arpfreq) |
-| **Arp Smooth** | Round off the corners as it switches | False / True | True | [`SSG_UNI_ARPSMTH`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-arpsmth) |
-| **P-SPREAD** | Distance per voice (eight, including the original) | 0 – 1 | 0 | [`SSG_UNI_PDIST[0-7]`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-pdist-0-7) |
-| **P-DETUNE** | Shift per voice (eight, including the original, in cents) | -4800 – 4800 | 0 | [`SSG_UNI_PDET[0-7]`](/2686V_2686VFX/en/reference/automation/ssg/#ssg-uni-pdet-0-7) |
+| **VOICES** | How many voices are stacked | 1 – 8 | 1 | [`SSG_UNI_VOICES`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-voices) |
+| **DETUNE** | Overall amount of shift (cents) | -4800 – 4800 | 0 | [`SSG_UNI_DETUNE`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-detune) |
+| **SPREAD** | Spread across the stereo field | 0 – 1 | 0.5 | [`SSG_UNI_SPREAD`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-spread) |
+| **Arpeggio** | Sound them one after another instead of stacking | False / True | False | [`SSG_UNI_ARP`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-arp) |
+| **AR.FREQ** | How fast the arpeggio runs | 1 – 4000 | 60 | [`SSG_UNI_ARPFREQ`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-arpfreq) |
+| **Arp Smooth** | Round off the corners as it switches | False / True | True | [`SSG_UNI_ARPSMTH`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-arpsmth) |
+| **P-SPREAD** | Distance per voice (eight, including the original) | 0 – 1 | 0 | [`SSG_UNI_PDIST[0-7]`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-pdist-0-7) |
+| **P-DETUNE** | Shift per voice (eight, including the original, in cents) | -4800 – 4800 | 0 | [`SSG_UNI_PDET[0-7]`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-uni-pdet-0-7) |
 
 **The distance and the amount of shift are set per voice.** Pick the voice with
 VOICES: 0 is the original, 1 to 7 are the stacked voices (0 arrived in 3.6.3). Beyond spreading them evenly you can weight them to one
@@ -973,7 +973,7 @@ can also go into a single file.
 moved to [EDIT](#edit) in 3.6.3.
 
 For the formats and where they live, see
-[File formats and locations](/2686V_2686VFX/en/files/format/). Parameter files **can be read
+[File formats and locations](/2686V-v4-Manual/en/files/format/). Parameter files **can be read
 across chips** — an AMP ENV built on OPN can be loaded on SSG.
 
 ### Passing sounds between the FM chips and OPZX7S
@@ -1047,7 +1047,7 @@ anything was approximated, a dialog lists it at the end.**
 
 Almost every knob on this page can be driven from DAW automation. Names, types,
 ranges and defaults are under
-[Automation reference](/2686V_2686VFX/en/reference/automation/).
+[Automation reference](/2686V-v4-Manual/en/reference/automation/).
 
 Curve editing (ADV) is the one exception: there are far too many slots, so it is
-kept out of automation. See [Curve editing](/2686V_2686VFX/en/chips/adv/).
+kept out of automation. See [Curve editing](/2686V-v4-Manual/en/chips/adv/).

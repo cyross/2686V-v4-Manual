@@ -6,11 +6,11 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_wt2.png" alt="WT2 channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_wt2.png" alt="WT2 channel" style="width:600px;" />
 	<figcaption>WT2 channel</figcaption>
 </figure>
 
-WT2 is the same kind of wavetable channel as [WT](/2686V_2686VFX/en/chips/wt/), except that **it holds its values in steps — whole-number notches.**
+WT2 is the same kind of wavetable channel as [WT](/2686V-v4-Manual/en/chips/wt/), except that **it holds its values in steps — whole-number notches.**
 
 Every real wavetable chip held its values at a fixed bit depth: 16 notches at 4 bits, 32 at 5. WT2 copies that arrangement straight across, so you can build **waves at the resolution the hardware had**.
 
@@ -46,9 +46,9 @@ How many points make up one cycle.
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **SIZE** | Samples in one cycle | [`WT2_SIZE`](/2686V_2686VFX/en/reference/automation/wt2/#wt2-size) |
-| **RESOLUTN** | How many notches the values have. 16 / 32 / 64 / 128 / 256 | [`WT2_RES`](/2686V_2686VFX/en/reference/automation/wt2/#wt2-res) |
-| **FORM** | A built-in wave, or one you drew | [`WT2_WAVE`](/2686V_2686VFX/en/reference/automation/wt2/#wt2-wave) |
+| **SIZE** | Samples in one cycle | [`WT2_SIZE`](/2686V-v4-Manual/en/reference/automation/wt2/#wt2-size) |
+| **RESOLUTN** | How many notches the values have. 16 / 32 / 64 / 128 / 256 | [`WT2_RES`](/2686V-v4-Manual/en/reference/automation/wt2/#wt2-res) |
+| **FORM** | A built-in wave, or one you drew | [`WT2_WAVE`](/2686V-v4-Manual/en/reference/automation/wt2/#wt2-wave) |
 
 ### Drawing the wave
 
@@ -83,31 +83,31 @@ The same thing WT has. You can pick from the FDS, WS and PCE families of modulat
 | **SPEED** | Rate, as a ratio against the carrier frequency | 0.1–10.0 (1.0 by default) |
 | **SHAPE** | How it modulates | 9 kinds |
 
-For the details, see [the WT page](/2686V_2686VFX/en/chips/wt/).
+For the details, see [the WT page](/2686V-v4-Manual/en/chips/wt/).
 
 ## Shared sections
 
 The following do not belong to any one chip. They are all described under
-[Shared sections](/2686V_2686VFX/en/chips/common/).
+[Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 | Section | What it does |
 | --- | --- |
-| [**QUALITY**](/2686V_2686VFX/en/chips/common/#quality) | Drops bit depth and sample rate for texture |
-| [**ENVELOPE**](/2686V_2686VFX/en/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-pitch-env256) |
-| [**LFO**](/2686V_2686VFX/en/chips/common/#lfo) | Wobbles level and pitch at a steady rate (the OPZX7S one) |
-| [**MUL/DET**](/2686V_2686VFX/en/chips/common/#muldet) | Shifts the pitch |
-| [**UNISON/HARMONY**](/2686V_2686VFX/en/chips/common/#unisonharmony) | Stacks copies of the note to thicken it |
-| [**UTILITY**](/2686V_2686VFX/en/chips/common/#utility) | Reading and writing parameters |
+| [**QUALITY**](/2686V-v4-Manual/en/chips/common/#quality) | Drops bit depth and sample rate for texture |
+| [**ENVELOPE**](/2686V-v4-Manual/en/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/en/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/en/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/en/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-pitch-env256) |
+| [**LFO**](/2686V-v4-Manual/en/chips/common/#lfo) | Wobbles level and pitch at a steady rate (the OPZX7S one) |
+| [**MUL/DET**](/2686V-v4-Manual/en/chips/common/#muldet) | Shifts the pitch |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/en/chips/common/#unisonharmony) | Stacks copies of the note to thicken it |
+| [**UTILITY**](/2686V-v4-Manual/en/chips/common/#utility) | Reading and writing parameters |
 
-For the details of QUALITY, see [the reference](/2686V_2686VFX/en/reference/lists-quality/).
+For the details of QUALITY, see [the reference](/2686V-v4-Manual/en/reference/lists-quality/).
 
 ## Related pages
 
-- [WT](/2686V_2686VFX/en/chips/wt/) — the version that holds values as real numbers
-- [WT+](/2686V_2686VFX/en/chips/wtplus/) — switches between several waves as it plays
+- [WT](/2686V-v4-Manual/en/chips/wt/) — the version that holds values as real numbers
+- [WT+](/2686V-v4-Manual/en/chips/wtplus/) — switches between several waves as it plays
 
 ## Automation
 
 The full list of what WT2 exposes to the DAW is under
-[WT2 automation](/2686V_2686VFX/en/reference/automation/wt2/), with IDs, types, ranges and
+[WT2 automation](/2686V-v4-Manual/en/reference/automation/wt2/), with IDs, types, ranges and
 defaults.

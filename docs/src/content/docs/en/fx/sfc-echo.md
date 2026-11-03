@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/fx/fx_sfc_echo.png" alt="SFC echo" style="width:400px;" />
+	<img src="/2686V-v4-Manual/ui/fx/fx_sfc_echo.png" alt="SFC echo" style="width:400px;" />
 	<figcaption>SFC echo</figcaption>
 </figure>
 
@@ -16,9 +16,9 @@ A recreation of the echo built into the SFC's sound hardware. It is a delay with
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **TIME** | How long it is held back (ms) | 0 – 240 | 0 | [`FX_SFCECHO_TIME`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-time) |
-| **FB** | How much is fed back. **Negative values** invert the phase | -1 – 1 | 0 | [`FX_SFCECHO_FB`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fb) |
-| **MIX** | Blend against the dry signal | 0 – 1 | 0 | [`FX_SFCECHO_MIX`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-mix) |
+| **TIME** | How long it is held back (ms) | 0 – 240 | 0 | [`FX_SFCECHO_TIME`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-time) |
+| **FB** | How much is fed back. **Negative values** invert the phase | -1 – 1 | 0 | [`FX_SFCECHO_FB`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fb) |
+| **MIX** | Blend against the dry signal | 0 – 1 | 0 | [`FX_SFCECHO_MIX`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-mix) |
 
 **MIX** is how much of the effect is blended with the dry signal. At 0.0 you hear the input untouched; at 1.0 you hear only the effect.
 
@@ -30,14 +30,14 @@ The filter the repeats pass through. Eight coefficients decide its shape.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | ---: | --- |
-| **COEF0** | Coefficient 0 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF1** | Coefficient 1 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF2** | Coefficient 2 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF3** | Coefficient 3 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF4** | Coefficient 4 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF5** | Coefficient 5 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF6** | Coefficient 6 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
-| **COEF7** | Coefficient 7 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V_2686VFX/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF0** | Coefficient 0 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF1** | Coefficient 1 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF2** | Coefficient 2 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF3** | Coefficient 3 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF4** | Coefficient 4 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF5** | Coefficient 5 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF6** | Coefficient 6 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
+| **COEF7** | Coefficient 7 | -128 – 127 | 0 | [`FX_SFCECHO_FIR_COEF[0-7]`](/2686V-v4-Manual/en/reference/automation/fx-plugin/#fx-sfcecho-fir-coef-0-7) |
 
 ## Where to use it
 
@@ -49,4 +49,4 @@ Being able to put **FB** negative is straight from the hardware. Every repeat fl
 
 All twelve: the eleven instruments (2686V / 2686VLight / 26V / 86V / OPZX7S / OPNV / OPLV / OPMV / WTV / PCMV / PULSEV) and 2686VFX.
 
-For how to change the order, see [About FX](/2686V_2686VFX/en/fx/).
+For how to change the order, see [About FX](/2686V-v4-Manual/en/fx/).

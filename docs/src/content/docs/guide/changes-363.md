@@ -21,8 +21,8 @@ SSG HW AMP ENV / SSG HW PITCH ENV と、SSG・RHYTHM・ADPCM・ADPCM+ の FORM �
 | FORM の NOISE | **NOISE: Use VALUE**（N.FREQ の代わりに **N.VALUE**） | Tn: 0〜31、Fnois = 667000 ÷ (32 × Tn) |
 
 設定値の 0 は、実機と同じく 1 として扱います。くわしくは
-[SSG HW AMP ENV](/2686V_2686VFX/chips/common/#実機の設定値で決める--value) と
-[SSG](/2686V_2686VFX/chips/ssg/#実機の設定値で決める--value) を参照してください。
+[SSG HW AMP ENV](/2686V-v4-Manual/chips/common/#実機の設定値で決める--value) と
+[SSG](/2686V-v4-Manual/chips/ssg/#実機の設定値で決める--value) を参照してください。
 
 ## 音量のエンベロープと WT PITCH MOD / WT AMP MOD に STEPS を足しました
 
@@ -51,7 +51,7 @@ N88-BASIC(86) と同じく大小を逆にして見せます。AR なら画面の
 MML 入力も同じ向きで読みます。
 
 見え方だけの切り替えで、音とパラメータの値は変わりません。くわしくは
-[N88-BASIC(86) 準拠の表示](/2686V_2686VFX/guide/screen/#n88-basic86-準拠の表示) を
+[N88-BASIC(86) 準拠の表示](/2686V-v4-Manual/guide/screen/#n88-basic86-準拠の表示) を
 参照してください。
 
 ## 2686VFX: 再生を止めると一瞬音が鳴るのを直しました
@@ -174,12 +174,12 @@ ADPCM などの方式は選べないので、実機が解いたあとのビッ�
 
 音源の QUALITY(PCM) にあるノイズリダクションを、2686VFX でも使えるようにしました。
 
-- 新しい効果 **[ノイズリダクション](/2686V_2686VFX/fx/noise-reduction/)** —
+- 新しい効果 **[ノイズリダクション](/2686V-v4-Manual/fx/noise-reduction/)** —
   QUALITY(PCM) の **GATE**（小さい音を 0 まで絞る）と **LPF**（高域カット）です。
   LPF がどこで切るかは **RATE** で決めます（**RATE: Bypass** を入れるとホストの
   レートが基準）。PCMビットクラッシャーの後ろに
   並べ、同じ RATE を選ぶと、音源と同じ掛かり方になります
-- **[PCMビットクラッシャー](/2686V_2686VFX/fx/pcm-bitcrusher/)** に **NR: Resample** —
+- **[PCMビットクラッシャー](/2686V-v4-Manual/fx/pcm-bitcrusher/)** に **NR: Resample** —
   間引く前に高域を切って、折り返しを防ぎます。間引きと一緒でないと意味が
   ないので、こちらはビットクラッシャーの中に置きました
 
@@ -205,7 +205,7 @@ ADPCM などの方式は選べないので、実機が解いたあとのビッ�
 
 チャンネル・オペレーター / パッド・区分を単位にして、パラメータを
 切り取り・コピー・貼り付け・初期化できます。くわしくは
-[EDIT](/2686V_2686VFX/chips/common/#edit) を参照してください。
+[EDIT](/2686V-v4-Manual/chips/common/#edit) を参照してください。
 
 - **EDIT 区分**（MIDI の下）に **CUT / COPY / PASTE / CLEAR**。チャンネルの
   グローバル部分（オペレーター・パッドを除く）を写します

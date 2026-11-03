@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/logos/2686VLight.png" alt="2686VLight logo" width="128" height="128" />
+	<img src="/2686V-v4-Manual/logos/2686VLight.png" alt="2686VLight logo" width="128" height="128" />
 	<figcaption>Logo</figcaption>
 </figure>
 
@@ -15,12 +15,12 @@ sidebar:
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/plugin/2686VLight.png" alt="2686VLight, the whole window" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/2686VLight.png" alt="2686VLight, the whole window" width="1426" height="738" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/about/2686VLight.png" alt="2686VLight ABOUT tab" width="386" height="500" />
+	<img src="/2686V-v4-Manual/ui/about/2686VLight.png" alt="2686VLight ABOUT tab" width="386" height="500" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 
@@ -28,24 +28,24 @@ sidebar:
 
 | Channel | |
 | --- | :---: |
-| [OPNA](/2686V_2686VFX/en/chips/opna/) | ✔ |
-| [OPN](/2686V_2686VFX/en/chips/opn/) | ✔ |
-| [OPL](/2686V_2686VFX/en/chips/opl/) | ✔ |
-| [OPL3](/2686V_2686VFX/en/chips/opl3/) | ✔ |
-| [OPM](/2686V_2686VFX/en/chips/opm/) | ✔ |
-| [OPZX7](/2686V_2686VFX/en/chips/opzx7/) | ✔ |
-| [SSG](/2686V_2686VFX/en/chips/ssg/) | ✔ |
-| [WT](/2686V_2686VFX/en/chips/wt/) | ✔ |
-| [WT2](/2686V_2686VFX/en/chips/wt2/) | ✔ |
-| [WT+](/2686V_2686VFX/en/chips/wtplus/) | ✔ |
-| [RHYTHM](/2686V_2686VFX/en/chips/rhythm/) | ✔ |
-| [ADPCM](/2686V_2686VFX/en/chips/adpcm/) | ✔ |
-| [ADPCM+](/2686V_2686VFX/en/chips/adpcmplus/) | ✔ |
-| [BEEP](/2686V_2686VFX/en/chips/beep/) | ✔ |
+| [OPNA](/2686V-v4-Manual/en/chips/opna/) | ✔ |
+| [OPN](/2686V-v4-Manual/en/chips/opn/) | ✔ |
+| [OPL](/2686V-v4-Manual/en/chips/opl/) | ✔ |
+| [OPL3](/2686V-v4-Manual/en/chips/opl3/) | ✔ |
+| [OPM](/2686V-v4-Manual/en/chips/opm/) | ✔ |
+| [OPZX7](/2686V-v4-Manual/en/chips/opzx7/) | ✔ |
+| [SSG](/2686V-v4-Manual/en/chips/ssg/) | ✔ |
+| [WT](/2686V-v4-Manual/en/chips/wt/) | ✔ |
+| [WT2](/2686V-v4-Manual/en/chips/wt2/) | ✔ |
+| [WT+](/2686V-v4-Manual/en/chips/wtplus/) | ✔ |
+| [RHYTHM](/2686V-v4-Manual/en/chips/rhythm/) | ✔ |
+| [ADPCM](/2686V-v4-Manual/en/chips/adpcm/) | ✔ |
+| [ADPCM+](/2686V-v4-Manual/en/chips/adpcmplus/) | ✔ |
+| [BEEP](/2686V-v4-Manual/en/chips/beep/) | ✔ |
 
 What each channel holds is on its own page. The sections that turn up in the
 same shape on every channel are collected under
-[Shared sections](/2686V_2686VFX/en/chips/common/).
+[Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 ## Curve editing (ADV)
 
@@ -70,7 +70,7 @@ Every plugin uses its own preset extension, so you can keep one
 Parameter files, on the other hand, **can be read across plugins**.
 
 For where the files live, see
-[File formats and locations](/2686V_2686VFX/en/files/format/).
+[File formats and locations](/2686V-v4-Manual/en/files/format/).
 
 :::note
 Parameter files and presets have the same shape as 2686V's. Only the curve settings are skipped.

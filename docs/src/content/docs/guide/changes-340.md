@@ -38,7 +38,7 @@ sidebar:
 近い値へ寄せ、**寄せたものを最後にダイアログで知らせます。**
 
 何をどう直すかの一覧は
-[FM 音源と OPZX7S の受け渡し](/2686V_2686VFX/chips/common/#fm-音源と-opzx7s-の受け渡し)
+[FM 音源と OPZX7S の受け渡し](/2686V-v4-Manual/chips/common/#fm-音源と-opzx7s-の受け渡し)
 を参照してください。
 
 ## 大区分 [[AMP ENV]] / [[PITCH ENV]] を足しました
@@ -48,7 +48,7 @@ sidebar:
 長く並び、目で追いにくくなっていたためです。
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/major_category.png" alt="大区分" style="width:212px;" />
+	<img src="/2686V-v4-Manual/ui/parts/major_category.png" alt="大区分" style="width:212px;" />
 	<figcaption>SSG の [[AMP ENV]] を開いたところ</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ sidebar:
 - **最初は閉じています。** OP / CL は、中の区分に合わせて大区分も開閉します
 - 閉じても**音は変わりません**
 
-詳しくは [大区分](/2686V_2686VFX/guide/screen/#大区分--amp-env--pitch-env)
+詳しくは [大区分](/2686V-v4-Manual/guide/screen/#大区分--amp-env--pitch-env)
 を参照してください。
 
 ## 直したもの

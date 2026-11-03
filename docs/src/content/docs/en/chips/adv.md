@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/tab_curve.png" alt="Curve editing mode" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/tab_curve.png" alt="Curve editing mode" style="width:600px;" />
 	<figcaption>Curve editing mode</figcaption>
 </figure>
 
@@ -38,12 +38,12 @@ You settle three things: *where*, *what* and *how*.
 | Target | Values it can change |
 | --- | --- |
 | **RegValue** | AR / DR(D1R) / SL(D1L) / RR / SR(D2R) / TL |
-| [**AmpEnv**](/2686V_2686VFX/en/chips/common/#amp-env) | AR / DR / RR / SR |
-| [**PitchEnv**](/2686V_2686VFX/en/chips/common/#pitch-env) | AR / DR / RR |
-| [**SsgSwEnv256**](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256) | R1–R10 (steps; from step 11 on, R10), R11 (release) and LoopTo |
-| [**SsgSwPEnv256**](/2686V_2686VFX/en/chips/common/#ssg-sw-pitch-env256) | R1–R10 (steps; from step 11 on, R10), R11 (release) and LoopTo |
+| [**AmpEnv**](/2686V-v4-Manual/en/chips/common/#amp-env) | AR / DR / RR / SR |
+| [**PitchEnv**](/2686V-v4-Manual/en/chips/common/#pitch-env) | AR / DR / RR |
+| [**SsgSwEnv256**](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256) | R1–R10 (steps; from step 11 on, R10), R11 (release) and LoopTo |
+| [**SsgSwPEnv256**](/2686V-v4-Manual/en/chips/common/#ssg-sw-pitch-env256) | R1–R10 (steps; from step 11 on, R10), R11 (release) and LoopTo |
 
-It reaches both the register values themselves and the rates of each envelope. For what is inside those envelopes, see [Shared sections](/2686V_2686VFX/en/chips/common/).
+It reaches both the register values themselves and the rates of each envelope. For what is inside those envelopes, see [Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 ## Logic — how
 
@@ -110,8 +110,8 @@ The other way round: when you are after the hardware's sound, **leave it on `lin
 
 Curve editing calculates per sample, so it costs more. **If you are not going to use it, 2686VLight runs lighter.**
 
-For how the plugins differ, see [Choosing a plugin](/2686V_2686VFX/en/plugins/compare/).
+For how the plugins differ, see [Choosing a plugin](/2686V-v4-Manual/en/plugins/compare/).
 
 ## Files
 
-Curve parameters read and write like any other parameters. For the formats, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+Curve parameters read and write like any other parameters. For the formats, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

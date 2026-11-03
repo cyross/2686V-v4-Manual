@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_ssg.png" alt="SSGチャンネル" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_ssg.png" alt="SSGチャンネル" style="width:600px;" />
 	<figcaption>SSGチャンネル</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ SSG は、YM-2203/YM-2608B の SSG 部分(ルーツは、 AY-3-8910 系のいわ
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **FORM** | 矩形波か三角波か | [`SSG_WAVEFORM`](/2686V_2686VFX/reference/automation/ssg/#ssg-waveform) |
+| **FORM** | 矩形波か三角波か | [`SSG_WAVEFORM`](/2686V-v4-Manual/reference/automation/ssg/#ssg-waveform) |
 
 ### 矩形波（デューティ比）設定
 
@@ -92,20 +92,20 @@ PRESET で選べるデューティ比は次の 8 種類です。
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **MODE** | 決まった比から選ぶか、自由に決めるか | [`SSG_DUTY_MODE`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-mode) |
-| **PRESET** | 実機で使われていた比。9 種 | [`SSG_DUTY_PRESET`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-preset) |
-| **RATIO** | 自由に決めるときの比 | [`SSG_DUTY_VAR`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-var) |
-| **Invert Phrase** | 上下を入れ替える | [`SSG_DUTY_INV`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-inv) |
-| **FC Mode** | FC のように、比が細かく揺れる動きにする（**独自**） | [`SSG_DUTY_FC_MODE`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-fc-mode) |
-| **FC FLUC** | その揺れの大きさ | [`SSG_DUTY_FC_FLUC`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-fc-fluc) |
-| **More Real FC** | FC の矩形波の鳴り方にする（**独自**） | [`SSG_DUTY_MORE_FC`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-more-fc) |
-| **More Real NES** | NES の矩形波の鳴り方にする（**独自**） | [`SSG_DUTY_MORE_NES`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-more-nes) |
-| **More Real SSG** | SSG の矩形波の鳴り方にする（**独自**・4.3.0） | [`SSG_DUTY_MORE_SSG`](/2686V_2686VFX/reference/automation/ssg/#ssg-duty-more-ssg) |
+| **MODE** | 決まった比から選ぶか、自由に決めるか | [`SSG_DUTY_MODE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-mode) |
+| **PRESET** | 実機で使われていた比。9 種 | [`SSG_DUTY_PRESET`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-preset) |
+| **RATIO** | 自由に決めるときの比 | [`SSG_DUTY_VAR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-var) |
+| **Invert Phrase** | 上下を入れ替える | [`SSG_DUTY_INV`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-inv) |
+| **FC Mode** | FC のように、比が細かく揺れる動きにする（**独自**） | [`SSG_DUTY_FC_MODE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-fc-mode) |
+| **FC FLUC** | その揺れの大きさ | [`SSG_DUTY_FC_FLUC`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-fc-fluc) |
+| **More Real FC** | FC の矩形波の鳴り方にする（**独自**） | [`SSG_DUTY_MORE_FC`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-more-fc) |
+| **More Real NES** | NES の矩形波の鳴り方にする（**独自**） | [`SSG_DUTY_MORE_NES`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-more-nes) |
+| **More Real SSG** | SSG の矩形波の鳴り方にする（**独自**・4.3.0） | [`SSG_DUTY_MORE_SSG`](/2686V-v4-Manual/reference/automation/ssg/#ssg-duty-more-ssg) |
 
 #### DUTY RATIO ENVELOPE（独自・4.0.0）
 
 グループの一番下にある、デューティ比を時間で動かす 256 段のエンベロープです。
-作りは [SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) と同じで、
+作りは [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) と同じで、
 値が音量ではなく**デューティ比（%）**になります。
 
 - 一番上の **Enable** で入れます。入っているあいだは MODE・PRESET・RATIO・
@@ -151,10 +151,10 @@ More Real FC は、2A03 の三角波を次のように真似ます（4.3.0）。
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **Key Track (Pitch)** | 鍵盤の音程で鳴らす。切ると FQ の高さで固定される | [`SSG_TRI_KEYTRK`](/2686V_2686VFX/reference/automation/ssg/#ssg-tri-keytrk) |
-| **FREQ** | 固定するときの周波数 | [`SSG_TRI_FREQ`](/2686V_2686VFX/reference/automation/ssg/#ssg-tri-freq) |
-| **PEAK** | 三角形の頂点の位置。0.5 で左右対称 | [`SSG_TRI_PEAK`](/2686V_2686VFX/reference/automation/ssg/#ssg-tri-peak) |
-| **More Real FC** | FC の三角波の鳴り方にする（**独自**・4.3.0） | [`SSG_TRI_MORE_FC`](/2686V_2686VFX/reference/automation/ssg/#ssg-tri-more-fc) |
+| **Key Track (Pitch)** | 鍵盤の音程で鳴らす。切ると FQ の高さで固定される | [`SSG_TRI_KEYTRK`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tri-keytrk) |
+| **FREQ** | 固定するときの周波数 | [`SSG_TRI_FREQ`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tri-freq) |
+| **PEAK** | 三角形の頂点の位置。0.5 で左右対称 | [`SSG_TRI_PEAK`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tri-peak) |
+| **More Real FC** | FC の三角波の鳴り方にする（**独自**・4.3.0） | [`SSG_TRI_MORE_FC`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tri-more-fc) |
 
 #### PEAK RATIO ENVELOPE（独自・4.0.0）
 
@@ -187,7 +187,7 @@ More Real FC は、2A03 のノイズを次のように真似ます。
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **More Real FC** | FC のノイズの鳴り方にする（**独自**） | [`SSG_NOISE_MORE_FC`](/2686V_2686VFX/reference/automation/ssg/#ssg-noise-more-fc) |
+| **More Real FC** | FC のノイズの鳴り方にする（**独自**） | [`SSG_NOISE_MORE_FC`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noise-more-fc) |
 
 ## TONE / NOISE / MIX — 音の混ぜ方（実機）
 
@@ -206,15 +206,15 @@ More Real FC は、2A03 のノイズを次のように真似ます。
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **T.LEVEL** | 音の側の量 | [`SSG_TONE`](/2686V_2686VFX/reference/automation/ssg/#ssg-tone) |
-| **N.LEVEL** | ざらつきの側の量 | [`SSG_NOISE`](/2686V_2686VFX/reference/automation/ssg/#ssg-noise) |
-| **N.FREQ** | ざらつきの高さ | [`SSG_NOISEFREQ`](/2686V_2686VFX/reference/automation/ssg/#ssg-noisefreq) |
-| **TONE: Use VALUE** | 鍵盤の音へ T.VALUE から決まる倍率を掛ける | [`SSG_TONE_VALUE_ON`](/2686V_2686VFX/reference/automation/ssg/#ssg-tone-value-on) |
-| **T.VALUE** | 実機のトーンの設定値 To（0〜4095）。倍率は 47 ÷ To（初期値 47 で 1 倍） | [`SSG_TONE_VALUE`](/2686V_2686VFX/reference/automation/ssg/#ssg-tone-value) |
-| **NOISE: Use VALUE** | N.FREQ の代わりに N.VALUE でざらつきの高さを決める | [`SSG_NOISE_VALUE_ON`](/2686V_2686VFX/reference/automation/ssg/#ssg-noise-value-on) |
-| **N.VALUE** | 実機のノイズの設定値 Tn（0〜31）。667000 ÷ (32 × Tn) Hz | [`SSG_NOISE_VALUE`](/2686V_2686VFX/reference/automation/ssg/#ssg-noise-value) |
-| **Noise On Note** | ざらつきの高さを鍵盤に合わせる（**独自**） | [`SSG_NOISE_ON_NOTE`](/2686V_2686VFX/reference/automation/ssg/#ssg-noise-on-note) |
-| **MIX** | 2 つの混ぜ具合。0 で音だけ、1 でざらつきだけ | [`SSG_NOISEMIX`](/2686V_2686VFX/reference/automation/ssg/#ssg-noisemix) |
+| **T.LEVEL** | 音の側の量 | [`SSG_TONE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tone) |
+| **N.LEVEL** | ざらつきの側の量 | [`SSG_NOISE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noise) |
+| **N.FREQ** | ざらつきの高さ | [`SSG_NOISEFREQ`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noisefreq) |
+| **TONE: Use VALUE** | 鍵盤の音へ T.VALUE から決まる倍率を掛ける | [`SSG_TONE_VALUE_ON`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tone-value-on) |
+| **T.VALUE** | 実機のトーンの設定値 To（0〜4095）。倍率は 47 ÷ To（初期値 47 で 1 倍） | [`SSG_TONE_VALUE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-tone-value) |
+| **NOISE: Use VALUE** | N.FREQ の代わりに N.VALUE でざらつきの高さを決める | [`SSG_NOISE_VALUE_ON`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noise-value-on) |
+| **N.VALUE** | 実機のノイズの設定値 Tn（0〜31）。667000 ÷ (32 × Tn) Hz | [`SSG_NOISE_VALUE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noise-value) |
+| **Noise On Note** | ざらつきの高さを鍵盤に合わせる（**独自**） | [`SSG_NOISE_ON_NOTE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noise-on-note) |
+| **MIX** | 2 つの混ぜ具合。0 で音だけ、1 でざらつきだけ | [`SSG_NOISEMIX`](/2686V-v4-Manual/reference/automation/ssg/#ssg-noisemix) |
 
 ### 実機の設定値で決める — VALUE
 
@@ -257,17 +257,17 @@ T.VALUE / N.VALUE の右の **N** ボタンで、値のボタンが出ます（L
 ## そのほかの区分
 
 以下は音源に依らない部分です。それぞれの詳しい説明は
-[共通の区分](/2686V_2686VFX/chips/common/) にまとめてあります。
+[共通の区分](/2686V-v4-Manual/chips/common/) にまとめてあります。
 
 | 区分 | 表記 | 内容 |
 | --- | --- | --- |
-| [**ENVELOPE**](/2686V_2686VFX/chips/common/#envelope) | 独自 | [AMP ENV](/2686V_2686VFX/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-pitch-env256) |
-| [**LFO**](/2686V_2686VFX/chips/common/#lfo) | 独自 | 音量・音程を周期的に揺らす |
-| [**MUL/DET**](/2686V_2686VFX/chips/common/#muldet) | 実機・独自 | 音程をずらす |
-| [**UNISON/HARMONY**](/2686V_2686VFX/chips/common/#unisonharmony) | 独自 | 同じ音を重ねて厚くする |
-| [**QUALITY**](/2686V_2686VFX/chips/common/#quality) | — | ビット数とサンプリング周波数を落として質感を作る |
-| [**EDIT**](/2686V_2686VFX/chips/common/#edit) | 共通 | 切り取り・コピー・貼り付け・初期化と、レベルの一括設定 |
-| [**UTILITY**](/2686V_2686VFX/chips/common/#utility) | 共通 | ファイルの読み書き |
+| [**ENVELOPE**](/2686V-v4-Manual/chips/common/#envelope) | 独自 | [AMP ENV](/2686V-v4-Manual/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-pitch-env256) |
+| [**LFO**](/2686V-v4-Manual/chips/common/#lfo) | 独自 | 音量・音程を周期的に揺らす |
+| [**MUL/DET**](/2686V-v4-Manual/chips/common/#muldet) | 実機・独自 | 音程をずらす |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/chips/common/#unisonharmony) | 独自 | 同じ音を重ねて厚くする |
+| [**QUALITY**](/2686V-v4-Manual/chips/common/#quality) | — | ビット数とサンプリング周波数を落として質感を作る |
+| [**EDIT**](/2686V-v4-Manual/chips/common/#edit) | 共通 | 切り取り・コピー・貼り付け・初期化と、レベルの一括設定 |
+| [**UTILITY**](/2686V-v4-Manual/chips/common/#utility) | 共通 | ファイルの読み書き |
 
 QUALITYの詳細は、[リファレンス](../reference/lists-quality.md) をご参照ください。
 
@@ -278,13 +278,13 @@ PITCH ENV・SSG SW ENV・DETUNE・UNISON・QUALITY・TONE/NOISE と、チャン�
 全体です。
 
 **Level -> All Ch**（このチャンネルの音量を他のすべてのチャンネルへ一度に
-反映する）は、3.6.3 で [EDIT](/2686V_2686VFX/chips/common/#edit) へ移しました。
+反映する）は、3.6.3 で [EDIT](/2686V-v4-Manual/chips/common/#edit) へ移しました。
 
 ファイルの形式と置き場所は
-[ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+[ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。
 
 ## オートメーション
 
 SSG が DAW へ出すパラメータの一覧は
-[SSG のオートメーション](/2686V_2686VFX/reference/automation/ssg/) に
+[SSG のオートメーション](/2686V-v4-Manual/reference/automation/ssg/) に
 あります。ID・型・範囲・初期値が並びます。

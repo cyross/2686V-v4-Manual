@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot shot--sm">
-  <img src="/2686V_2686VFX/logos/2686VFX.png" alt="2686VFX ロゴ" width="128" height="128" />
+  <img src="/2686V-v4-Manual/logos/2686VFX.png" alt="2686VFX ロゴ" width="128" height="128" />
 	<figcaption>ロゴ</figcaption>
 </figure>
 
@@ -18,12 +18,12 @@ sidebar:
 ## プラグイン表示
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/plugin/2686VFX.png" alt="2686VFX プラグイン全景" width="1625" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/2686VFX.png" alt="2686VFX プラグイン全景" width="1625" height="738" />
 	<figcaption>プラグイン全景</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/about/2686VFX.png" alt="2686VFX ABOUTタブ" width="382" height="501" />
+	<img src="/2686V-v4-Manual/ui/about/2686VFX.png" alt="2686VFX ABOUTタブ" width="382" height="501" />
 	<figcaption>ABOUTタブ</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ FX タブは横一列に並びます。一番左が **エフェクター**（全
 | **PCMビットクラッシャー** | 実機のレートとビットの刻みで落とす |
 | **ノイズリダクション** | 音源の QUALITY(PCM) のゲートと高域カット |
 
-つまみ 1 つずつの説明は [FX について](/2686V_2686VFX/fx/) にあります。
+つまみ 1 つずつの説明は [FX について](/2686V-v4-Manual/fx/) にあります。
 
 最後の 2 つ、**PCMビットクラッシャー** と **ノイズリダクション** は 2686VFX で
 足したものです。
@@ -95,9 +95,9 @@ Zero-Order Hold / Cosine / B-Spline / Lagrange）から選べます。
 初めは、どの鍵盤でも全部が動きます（**シングルキーアサイン**）。エフェクターの
 枠の **キーアサイン** を「キーアサインのカスタマイズ」にすると、AMP ENV は C3、
 PITCH ENV は D3、のように**対象ごとに動かす鍵盤を決められます**。詳しくは
-[キーアサイン](/2686V_2686VFX/fx/mod/#キーアサイン--変調を動かす鍵盤) を参照してください。
+[キーアサイン](/2686V-v4-Manual/fx/mod/#キーアサイン--変調を動かす鍵盤) を参照してください。
 
-つまみ 1 つずつの説明は [出力への変調](/2686V_2686VFX/fx/mod/) にあります。
+つまみ 1 つずつの説明は [出力への変調](/2686V-v4-Manual/fx/mod/) にあります。
 
 ### 音量を動かすもの
 

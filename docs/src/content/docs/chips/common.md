@@ -36,8 +36,8 @@ UTILITY の **Level -> All Ch** を押すと、この値を他のすべてのチ
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **LEVEL** | チャンネル全体の音量 | 0 〜 10 | 1 | [`SSG_LEVEL`](/2686V_2686VFX/reference/automation/ssg/#ssg-level) |
-| **DELAY** | **独自**。鍵を押してから鳴り始めるまでの間（秒） | 0 〜 60 | 0 | [`SSG_DELAY`](/2686V_2686VFX/reference/automation/ssg/#ssg-delay) |
+| **LEVEL** | チャンネル全体の音量 | 0 〜 10 | 1 | [`SSG_LEVEL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-level) |
+| **DELAY** | **独自**。鍵を押してから鳴り始めるまでの間（秒） | 0 〜 60 | 0 | [`SSG_DELAY`](/2686V-v4-Manual/reference/automation/ssg/#ssg-delay) |
 
 ## QUALITY
 
@@ -46,8 +46,8 @@ UTILITY の **Level -> All Ch** を押すと、この値を他のすべてのチ
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **BIT RATE** | ビット数。12 段階。4-bit（16 段）から Raw（落とさない）まで | 1 〜 12 | 9 | [`SSG_BIT`](/2686V_2686VFX/reference/automation/ssg/#ssg-bit) |
-| **SMP.RATE** | サンプリング周波数。15 段階。96kHz から 2kHz まで | 1 〜 15 | 2 | [`SSG_RATE`](/2686V_2686VFX/reference/automation/ssg/#ssg-rate) |
+| **BIT RATE** | ビット数。12 段階。4-bit（16 段）から Raw（落とさない）まで | 1 〜 12 | 9 | [`SSG_BIT`](/2686V-v4-Manual/reference/automation/ssg/#ssg-bit) |
+| **SMP.RATE** | サンプリング周波数。15 段階。96kHz から 2kHz まで | 1 〜 15 | 2 | [`SSG_RATE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-rate) |
 
 80 年代の音に寄せたいときは BIT を下げ、RATE も一緒に下げると当時の雰囲気に
 近づきます。
@@ -58,10 +58,10 @@ QUALITY と QUALITY(PCM) の先頭には **DAC** の行があります（3.6.3 �
 機種を選んで **適応** を押すと、その機種の出力に合わせて BIT RATE・SMP.RATE・
 INTERP をまとめて切り替えます。選んだ機種そのものは保存しません。残るのは
 切り替えた値だけです。機種ごとの値は
-[v3.6.3 の変更点](/2686V_2686VFX/guide/changes-363/#quality-に「dac」を足しました) にあります。
+[v3.6.3 の変更点](/2686V-v4-Manual/guide/changes-363/#quality-に「dac」を足しました) にあります。
 
 選べるものの一覧は
-[QUALITY 一覧](/2686V_2686VFX/reference/lists-quality/) にあります。
+[QUALITY 一覧](/2686V-v4-Manual/reference/lists-quality/) にあります。
 
 ### CHIP DAC — 実機の DAC を通す
 
@@ -108,13 +108,13 @@ QUALITY の代わりにこちらが出ます。単にビット数を落とすだ
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **BIT RATE** | ビット数と圧縮方式。21 種 | 1 〜 21 | 13 | [`ADPCM_MODE`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-mode) |
-| **SMP.RATE** | サンプリング周波数。15 段階 | 1 〜 15 | 9 | [`ADPCM_RATE`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-rate) |
-| **INTERP** | 読み戻すときの補間のしかた。7 種 | 0 〜 6 | 1 | [`ADPCM_INTERP`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-interp) |
-| **NR: Resample** | 圧縮方式へ変換するときの間引きを、きれいなものにする | オン / オフ | オフ | [`ADPCM_NR_RESAMPLE`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-nr-resample) |
-| **NR: Gate** | 無音に近いところのかすかな雑音と直流を取り除く | オン / オフ | オフ | [`ADPCM_NR_GATE`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-nr-gate) |
-| **GATE.LV** | ゲートが閉じる音量（dB） | -96 〜 -24 | -60 | [`ADPCM_NR_GATE_LV`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-nr-gate-lv) |
-| **NR.LPF** | 高い音を切って、ざらつきを抑える。切 / 弱 / 中 / 強 | 1 〜 4 | 1（切） | [`ADPCM_NR_LPF`](/2686V_2686VFX/reference/automation/adpcm/#adpcm-nr-lpf) |
+| **BIT RATE** | ビット数と圧縮方式。21 種 | 1 〜 21 | 13 | [`ADPCM_MODE`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-mode) |
+| **SMP.RATE** | サンプリング周波数。15 段階 | 1 〜 15 | 9 | [`ADPCM_RATE`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-rate) |
+| **INTERP** | 読み戻すときの補間のしかた。7 種 | 0 〜 6 | 1 | [`ADPCM_INTERP`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-interp) |
+| **NR: Resample** | 圧縮方式へ変換するときの間引きを、きれいなものにする | オン / オフ | オフ | [`ADPCM_NR_RESAMPLE`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-nr-resample) |
+| **NR: Gate** | 無音に近いところのかすかな雑音と直流を取り除く | オン / オフ | オフ | [`ADPCM_NR_GATE`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-nr-gate) |
+| **GATE.LV** | ゲートが閉じる音量（dB） | -96 〜 -24 | -60 | [`ADPCM_NR_GATE_LV`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-nr-gate-lv) |
+| **NR.LPF** | 高い音を切って、ざらつきを抑える。切 / 弱 / 中 / 強 | 1 〜 4 | 1（切） | [`ADPCM_NR_LPF`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-nr-lpf) |
 
 ### BIT で選べるもの
 
@@ -184,16 +184,16 @@ SSG SW AMP ENV[256] でその上に細かい動きを乗せる、という組み
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Bypass** | **独自**。このエンベロープを掛けない | False / True | False | [`SSG_ADSR_BYPASS`](/2686V_2686VFX/reference/automation/ssg/#ssg-adsr-bypass) |
-| **STL** | 鍵を押した瞬間の音量 | 0 〜 1 | 0 | [`SSG_STL`](/2686V_2686VFX/reference/automation/ssg/#ssg-stl) |
-| **AR** | 最大まで上がる時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_AR`](/2686V_2686VFX/reference/automation/ssg/#ssg-ar) |
-| **DR** | サステインまで下がる時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_DR`](/2686V_2686VFX/reference/automation/ssg/#ssg-dr) |
-| **SL** | 押しているあいだ保つ音量 | 0 〜 1 | 1 | [`SSG_SL`](/2686V_2686VFX/reference/automation/ssg/#ssg-sl) |
+| **Bypass** | **独自**。このエンベロープを掛けない | False / True | False | [`SSG_ADSR_BYPASS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-adsr-bypass) |
+| **STL** | 鍵を押した瞬間の音量 | 0 〜 1 | 0 | [`SSG_STL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-stl) |
+| **AR** | 最大まで上がる時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_AR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ar) |
+| **DR** | サステインまで下がる時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_DR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-dr) |
+| **SL** | 押しているあいだ保つ音量 | 0 〜 1 | 1 | [`SSG_SL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-sl) |
 | **STEPS** | SL を決まった刻みへ丸める（画面だけ・保存しない） | 自由 / 1/2〜1/256・1/3・1/6・1/7・1/10・1/100 | 自由 | — |
-| **RR** | 鍵を離してから消えるまでの時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_RR`](/2686V_2686VFX/reference/automation/ssg/#ssg-rr) |
-| **KOR** | **独自**。鍵を離しても最後まで鳴らし切る | False / True | False | [`SSG_KOR`](/2686V_2686VFX/reference/automation/ssg/#ssg-kor) |
-| **Use Endl** | **独自**。リリースのあとに音を残す | False / True | False | [`SSG_ENDL_EN`](/2686V_2686VFX/reference/automation/ssg/#ssg-endl-en) |
-| **ENDL** | **独自**。そのときに保つ音量 | 0 〜 1 | 0 | [`SSG_ENDL`](/2686V_2686VFX/reference/automation/ssg/#ssg-endl) |
+| **RR** | 鍵を離してから消えるまでの時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_RR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-rr) |
+| **KOR** | **独自**。鍵を離しても最後まで鳴らし切る | False / True | False | [`SSG_KOR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-kor) |
+| **Use Endl** | **独自**。リリースのあとに音を残す | False / True | False | [`SSG_ENDL_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-endl-en) |
+| **ENDL** | **独自**。そのときに保つ音量 | 0 〜 1 | 0 | [`SSG_ENDL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-endl) |
 
 **STEPS** は LEVEL の STEPS と同じもので、選んだ刻みへ値を寄せます（3.6.3 から）。
 範囲が 0〜1 なので、LEVEL にある「1 刻み」はありません。SSG HW AMP ENV・
@@ -212,20 +212,20 @@ SSG のハードウェアエンベロープです。**決まった形の波を�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Enable** | 使う・使わない | False / True | False | [`SSG_SSGHWENV_ENABLE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-enable) |
-| **SHAPE** | 波の形。**0〜15 が実機、16 以降が独自** | 0 〜 43 | 0 | [`SSG_SSGHWENV_SHAPE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-shape) |
-| **PERIOD** | 繰り返しの速さ | 0.1 〜 200 | 1 | [`SSG_SSGHWENV_PERIOD`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-period) |
-| **Use VALUE** | PERIOD の代わりに VALUE で速さを決める | False / True | False | [`SSG_SSGHWENV_VALUE_ON`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-value-on) |
-| **VALUE** | 実機のエンベロープの設定値 Te。667000 ÷ (512 × Te) Hz | 0 〜 65535 | 1303 | [`SSG_SSGHWENV_VALUE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-value) |
-| **MIN** | **独自**。動く範囲の下 | 0 〜 1 | 0 | [`SSG_SSGHWENV_MIN`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-min) |
-| **MAX** | **独自**。動く範囲の上 | 0 〜 1 | 1 | [`SSG_SSGHWENV_MAX`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-max) |
+| **Enable** | 使う・使わない | False / True | False | [`SSG_SSGHWENV_ENABLE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-enable) |
+| **SHAPE** | 波の形。**0〜15 が実機、16 以降が独自** | 0 〜 43 | 0 | [`SSG_SSGHWENV_SHAPE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-shape) |
+| **PERIOD** | 繰り返しの速さ | 0.1 〜 200 | 1 | [`SSG_SSGHWENV_PERIOD`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-period) |
+| **Use VALUE** | PERIOD の代わりに VALUE で速さを決める | False / True | False | [`SSG_SSGHWENV_VALUE_ON`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-value-on) |
+| **VALUE** | 実機のエンベロープの設定値 Te。667000 ÷ (512 × Te) Hz | 0 〜 65535 | 1303 | [`SSG_SSGHWENV_VALUE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-value) |
+| **MIN** | **独自**。動く範囲の下 | 0 〜 1 | 0 | [`SSG_SSGHWENV_MIN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-min) |
+| **MAX** | **独自**。動く範囲の上 | 0 〜 1 | 1 | [`SSG_SSGHWENV_MAX`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-max) |
 | **STEPS** | MIN / MAX を決まった刻みへ丸める（画面だけ・保存しない） | 自由 / 1/2〜1/256・1/3・1/6・1/7・1/10・1/100 | 自由 | — |
-| **Smooth** | **独自**。段の角を丸める | False / True | False | [`SSG_SSGHWENV_SMOOTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwenv-smooth) |
+| **Smooth** | **独自**。段の角を丸める | False / True | False | [`SSG_SSGHWENV_SMOOTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwenv-smooth) |
 
 実機は形が 16 種類・範囲は固定でしたが、ここでは段の数を変えたもの、
 サンプル&ホールド、正弦、ランダムなどを足してあります。
 
-形の一覧は [波形一覧](/2686V_2686VFX/reference/lists-waveform/) にあります。
+形の一覧は [波形一覧](/2686V-v4-Manual/reference/lists-waveform/) にあります。
 
 #### 実機の設定値で決める — VALUE
 
@@ -243,7 +243,7 @@ VALUE の右の **N** ボタンで、値のボタンが出ます（LEVEL と同�
 （5211 / 2606 / 1303 / 651 / 326 / 163）へ直に置けます。
 
 FORM の TONE / NOISE にも、同じように実機の設定値で決める切り替えがあります
-（[SSG](/2686V_2686VFX/chips/ssg/) を参照）。
+（[SSG](/2686V-v4-Manual/chips/ssg/) を参照）。
 
 ### SSG SW AMP ENV[256]
 
@@ -258,29 +258,29 @@ SSG SW AMP ENV[11]（10 段 + リリース）と 6 段の SSG SW AMP ENV に置�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Bypass / Enable** | 使う・使わない。チャンネルでは「バイパス」、オペレータでは「有効」の意味になる | False / True | True | [`SSG_SSGSW256_BYPASS`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-bypass) |
-| **STEP** | 使う段の数 | 1 〜 256 | 10 | [`SSG_SSGSW256_STEPS`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-steps) |
-| **KEEP** | 段のあいだを斜めに繋がず、その段の頭の値を保つ | False / True | False | [`SSG_SSGSW256_KEEP`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-keep) |
-| **STRICT R** | 段は R 秒、リリースは RR 秒たったところで終える。切ると行き先の値に着いたところで終えるので、前の段と同じ値の段はすぐ終わる (4.3.0) | False / True | False | [`SSG_SSGSW256_STRICT_R`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-strict-r) |
-| **START NOW** | 押したときにまだ走っていれば（離したあとの余韻など）、STL ではなくその時点の値から始める（[下](#start-now--押した時点の値から始める)。4.3.0） | False / True | False | [`SSG_SSGSW256_START_NOW`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-start-now) |
-| **T SYNC** | RATE の段の 1 刻みを、TICK（秒）ではなく TICK NOTE（テンポに合わせた音符の長さ）で取る（4.3.0） | False / True | False | [`SSG_SSGSW256_TSYNC`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-tsync) |
-| **LOOP** | 繰り返す | False / True | False | [`SSG_SSGSW256_LOOP`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-loop) |
-| **LOOP MODE** | 繰り返し方。Original Mode / Rich Mode（[下](#loop-mode--rich-mode)） | 0 〜 1 | 0（Original） | [`SSG_SSGSW256_LOOPMODE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-loopmode) |
-| **LOOP.TO** | Original Mode。戻り先の段 | 0 〜 254 | 0 | [`SSG_SSGSW256_LOOPTO`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-loopto) |
-| **LOOP.CNT** | Original Mode。繰り返す回数。**0 で無限** | 0 〜 200 | 0 | [`SSG_SSGSW256_LOOPCNT`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-loopcnt) |
+| **Bypass / Enable** | 使う・使わない。チャンネルでは「バイパス」、オペレータでは「有効」の意味になる | False / True | True | [`SSG_SSGSW256_BYPASS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-bypass) |
+| **STEP** | 使う段の数 | 1 〜 256 | 10 | [`SSG_SSGSW256_STEPS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-steps) |
+| **KEEP** | 段のあいだを斜めに繋がず、その段の頭の値を保つ | False / True | False | [`SSG_SSGSW256_KEEP`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-keep) |
+| **STRICT R** | 段は R 秒、リリースは RR 秒たったところで終える。切ると行き先の値に着いたところで終えるので、前の段と同じ値の段はすぐ終わる (4.3.0) | False / True | False | [`SSG_SSGSW256_STRICT_R`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-strict-r) |
+| **START NOW** | 押したときにまだ走っていれば（離したあとの余韻など）、STL ではなくその時点の値から始める（[下](#start-now--押した時点の値から始める)。4.3.0） | False / True | False | [`SSG_SSGSW256_START_NOW`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-start-now) |
+| **T SYNC** | RATE の段の 1 刻みを、TICK（秒）ではなく TICK NOTE（テンポに合わせた音符の長さ）で取る（4.3.0） | False / True | False | [`SSG_SSGSW256_TSYNC`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-tsync) |
+| **LOOP** | 繰り返す | False / True | False | [`SSG_SSGSW256_LOOP`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-loop) |
+| **LOOP MODE** | 繰り返し方。Original Mode / Rich Mode（[下](#loop-mode--rich-mode)） | 0 〜 1 | 0（Original） | [`SSG_SSGSW256_LOOPMODE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-loopmode) |
+| **LOOP.TO** | Original Mode。戻り先の段 | 0 〜 254 | 0 | [`SSG_SSGSW256_LOOPTO`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-loopto) |
+| **LOOP.CNT** | Original Mode。繰り返す回数。**0 で無限** | 0 〜 200 | 0 | [`SSG_SSGSW256_LOOPCNT`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-loopcnt) |
 | **LP.TARGET** / **START** / **END** / **COUNT** | Rich Mode。直すループの組と、その START・END・COUNT | 1 〜 組の数 / 1 〜 STEP / 1 〜 STEP / 0 〜 200 | — | —（表で持つ） |
 | **ADD** / **DELETE** | Rich Mode。ループの組を足す・消す（最大 256 個） | — | — | — |
 | **R.TARGET** / **RATE** | R を変える段と、その段の時間（秒）。RATE の段では打ち切りの時間 | 1 〜 STEP / 0.001 〜 10 | — / 0.001 | —（表で持つ） |
 | **MODE** | R.TARGET の段の進め方。TIME（R 秒で L へ）/ RATE（DELTA ずつ L へ）（[下](#mode--変化量で進む段-rate)。4.3.0） | TIME / RATE | TIME | —（表で持つ） |
 | **DELTA** | RATE の段の変化量。TICK が 0 なら 1 秒あたり、0 より大きければ 1 刻みあたり | 0 〜 1 | 0 | —（表で持つ） |
 | **TICK** / **TICK NOTE** | RATE の段の 1 刻みの長さ。TICK は秒（0 で線形）、TICK NOTE は T SYNC のときの音符の長さ（LINEAR で線形） | 0 〜 10 / LINEAR・1/1〜1/64T | 0 / LINEAR | —（表で持つ） |
-| **L.TARGET** / **LEVEL** | L を変える段（0 が STL）と、その段の音量 | 0 〜 STEP / 0 〜 1 | — / 1 | STL だけ [`SSG_SSGSW256_STL`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-stl) |
+| **L.TARGET** / **LEVEL** | L を変える段（0 が STL）と、その段の音量 | 0 〜 STEP / 0 〜 1 | — / 1 | STL だけ [`SSG_SSGSW256_STL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-stl) |
 | **STEPS** | LEVEL・LR・ENDL を決まった刻みへ丸める（画面だけ・保存しない） | 自由 / 1/2〜1/256・1/3・1/6・1/7・1/10・1/100 | 自由 | — |
-| **RR** | 離してから LR へ届くまでの時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_SSGSW256_RR`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-rr) |
-| **LR** | 離したあとに向かう音量 | 0 〜 1 | 0 | [`SSG_SSGSW256_LR`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-lr) |
+| **RR** | 離してから LR へ届くまでの時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_SSGSW256_RR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-rr) |
+| **LR** | 離したあとに向かう音量 | 0 〜 1 | 0 | [`SSG_SSGSW256_LR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-lr) |
 | **RR MODE** / **RR DELTA** / **RR TICK** / **RR NOTE** | リリースの進め方。段の MODE / DELTA / TICK / TICK NOTE と同じ（RATE なら RR は打ち切りの時間。RR DELTA が 0 なら TIME と同じ）（4.3.0） | — | TIME / 0 / 0 / LINEAR | —（表で持つ） |
-| **Use Endl** | リリースを走り終えたあと、LR の代わりに ENDL を保つ | False / True | False | [`SSG_SSGSW256_ENDL_EN`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-endl-en) |
-| **ENDL** | そのときに保つ音量 | 0 〜 1 | 0 | [`SSG_SSGSW256_ENDL`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgsw256-endl) |
+| **Use Endl** | リリースを走り終えたあと、LR の代わりに ENDL を保つ | False / True | False | [`SSG_SSGSW256_ENDL_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-endl-en) |
+| **ENDL** | そのときに保つ音量 | 0 〜 1 | 0 | [`SSG_SSGSW256_ENDL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-endl) |
 
 段ごとの R / L は 256 段 × 2 あるので、**パラメータではなく表として
 プリセットとチャンネルパラメータへ保存します**。オートメーションでは動かせ
@@ -404,7 +404,7 @@ TARGET に並ぶパラメータは [TAP PARAM SEQUENCER](#tap-param-sequencer) �
   別のチャンネルのファイルでも名前が合えば同じ指し先になります
 - グラフの切り替えの **PRM** で、チャンネル（オペレーター・パッド）のグラフに映せます。値はいまの TARGET の組で描きます。
   鳴らしているあいだは、いちばん新しく押した音の位置を**黄色の縦線**で出します（SETTINGS で入り切りと速さを選べます。
-  [画面の見かた](/2686V_2686VFX/guide/screen/#グラフの鳴っている位置) を参照）
+  [画面の見かた](/2686V-v4-Manual/guide/screen/#グラフの鳴っている位置) を参照）
 
 #### 4.2.x までの TL ENV から
 
@@ -439,17 +439,17 @@ ALGORITHM/FEEDBACK の FEEDBACK の下に並びます（4.0.0 から）。**ALG�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Bypass** | 使う・使わない | False / True | False | [`SSG_PITCHENV_BYPASS`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitchenv-bypass) |
-| **STL** | 鍵を押した瞬間の音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_STL`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-stl) |
-| **AR** | ATL へ移る時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_PITCH_AR`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-ar) |
-| **ATL** | 頂点の音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_ATL`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-atl) |
-| **DR** | SSL へ移る時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_PITCH_DR`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-dr) |
-| **SSL** | 押しているあいだ保つ音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_SSL`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-ssl) |
-| **RR** | RLL へ移る時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_PITCH_RR`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-rr) |
-| **RLL** | 終わりの音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_RLL`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-rll) |
-| **Use Endl** | **独自**。リリースのあとも音程を残す | False / True | False | [`SSG_PITCH_ENDL_EN`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-endl-en) |
-| **ENDL** | **独自**。そのときに保つ音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_ENDL`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-endl) |
-| **KEEP** | **独自**。段のあいだを斜めに繋がず、その段の値を保つ | False / True | False | [`SSG_PITCH_KEEP`](/2686V_2686VFX/reference/automation/ssg/#ssg-pitch-keep) |
+| **Bypass** | 使う・使わない | False / True | False | [`SSG_PITCHENV_BYPASS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitchenv-bypass) |
+| **STL** | 鍵を押した瞬間の音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_STL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-stl) |
+| **AR** | ATL へ移る時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_PITCH_AR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-ar) |
+| **ATL** | 頂点の音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_ATL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-atl) |
+| **DR** | SSL へ移る時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_PITCH_DR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-dr) |
+| **SSL** | 押しているあいだ保つ音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_SSL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-ssl) |
+| **RR** | RLL へ移る時間（秒） | 0.001 〜 10 | 0.001 | [`SSG_PITCH_RR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-rr) |
+| **RLL** | 終わりの音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_RLL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-rll) |
+| **Use Endl** | **独自**。リリースのあとも音程を残す | False / True | False | [`SSG_PITCH_ENDL_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-endl-en) |
+| **ENDL** | **独自**。そのときに保つ音程 | -4800 〜 4800 | 0 | [`SSG_PITCH_ENDL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-endl) |
+| **KEEP** | **独自**。段のあいだを斜めに繋がず、その段の値を保つ | False / True | False | [`SSG_PITCH_KEEP`](/2686V-v4-Manual/reference/automation/ssg/#ssg-pitch-keep) |
 
 打鍵の頭だけ音程を上げる、レーザーのように急降下させる、といった使い方を
 します。
@@ -463,14 +463,14 @@ ALGORITHM/FEEDBACK の FEEDBACK の下に並びます（4.0.0 から）。**ALG�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Enable** | 使う・使わない | False / True | False | [`SSG_SSGHWPENV_ENABLE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-enable) |
-| **SHAPE** | 波の形。SSG HW AMP ENV と同じ 44 種 | 0 〜 43 | 0 | [`SSG_SSGHWPENV_SHAPE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-shape) |
-| **PERIOD** | 繰り返しの速さ | 0.1 〜 200 | 1 | [`SSG_SSGHWPENV_PERIOD`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-period) |
-| **Use VALUE** | PERIOD の代わりに VALUE で速さを決める | False / True | False | [`SSG_SSGHWPENV_VALUE_ON`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-value-on) |
-| **VALUE** | 実機のエンベロープの設定値 Te。667000 ÷ (512 × Te) Hz | 0 〜 65535 | 1303 | [`SSG_SSGHWPENV_VALUE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-value) |
-| **MIN** | 動く範囲の下（セント） | -4800 〜 4800 | 0 | [`SSG_SSGHWPENV_MIN`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-min) |
-| **MAX** | 動く範囲の上（セント） | -4800 〜 4800 | 1200 | [`SSG_SSGHWPENV_MAX`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-max) |
-| **Smooth** | 段の角を丸める | False / True | False | [`SSG_SSGHWPENV_SMOOTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssghwpenv-smooth) |
+| **Enable** | 使う・使わない | False / True | False | [`SSG_SSGHWPENV_ENABLE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-enable) |
+| **SHAPE** | 波の形。SSG HW AMP ENV と同じ 44 種 | 0 〜 43 | 0 | [`SSG_SSGHWPENV_SHAPE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-shape) |
+| **PERIOD** | 繰り返しの速さ | 0.1 〜 200 | 1 | [`SSG_SSGHWPENV_PERIOD`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-period) |
+| **Use VALUE** | PERIOD の代わりに VALUE で速さを決める | False / True | False | [`SSG_SSGHWPENV_VALUE_ON`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-value-on) |
+| **VALUE** | 実機のエンベロープの設定値 Te。667000 ÷ (512 × Te) Hz | 0 〜 65535 | 1303 | [`SSG_SSGHWPENV_VALUE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-value) |
+| **MIN** | 動く範囲の下（セント） | -4800 〜 4800 | 0 | [`SSG_SSGHWPENV_MIN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-min) |
+| **MAX** | 動く範囲の上（セント） | -4800 〜 4800 | 1200 | [`SSG_SSGHWPENV_MAX`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-max) |
+| **Smooth** | 段の角を丸める | False / True | False | [`SSG_SSGHWPENV_SMOOTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssghwpenv-smooth) |
 
 MIN / MAX は**セント**です。1200 セントで 1 オクターブなので、初期値のまま
 Enable にすると 1 オクターブの範囲で音程が動きます。MIN と MAX の数値を
@@ -479,7 +479,7 @@ Enable にすると 1 オクターブの範囲で音程が動きます。MIN と
 音程の段差がそのまま音の飛びになるので、PERIOD を上げたときは Smooth を
 入れると落ち着きます。
 
-形の一覧は [波形一覧](/2686V_2686VFX/reference/lists-waveform/) にあります。
+形の一覧は [波形一覧](/2686V-v4-Manual/reference/lists-waveform/) にあります。
 
 ### SSG SW PITCH ENV[256]
 
@@ -493,19 +493,19 @@ Enable にすると 1 オクターブの範囲で音程が動きます。MIN と
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Bypass / Enable** | 使う・使わない | False / True | True | [`SSG_SSGSWP256_BYPASS`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-bypass) |
-| **STEP** | 使う段の数 | 1 〜 256 | 10 | [`SSG_SSGSWP256_STEPS`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-steps) |
-| **KEEP** | 段の頭の値を保つ | False / True | False | [`SSG_SSGSWP256_KEEP`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-keep) |
-| **STRICT R** | 段は R 秒、リリースは RR 秒たったところで終える。切ると行き先の値に着いたところで終えるので、前の段と同じ値の段はすぐ終わる (4.3.0) | False / True | False | [`SSG_SSGSWP256_STRICT_R`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-strict-r) |
-| **START NOW** / **T SYNC** | AMP と同じ（[START NOW](#start-now--押した時点の値から始める)。4.3.0） | False / True | False | [`SSG_SSGSWP256_START_NOW`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-start-now) / [`SSG_SSGSWP256_TSYNC`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-tsync) |
-| **LOOP** / **LOOP MODE** / **LOOP.TO** / **LOOP.CNT** | 繰り返し。LOOP MODE（[Rich Mode](#loop-mode--rich-mode)）も AMP と同じ | — | — | [`SSG_SSGSWP256_LOOP`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-loop) など |
+| **Bypass / Enable** | 使う・使わない | False / True | True | [`SSG_SSGSWP256_BYPASS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-bypass) |
+| **STEP** | 使う段の数 | 1 〜 256 | 10 | [`SSG_SSGSWP256_STEPS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-steps) |
+| **KEEP** | 段の頭の値を保つ | False / True | False | [`SSG_SSGSWP256_KEEP`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-keep) |
+| **STRICT R** | 段は R 秒、リリースは RR 秒たったところで終える。切ると行き先の値に着いたところで終えるので、前の段と同じ値の段はすぐ終わる (4.3.0) | False / True | False | [`SSG_SSGSWP256_STRICT_R`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-strict-r) |
+| **START NOW** / **T SYNC** | AMP と同じ（[START NOW](#start-now--押した時点の値から始める)。4.3.0） | False / True | False | [`SSG_SSGSWP256_START_NOW`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-start-now) / [`SSG_SSGSWP256_TSYNC`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-tsync) |
+| **LOOP** / **LOOP MODE** / **LOOP.TO** / **LOOP.CNT** | 繰り返し。LOOP MODE（[Rich Mode](#loop-mode--rich-mode)）も AMP と同じ | — | — | [`SSG_SSGSWP256_LOOP`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-loop) など |
 | **LP.TARGET** / **START** / **END** / **COUNT** / **ADD** / **DELETE** | Rich Mode のループの組 | — | — | —（表で持つ） |
 | **R.TARGET** / **RATE** | R を変える段と、その段の時間（秒） | 1 〜 STEP / 0.001 〜 10 | — / 0.001 | —（表で持つ） |
 | **MODE** / **DELTA** / **TICK** / **TICK NOTE** | 段の進め方。AMP と同じ（[MODE](#mode--変化量で進む段-rate)。4.3.0）。DELTA はセント | — / 0 〜 9600 / 0 〜 10 / — | TIME / 0 / 0 / LINEAR | —（表で持つ） |
-| **L.TARGET** / **LEVEL** | L を変える段（0 が STL）と、その段の音程（セント） | 0 〜 STEP / -4800 〜 4800 | — / 0 | STL だけ [`SSG_SSGSWP256_STL`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-stl) |
-| **RR** / **LR** | 離してから LR へ届くまでの時間と、向かう音程 | 0.001 〜 10 / -4800 〜 4800 | 0.001 / 0 | [`SSG_SSGSWP256_RR`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-rr) / [`SSG_SSGSWP256_LR`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-lr) |
+| **L.TARGET** / **LEVEL** | L を変える段（0 が STL）と、その段の音程（セント） | 0 〜 STEP / -4800 〜 4800 | — / 0 | STL だけ [`SSG_SSGSWP256_STL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-stl) |
+| **RR** / **LR** | 離してから LR へ届くまでの時間と、向かう音程 | 0.001 〜 10 / -4800 〜 4800 | 0.001 / 0 | [`SSG_SSGSWP256_RR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-rr) / [`SSG_SSGSWP256_LR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-lr) |
 | **RR MODE** / **RR DELTA** / **RR TICK** / **RR NOTE** | リリースの進め方。AMP と同じ（4.3.0） | — | TIME / 0 / 0 / LINEAR | —（表で持つ） |
-| **Use Endl** / **ENDL** | リリースのあとも音程を残す | — | — | [`SSG_SSGSWP256_ENDL`](/2686V_2686VFX/reference/automation/ssg/#ssg-ssgswp256-endl) |
+| **Use Endl** / **ENDL** | リリースのあとも音程を残す | — | — | [`SSG_SSGSWP256_ENDL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgswp256-endl) |
 
 LEVEL の右の **N** では、半音・オクターブなど音程向けのボタンが出ます。
 3.6.3 までの [11] は、AMP と同じく読み込むときに写します（`.ssgSwPEnv11` も読めます）。
@@ -619,7 +619,7 @@ ADPCM+ の VOICE を変えると、選んでいないスロットも鳴ります
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **SPEED** | 読む速さに掛ける倍率 | 0.0001 〜 100 | 1 | [`SSG_SPEED`](/2686V_2686VFX/reference/automation/ssg/#ssg-speed) |
+| **SPEED** | 読む速さに掛ける倍率 | 0.0001 〜 100 | 1 | [`SSG_SPEED`](/2686V-v4-Manual/reference/automation/ssg/#ssg-speed) |
 
 ## HOLD / KEEP — 波形を止める・一部だけ鳴らす
 
@@ -645,11 +645,11 @@ SSG HW ENV の 1・3・5・7 番や LFO の 6・7 番のように、**1 周で�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **HOLD** | 使う・使わない | False / True | False | [`SSG_HOLD_EN`](/2686V_2686VFX/reference/automation/ssg/#ssg-hold-en) |
-| **COUNT** | 何周したら止まるか | 1 〜 3000 | 8 | [`SSG_HOLD_CNT`](/2686V_2686VFX/reference/automation/ssg/#ssg-hold-cnt) |
-| **TARGET** | 止まったときに出し続ける側 | 0 = MIN / 1 = MAX | 1 | [`SSG_HOLD_TGT`](/2686V_2686VFX/reference/automation/ssg/#ssg-hold-tgt) |
-| **HOLD MIN** | その下の値 | 0 〜 1 | 0 | [`SSG_HOLD_MIN`](/2686V_2686VFX/reference/automation/ssg/#ssg-hold-min) |
-| **HOLD MAX** | その上の値 | 0 〜 1 | 1 | [`SSG_HOLD_MAX`](/2686V_2686VFX/reference/automation/ssg/#ssg-hold-max) |
+| **HOLD** | 使う・使わない | False / True | False | [`SSG_HOLD_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-hold-en) |
+| **COUNT** | 何周したら止まるか | 1 〜 3000 | 8 | [`SSG_HOLD_CNT`](/2686V-v4-Manual/reference/automation/ssg/#ssg-hold-cnt) |
+| **TARGET** | 止まったときに出し続ける側 | 0 = MIN / 1 = MAX | 1 | [`SSG_HOLD_TGT`](/2686V-v4-Manual/reference/automation/ssg/#ssg-hold-tgt) |
+| **HOLD MIN** | その下の値 | 0 〜 1 | 0 | [`SSG_HOLD_MIN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-hold-min) |
+| **HOLD MAX** | その上の値 | 0 〜 1 | 1 | [`SSG_HOLD_MAX`](/2686V-v4-Manual/reference/automation/ssg/#ssg-hold-max) |
 
 止まる**側はスイッチで固定**します。値そのものが動いている途中で止めると、
 鳴るたびに違う音になってしまうためです。
@@ -662,11 +662,11 @@ MIN / MAX の単位は、掛かる先で変わります。音量へ掛かると�
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **KEEP** | 使う・使わない | False / True | False | [`SSG_KEEP_EN`](/2686V_2686VFX/reference/automation/ssg/#ssg-keep-en) |
-| **START** | 鳴らし始める位置 | 0 〜 1 | 0 | [`SSG_WAVE_ST`](/2686V_2686VFX/reference/automation/ssg/#ssg-wave-st) |
-| **KEEP START** | START より手前をどうするか | False / True | False | [`SSG_KEEP_ST`](/2686V_2686VFX/reference/automation/ssg/#ssg-keep-st) |
-| **END** | 鳴らし終える位置 | 0 〜 1 | 1 | [`SSG_WAVE_ED`](/2686V_2686VFX/reference/automation/ssg/#ssg-wave-ed) |
-| **KEEP END** | END より後ろをどうするか | False / True | False | [`SSG_KEEP_ED`](/2686V_2686VFX/reference/automation/ssg/#ssg-keep-ed) |
+| **KEEP** | 使う・使わない | False / True | False | [`SSG_KEEP_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-keep-en) |
+| **START** | 鳴らし始める位置 | 0 〜 1 | 0 | [`SSG_WAVE_ST`](/2686V-v4-Manual/reference/automation/ssg/#ssg-wave-st) |
+| **KEEP START** | START より手前をどうするか | False / True | False | [`SSG_KEEP_ST`](/2686V-v4-Manual/reference/automation/ssg/#ssg-keep-st) |
+| **END** | 鳴らし終える位置 | 0 〜 1 | 1 | [`SSG_WAVE_ED`](/2686V-v4-Manual/reference/automation/ssg/#ssg-wave-ed) |
+| **KEEP END** | END より後ろをどうするか | False / True | False | [`SSG_KEEP_ED`](/2686V-v4-Manual/reference/automation/ssg/#ssg-keep-ed) |
 
 START と END は、**1 周を 0.0〜1.0 とした位置**です。END は START より
 後ろにしか置けません。
@@ -682,12 +682,12 @@ START と END は、**1 周を 0.0〜1.0 とした位置**です。END は START
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Enable** | 使う・使わない | False / True | False | [`SSG_MOD_ENABLE`](/2686V_2686VFX/reference/automation/ssg/#ssg-mod-enable) |
-| **DEPTH** | 揺れの深さ | 0.1 〜 1 | 0.2 | [`SSG_MOD_DEPTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-mod-depth) |
+| **Enable** | 使う・使わない | False / True | False | [`SSG_MOD_ENABLE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mod-enable) |
+| **DEPTH** | 揺れの深さ | 0.1 〜 1 | 0.2 | [`SSG_MOD_DEPTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mod-depth) |
 | **STEPS** | DEPTH を決まった刻みへ丸める（画面だけ・保存しない）。0.1 より下の刻みは 0.1 に寄る | 自由 / 1/2〜1/256・1/3・1/6・1/7・1/10・1/100 | 自由 | — |
-| **SPEED** | 揺れの速さ | 0.1 〜 10 | 1 | [`SSG_MOD_SPEED`](/2686V_2686VFX/reference/automation/ssg/#ssg-mod-speed) |
-| **SHAPE** | 揺らす形。9 種 | 0 〜 8 | 0 | [`SSG_MOD_SHAPE`](/2686V_2686VFX/reference/automation/ssg/#ssg-mod-shape) |
-| **Smooth** | 段の角を丸める | False / True | True | [`SSG_MOD_WAVE_SMOOTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-mod-wave-smooth) |
+| **SPEED** | 揺れの速さ | 0.1 〜 10 | 1 | [`SSG_MOD_SPEED`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mod-speed) |
+| **SHAPE** | 揺らす形。9 種 | 0 〜 8 | 0 | [`SSG_MOD_SHAPE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mod-shape) |
+| **Smooth** | 段の角を丸める | False / True | True | [`SSG_MOD_WAVE_SMOOTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mod-wave-smooth) |
 
 形は **Sine / FDS Triangle / FDS Saw / FDS Reset / FDS Pulse / WS Sweep Up /
 WS Sweep Down / PCE Wave / FDS Table** の 9 種類です。
@@ -706,14 +706,14 @@ SHAPE が **FDS Table** のときは、下の **FDS PITCH TABLE** で 32 段の
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Enable** | 使う・使わない | False / True | False | [`SSG_AMPMOD_ENABLE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-enable) |
-| **DEPTH** | MAX からどれだけ下げるか | 0 〜 1 | 0.5 | [`SSG_AMPMOD_DEPTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-depth) |
+| **Enable** | 使う・使わない | False / True | False | [`SSG_AMPMOD_ENABLE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-enable) |
+| **DEPTH** | MAX からどれだけ下げるか | 0 〜 1 | 0.5 | [`SSG_AMPMOD_DEPTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-depth) |
 | **STEPS** | DEPTH を決まった刻みへ丸める（画面だけ・保存しない） | 自由 / 1/2〜1/256・1/3・1/6・1/7・1/10・1/100 | 自由 | — |
-| **SPEED** | 揺れの速さ | 0.1 〜 10 | 1 | [`SSG_AMPMOD_SPEED`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-speed) |
-| **SHAPE** | 揺らす形。WT PITCH MOD と同じ 9 種 | 0 〜 8 | 0 | [`SSG_AMPMOD_SHAPE`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-shape) |
-| **MIN** | 動く範囲の下 | 0 〜 1 | 0 | [`SSG_AMPMOD_MIN`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-min) |
-| **MAX** | 動く範囲の上 | 0 〜 1 | 1 | [`SSG_AMPMOD_MAX`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-max) |
-| **Smooth** | 段の角を丸める | False / True | True | [`SSG_AMPMOD_WAVE_SMOOTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-ampmod-wave-smooth) |
+| **SPEED** | 揺れの速さ | 0.1 〜 10 | 1 | [`SSG_AMPMOD_SPEED`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-speed) |
+| **SHAPE** | 揺らす形。WT PITCH MOD と同じ 9 種 | 0 〜 8 | 0 | [`SSG_AMPMOD_SHAPE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-shape) |
+| **MIN** | 動く範囲の下 | 0 〜 1 | 0 | [`SSG_AMPMOD_MIN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-min) |
+| **MAX** | 動く範囲の上 | 0 〜 1 | 1 | [`SSG_AMPMOD_MAX`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-max) |
+| **Smooth** | 段の角を丸める | False / True | True | [`SSG_AMPMOD_WAVE_SMOOTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ampmod-wave-smooth) |
 
 **DEPTH は「MAX からどれだけ下げるか」の割合です。** 0 のままだと MAX から
 動かないので、音は変わりません。1 まで上げると MIN〜MAX の全域を使います。
@@ -732,19 +732,19 @@ SHAPE が **FDS Table** のときは、下の **FDS AMP TABLE** で 32 段の
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **PM Enable** | 音程側の揺れを掛ける | False / True | False | [`SSG_LFO_PM`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-pm) |
-| **FREQ** | 音程側の揺れの速さ（Hz） | 0.1 〜 50 | 5 | [`SSG_LFO_PM_FREQ`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-pm-freq) |
-| **SHAPE** | 音程側の形。13 種 | 0 〜 12 | 0 | [`SSG_LFO_PG_SHAPE`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-pg-shape) |
-| **SY.DELAY** | 音程側。押してから揺れ始めるまでの待ち | 0 〜 255 | 0 | [`SSG_LFO_PM_SYNC_DELAY`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-pm-sync-delay) |
-| **PMS** | 音程の効き | 0 〜 1 | 0 | [`SSG_LFO_PMS`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-pms) |
-| **PMD** | 音程の深さ | 0 〜 1 | 0 | [`SSG_LFO_PMD`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-pmd) |
-| **AM Enable** | 音量側の揺れを掛ける | False / True | False | [`SSG_LFO_AM`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-am) |
-| **FREQ** | 音量側の揺れの速さ（Hz） | 0.1 〜 50 | 5 | [`SSG_LFO_AM_FREQ`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-am-freq) |
-| **SHAPE** | 音量側の形。13 種 | 0 〜 12 | 0 | [`SSG_LFO_EG_SHAPE`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-eg-shape) |
-| **SY.DELAY** | 音量側。押してから揺れ始めるまでの待ち | 0 〜 255 | 0 | [`SSG_LFO_AM_SYNC_DELAY`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-am-sync-delay) |
-| **AMS** | 音量の効き | 0 〜 1 | 0 | [`SSG_LFO_AMS`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-ams) |
-| **AMD** | 音量の深さ | 0 〜 1 | 0 | [`SSG_LFO_AMD`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-amd) |
-| **SM.RATIO** | 音量側の角の丸め | 0.005 〜 0.5 | 0.005 | [`SSG_LFO_ASMRT`](/2686V_2686VFX/reference/automation/ssg/#ssg-lfo-asmrt) |
+| **PM Enable** | 音程側の揺れを掛ける | False / True | False | [`SSG_LFO_PM`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-pm) |
+| **FREQ** | 音程側の揺れの速さ（Hz） | 0.1 〜 50 | 5 | [`SSG_LFO_PM_FREQ`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-pm-freq) |
+| **SHAPE** | 音程側の形。13 種 | 0 〜 12 | 0 | [`SSG_LFO_PG_SHAPE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-pg-shape) |
+| **SY.DELAY** | 音程側。押してから揺れ始めるまでの待ち | 0 〜 255 | 0 | [`SSG_LFO_PM_SYNC_DELAY`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-pm-sync-delay) |
+| **PMS** | 音程の効き | 0 〜 1 | 0 | [`SSG_LFO_PMS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-pms) |
+| **PMD** | 音程の深さ | 0 〜 1 | 0 | [`SSG_LFO_PMD`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-pmd) |
+| **AM Enable** | 音量側の揺れを掛ける | False / True | False | [`SSG_LFO_AM`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-am) |
+| **FREQ** | 音量側の揺れの速さ（Hz） | 0.1 〜 50 | 5 | [`SSG_LFO_AM_FREQ`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-am-freq) |
+| **SHAPE** | 音量側の形。13 種 | 0 〜 12 | 0 | [`SSG_LFO_EG_SHAPE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-eg-shape) |
+| **SY.DELAY** | 音量側。押してから揺れ始めるまでの待ち | 0 〜 255 | 0 | [`SSG_LFO_AM_SYNC_DELAY`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-am-sync-delay) |
+| **AMS** | 音量の効き | 0 〜 1 | 0 | [`SSG_LFO_AMS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-ams) |
+| **AMD** | 音量の深さ | 0 〜 1 | 0 | [`SSG_LFO_AMD`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-amd) |
+| **SM.RATIO** | 音量側の角の丸め | 0.005 〜 0.5 | 0.005 | [`SSG_LFO_ASMRT`](/2686V-v4-Manual/reference/automation/ssg/#ssg-lfo-asmrt) |
 
 形は Sine / Saw Up / Saw Down / Square / Triangle / Sample & Hold のほか、
 **1 回だけ動いて止まる**もの（Saw Down & One Shot / Triangle & One Shot）と、
@@ -763,11 +763,11 @@ N88-BASIC のソフトウェア LFO、OPM の LFO、OPL のオペレータごと
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **MUL** | 逓倍。x0.5 から x15 まで | 0 〜 21 | 2 | [`SSG_MUL`](/2686V_2686VFX/reference/automation/ssg/#ssg-mul) |
-| **MUL.RATE** | **独自**。倍率を自由に決める | 0.01 〜 100 | 1 | [`SSG_MUL_RATIO`](/2686V_2686VFX/reference/automation/ssg/#ssg-mul-ratio) |
-| **DT1** | デチューン（実機の DT） | 0 〜 15 | 0 | [`SSG_DT`](/2686V_2686VFX/reference/automation/ssg/#ssg-dt) |
-| **DT2** | 粗いデチューン（実機の DT2） | 0 〜 3 | 0 | [`SSG_DT3`](/2686V_2686VFX/reference/automation/ssg/#ssg-dt3) |
-| **DT3** | **独自**。セントで自由に指定する | -4800 〜 4800 | 0 | [`SSG_DT3`](/2686V_2686VFX/reference/automation/ssg/#ssg-dt3) |
+| **MUL** | 逓倍。x0.5 から x15 まで | 0 〜 21 | 2 | [`SSG_MUL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mul) |
+| **MUL.RATE** | **独自**。倍率を自由に決める | 0.01 〜 100 | 1 | [`SSG_MUL_RATIO`](/2686V-v4-Manual/reference/automation/ssg/#ssg-mul-ratio) |
+| **DT1** | デチューン（実機の DT） | 0 〜 15 | 0 | [`SSG_DT`](/2686V-v4-Manual/reference/automation/ssg/#ssg-dt) |
+| **DT2** | 粗いデチューン（実機の DT2） | 0 〜 3 | 0 | [`SSG_DT3`](/2686V-v4-Manual/reference/automation/ssg/#ssg-dt3) |
+| **DT3** | **独自**。セントで自由に指定する | -4800 〜 4800 | 0 | [`SSG_DT3`](/2686V-v4-Manual/reference/automation/ssg/#ssg-dt3) |
 
 実機の逓倍は整数倍が中心でしたが、**MUL.RATE** で整数から外れた倍率を指定
 できます。鐘や金属のような、倍音が整数比から外れた音を作れます。
@@ -778,8 +778,8 @@ N88-BASIC のソフトウェア LFO、OPM の LFO、OPL のオペレータごと
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **Enable** | 使う・使わない | False / True | False | [`SSG_FIX`](/2686V_2686VFX/reference/automation/ssg/#ssg-fix) |
-| **FREQ** | 鳴らす周波数（Hz） | 0 〜 8000 | 440 | [`SSG_FREQ`](/2686V_2686VFX/reference/automation/ssg/#ssg-freq) |
+| **Enable** | 使う・使わない | False / True | False | [`SSG_FIX`](/2686V-v4-Manual/reference/automation/ssg/#ssg-fix) |
+| **FREQ** | 鳴らす周波数（Hz） | 0 〜 8000 | 440 | [`SSG_FREQ`](/2686V-v4-Manual/reference/automation/ssg/#ssg-freq) |
 
 打楽器のように、どの鍵を押しても同じ高さで鳴ってほしいときに使います。
 FM 音源ではオペレータごとに指定できるので、片方だけ固定して金属的な響きを
@@ -796,14 +796,14 @@ MUL/DET と FIX は、**押したときの値**で音の高さを決めます。
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | ---: | --- |
-| **VOICES** | 重ねる数 | 1 〜 8 | 1 | [`SSG_UNI_VOICES`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-voices) |
-| **DETUNE** | 全体のずらし幅（セント） | -4800 〜 4800 | 0 | [`SSG_UNI_DETUNE`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-detune) |
-| **SPREAD** | 左右への広がり | 0 〜 1 | 0.5 | [`SSG_UNI_SPREAD`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-spread) |
-| **Arpeggio** | 重ねずに順番に鳴らす | False / True | False | [`SSG_UNI_ARP`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-arp) |
-| **AR.FREQ** | アルペジオの速さ | 1 〜 4000 | 60 | [`SSG_UNI_ARPFREQ`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-arpfreq) |
-| **Arp Smooth** | 切り替わりの角を丸める | False / True | True | [`SSG_UNI_ARPSMTH`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-arpsmth) |
-| **P-SPREAD** | 声ごとの距離（元の音を含む 8 声ぶん） | 0 〜 1 | 0 | [`SSG_UNI_PDIST[0-7]`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-pdist-0-7) |
-| **P-DETUNE** | 声ごとのずらし幅（元の音を含む 8 声ぶん、セント） | -4800 〜 4800 | 0 | [`SSG_UNI_PDET[0-7]`](/2686V_2686VFX/reference/automation/ssg/#ssg-uni-pdet-0-7) |
+| **VOICES** | 重ねる数 | 1 〜 8 | 1 | [`SSG_UNI_VOICES`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-voices) |
+| **DETUNE** | 全体のずらし幅（セント） | -4800 〜 4800 | 0 | [`SSG_UNI_DETUNE`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-detune) |
+| **SPREAD** | 左右への広がり | 0 〜 1 | 0.5 | [`SSG_UNI_SPREAD`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-spread) |
+| **Arpeggio** | 重ねずに順番に鳴らす | False / True | False | [`SSG_UNI_ARP`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-arp) |
+| **AR.FREQ** | アルペジオの速さ | 1 〜 4000 | 60 | [`SSG_UNI_ARPFREQ`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-arpfreq) |
+| **Arp Smooth** | 切り替わりの角を丸める | False / True | True | [`SSG_UNI_ARPSMTH`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-arpsmth) |
+| **P-SPREAD** | 声ごとの距離（元の音を含む 8 声ぶん） | 0 〜 1 | 0 | [`SSG_UNI_PDIST[0-7]`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-pdist-0-7) |
+| **P-DETUNE** | 声ごとのずらし幅（元の音を含む 8 声ぶん、セント） | -4800 〜 4800 | 0 | [`SSG_UNI_PDET[0-7]`](/2686V-v4-Manual/reference/automation/ssg/#ssg-uni-pdet-0-7) |
 
 **声ごとに距離とずらし幅を別々に決められます**。VOICES で声を選びます（0 が元の音、
 1〜7 が重ねた声）。0 は 3.6.3 で足しました。
@@ -962,7 +962,7 @@ EDIT の一番上にあります。押すとダイアログが出ます。WAVE M
 反映する）は、3.6.3 で [EDIT](#edit) へ移しました。
 
 ファイルの形式と置き場所は
-[ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+[ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。
 パラメータファイルは**音源をまたいで読めます**。OPN で作った AMP ENV を SSG で
 読む、といった使い方ができます。
 
@@ -1037,8 +1037,8 @@ LEVEL・AMP ENV・SSG HW ENV・UNISON・QUALITY・オペレーターの PITCH EN
 
 ここに出てくるつまみは、ほぼすべて DAW のオートメーションから動かせます。
 名前・型・範囲・初期値は
-[オートメーション一覧](/2686V_2686VFX/reference/automation/) にあります。
+[オートメーション一覧](/2686V-v4-Manual/reference/automation/) にあります。
 
 カーブ編集（ADV）だけは枠の数が多すぎるため、オートメーションには出しません。
-[カーブ編集](/2686V_2686VFX/chips/adv/) を参照してください。
+[カーブ編集](/2686V-v4-Manual/chips/adv/) を参照してください。
 

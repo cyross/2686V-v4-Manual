@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/tab_curve.png" alt="カーブ編集モード" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/tab_curve.png" alt="カーブ編集モード" style="width:600px;" />
 	<figcaption>カーブ編集モード</figcaption>
 </figure>
 
@@ -40,14 +40,14 @@ sidebar:
 | 対象 | 変えられる値 |
 | --- | --- |
 | **RegValue** | AR / DR(D1R) / SL(D1L) / RR / SR(D2R) / TL |
-| [**AmpEnv**](/2686V_2686VFX/chips/common/#amp-env) | AR / DR / RR / SR |
-| [**PitchEnv**](/2686V_2686VFX/chips/common/#pitch-env) | AR / DR / RR |
-| [**SsgSwEnv256**](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) | R1〜R10（段。11 段目からは R10）、R11（リリース）と LoopTo |
-| [**SsgSwPEnv256**](/2686V_2686VFX/chips/common/#ssg-sw-pitch-env256) | R1〜R10（段。11 段目からは R10）、R11（リリース）と LoopTo |
+| [**AmpEnv**](/2686V-v4-Manual/chips/common/#amp-env) | AR / DR / RR / SR |
+| [**PitchEnv**](/2686V-v4-Manual/chips/common/#pitch-env) | AR / DR / RR |
+| [**SsgSwEnv256**](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) | R1〜R10（段。11 段目からは R10）、R11（リリース）と LoopTo |
+| [**SsgSwPEnv256**](/2686V-v4-Manual/chips/common/#ssg-sw-pitch-env256) | R1〜R10（段。11 段目からは R10）、R11（リリース）と LoopTo |
 
 レジスタの値そのものにも、各エンベロープのレートにも掛けられます。
 それぞれのエンベロープの中身は
-[共通の区分](/2686V_2686VFX/chips/common/) を参照してください。
+[共通の区分](/2686V-v4-Manual/chips/common/) を参照してください。
 
 ## Logic — どう変えるか
 
@@ -119,9 +119,9 @@ AMP ENV の DR に `対数関数` を掛けると、**はじめに素早く落�
 ないなら 2686VLight を選んだほうが軽く動きます。**
 
 プラグインの違いは
-[プラグインの選び方](/2686V_2686VFX/plugins/compare/) を参照してください。
+[プラグインの選び方](/2686V-v4-Manual/plugins/compare/) を参照してください。
 
 ## ファイル
 
 カーブのパラメータは、ほかのパラメータと同じように読み書きできます。形式は
-[ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+[ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

@@ -16,7 +16,7 @@ sidebar:
 ## ADPCM+ チャンネルを足しました
 
 **音声ファイルを 32 本読み込んでおいて、演奏しながら切り替える**チャンネル
-です。[WT+](/2686V_2686VFX/chips/wtplus/) が波形メモリに対してしていることを、
+です。[WT+](/2686V-v4-Manual/chips/wtplus/) が波形メモリに対してしていることを、
 そのまま PCM へ移したものです。
 
 ADPCM と大きく違うのは、**音の作り方が素材ごとに分かれている**ところです。
@@ -30,7 +30,7 @@ FORM・OPTIONAL・PAN は PCM 1 本ごとに値を持つので、素材を切り
   色が敷かれているものが SLOT です
 
 入っているのは **2686V・2686VLight・PCMV** です。詳しくは
-[ADPCM+ チャンネル](/2686V_2686VFX/chips/adpcmplus/) を参照してください。
+[ADPCM+ チャンネル](/2686V-v4-Manual/chips/adpcmplus/) を参照してください。
 
 :::tip[謝辞]
 このチャンネルは、古代祐三さんの[ポスト](https://x.com/yuzokoshiro/status/2098008081573855457)からインスピレーションを
@@ -61,7 +61,7 @@ SSG HW AMP ENV / SSG HW PITCH ENV / LFO です。**もともと 1 周で止ま�
 止まる側を**スイッチで固定**しているのは、値が動いている途中で止めると
 鳴るたびに違う音になってしまうためです。
 
-詳しくは [HOLD / KEEP](/2686V_2686VFX/chips/common/#hold--keep--波形を止める一部だけ鳴らす)
+詳しくは [HOLD / KEEP](/2686V-v4-Manual/chips/common/#hold--keep--波形を止める一部だけ鳴らす)
 を参照してください。
 
 ## 再生速度 (SPEED) を足しました
@@ -134,7 +134,7 @@ WT+ の **SPEED と HOLD / KEEP は、波形メモリのスロット 32 枚そ�
 OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / RHYTHM のタブは、これまでオペレーターやパッドの数だけ区分をひとそろいずつ並べていました。3.3.0 では**上にエンベロープグラフ、下に設定ひとそろい**という形へまとめています。
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_opna.png" alt="OPNAチャンネル" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_opna.png" alt="OPNAチャンネル" style="width:600px;" />
 	<figcaption>OPNA チャンネル。上がエンベロープグラフ、下が TARGET と設定</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / RHYTHM のタブは、これまでオ�
 - **TARGET は画面を閉じても覚えています**
 - **Ctrl + ← / →** で TARGET をひとつずつ、**Ctrl + 数字**でその番号へ移せます。
   WT+ と ADPCM+ のスロットも **Ctrl + ← / →** で動きます
-  （[ショートカットキー](/2686V_2686VFX/reference/shortcuts/)）
+  （[ショートカットキー](/2686V-v4-Manual/reference/shortcuts/)）
 
 オペレーターを 4 つずつ並べるのをやめたので、OPZX7S の **VIEW MODE**
 （上下の段の切り替え）は無くしました。音やファイルには関係しません。
@@ -168,7 +168,7 @@ OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / RHYTHM のタブは、これまでオ�
   しました**
 - **はじめて画面を開いたときに、簡易表示モードで使うかを尋ねるように
   しました。** 答えると標準設定のファイルを作るので、次からは尋ねません。
-  詳しくは [初期設定の問い](/2686V_2686VFX/guide/install/#初期設定の問い) にあります
+  詳しくは [初期設定の問い](/2686V-v4-Manual/guide/install/#初期設定の問い) にあります
 - **2686VFX の効果を、仲間どうし 1 列へ積みました。** 9 列あった効果が
   4 列になり、右の変調まで短い距離で届きます。かける順番は変わりません
 - **トグルボタンの並べ方を選べるようにしました。** SETTINGS の「簡易表示

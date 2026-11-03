@@ -25,7 +25,7 @@ A working folder is created under your Documents folder:
 
 **All twelve plugins share this folder.** Presets, settings and any parameter
 files you export are kept underneath it. See
-[Formats and locations](/2686V_2686VFX/en/files/format/) for what goes where.
+[Formats and locations](/2686V-v4-Manual/en/files/format/) for what goes where.
 
 ### The initial settings question
 

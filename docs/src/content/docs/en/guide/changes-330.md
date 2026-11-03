@@ -11,7 +11,7 @@ Every knob added in this release is arranged so that **a file without it still s
 
 ## The ADPCM+ channel
 
-A channel for **loading up to 32 audio files and switching between them while you play**. It is what [WT+](/2686V_2686VFX/en/chips/wtplus/) does for wavetable memory, moved over to PCM.
+A channel for **loading up to 32 audio files and switching between them while you play**. It is what [WT+](/2686V-v4-Manual/en/chips/wtplus/) does for wavetable memory, moved over to PCM.
 
 The big difference from ADPCM is that **the sound shaping is split per file**. FORM, OPTIONAL and PAN hold their own values for each of the 32 slots, so switching material switches how it is played as well.
 
@@ -19,7 +19,7 @@ The big difference from ADPCM is that **the sound shaping is split per file**. F
 - **TARGET** is the PCM shown on screen. It does not affect the sound, so you can edit one PCM while a different one is sounding
 - All 32 are **drawn in a grid**. The one with a border is TARGET; the one with a coloured background is SLOT
 
-It ships in **2686V, 2686VLight and PCMV**. See [the ADPCM+ channel](/2686V_2686VFX/en/chips/adpcmplus/) for the detail.
+It ships in **2686V, 2686VLight and PCMV**. See [the ADPCM+ channel](/2686V-v4-Manual/en/chips/adpcmplus/) for the detail.
 
 :::tip[Acknowledgement]
 This channel was added after taking inspiration from [a post](https://x.com/yuzokoshiro/status/2098008081573855457) by Yuzo Koshiro. It was a tremendous help. Thank you for so generously sharing your knowledge.
@@ -89,7 +89,7 @@ Since each wave can stop differently, moving SLOT alone changes how the note beh
 The OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / RHYTHM tabs used to repeat a full set of sections for every operator or pad. In 3.3.0 they are gathered into **envelope displays at the top and a single set of settings below**.
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_opna.png" alt="OPNA channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_opna.png" alt="OPNA channel" style="width:600px;" />
 	<figcaption>The OPNA channel: envelope displays on top, TARGET and the settings below</figcaption>
 </figure>
 
@@ -97,7 +97,7 @@ The OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / RHYTHM tabs used to repeat a full s
 - **TARGET** says which operator (or pad) the settings below are pointing at, and that frame is outlined. The strip reads "TARGET → the name of what it points at → AMP / PIT / SSG / S11 / P11". The buttons on the right choose **which envelope the envelope displays show, for all frames at once**
 - **The settings** are laid out one section per column, side by side; what does not fit is reached with the scrollbar underneath. Sections start open. A few short sections share a column
 - **TARGET is remembered** when the window is closed
-- **Ctrl + ← / →** steps TARGET one at a time and **Ctrl + a digit** jumps to that number. On WT+ and ADPCM+, **Ctrl + ← / →** steps the slot as well ([Keyboard shortcuts](/2686V_2686VFX/en/reference/shortcuts/))
+- **Ctrl + ← / →** steps TARGET one at a time and **Ctrl + a digit** jumps to that number. On WT+ and ADPCM+, **Ctrl + ← / →** steps the slot as well ([Keyboard shortcuts](/2686V-v4-Manual/en/reference/shortcuts/))
 
 Since operators are no longer shown four at a time, OPZX7S's **VIEW MODE** (switching between the upper and lower rows) is gone. None of this touches the sound or the files.
 
@@ -106,7 +106,7 @@ Since operators are no longer shown four at a time, OPZX7S's **VIEW MODE** (swit
 - **Labels are now eight characters wide, and the spellings are back in full.** Squeezed forms such as LV, SHPE and P.OF now read LEVEL, SHAPE and P.OFFSET; likewise FX's LGn → LOW.GAIN and FC0 → COEF0, QUALITY's INTP → INTERP, OPZX7S's POFF → P.OFFSET, B.P → BREAK.PT and F.OP → FB.TARGET, SSG's RAT → RATIO, and BEEP's CLK → CLOCK. The row total is unchanged, so nothing moves
 - **The RHYTHM pad's LEVEL has value buttons too.** Pressing N brings up the same set as the channel LEVEL (±1.0 / ±0.1 / ±0.01, 1.0, 0.25 and so on)
 - **WT+ and ADPCM+ OPTIONAL, and ADPCM+ PAN, now start open**
-- **The first time the window opens, you are asked whether to use simple view.** Answering creates the default settings file, so the question is not asked again. See [the initial settings question](/2686V_2686VFX/en/guide/install/#the-initial-settings-question)
+- **The first time the window opens, you are asked whether to use simple view.** Answering creates the default settings file, so the question is not asked again. See [the initial settings question](/2686V-v4-Manual/en/guide/install/#the-initial-settings-question)
 - **2686VFX stacks related effects in one column.** The nine effect columns became four, so the modulation panels to the right are a shorter scroll away. The processing order is unchanged
 - **Toggle buttons can be laid out two ways.** The setting is under "simple view" in SETTINGS: centred (as before) or left-aligned, and it takes effect across the whole window as soon as it is switched
 - **Dividers were added inside OPTIONAL**, because the position and rate above and the looping below are different matters

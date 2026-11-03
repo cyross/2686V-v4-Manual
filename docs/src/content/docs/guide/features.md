@@ -90,7 +90,7 @@ COLORS タブで、画面に使う色をひとつずつ変えられます。RGB 
 
 OPNA / OPN / OPL / OPL3 / OPM で作った音色は、**[IM]FM Params** で OPZX7S へ
 持ち込めます。実機の音色から始めて、オペレーターを足していく作り方ができます
-（[受け渡し](/2686V_2686VFX/chips/common/#fm-音源と-opzx7s-の受け渡し)）。
+（[受け渡し](/2686V-v4-Manual/chips/common/#fm-音源と-opzx7s-の受け渡し)）。
 
 ### 手持ちの音をレトロに加工したい
 

@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot shot--sm">
-  <img src="/2686V_2686VFX/logos/2686VFX.png" alt="2686VFX ロゴ" width="128" height="128" />
+  <img src="/2686V-v4-Manual/logos/2686VFX.png" alt="2686VFX ロゴ" width="128" height="128" />
 	<figcaption>ロゴ</figcaption>
 </figure>
 
@@ -20,12 +20,12 @@ Put it on an instrument track, a drum loop, or a guitar.
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/plugin/2686VFX.png" alt="2686VFX, the whole window" width="1625" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/2686VFX.png" alt="2686VFX, the whole window" width="1625" height="738" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/about/2686VFX.png" alt="2686VFX ABOUT tab" width="382" height="501" />
+	<img src="/2686V-v4-Manual/ui/about/2686VFX.png" alt="2686VFX ABOUT tab" width="382" height="501" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 
@@ -100,7 +100,7 @@ through.
 By default any key drives everything (**Single key**). Set **Key assign** in the
 Effects frame to **Customize** and you can pick **a key per target** — AMP ENV on
 C3, PITCH ENV on D3, and so on. See
-[Key assign](/2686V_2686VFX/en/fx/mod/#key-assign--which-key-drives-the-modulation) for details.
+[Key assign](/2686V-v4-Manual/en/fx/mod/#key-assign--which-key-drives-the-modulation) for details.
 
 ### Moving the level
 

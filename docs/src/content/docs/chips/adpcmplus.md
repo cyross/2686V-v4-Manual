@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_adpcmp.png" alt="ADPCM+チャンネル" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_adpcmp.png" alt="ADPCM+チャンネル" style="width:600px;" />
 	<figcaption>ADPCM+チャンネル</figcaption>
 </figure>
 
@@ -14,7 +14,7 @@ ADPCM+ は、**音声ファイルを 32 本読み込んでおいて、演奏し�
 ためのチャンネルです。3.3.0 で新しく足しました。
 
 ADPCM が 1 本の素材を鍵盤で弾くものなのに対し、ADPCM+ は**並べた素材から
-1 本を選んで鳴らします。** [WT+](/2686V_2686VFX/chips/wtplus/) が波形メモリ
+1 本を選んで鳴らします。** [WT+](/2686V-v4-Manual/chips/wtplus/) が波形メモリ
 に対してしていることを、そのまま PCM へ移したものだと考えてください。
 
 ADPCM と大きく違うのは、**音の作り方が素材ごとに分かれている**ところです。
@@ -59,7 +59,7 @@ ADPCM の読み出し位置を差し替えて音色を変えていた動きを�
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **SLOT** | **鳴らす** PCM の番号。0〜31 | [`ADPCMP_SLOT`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot) |
+| **SLOT** | **鳴らす** PCM の番号。0〜31 | [`ADPCMP_SLOT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot) |
 | **TARGET** | **いま画面へ出している** PCM の番号。0〜31 | — |
 
 **SLOT は音に効きます。** オートメーションの対象なので、時間に沿って素材を
@@ -91,14 +91,14 @@ SLOT と TARGET は区分の外にあります。下の区分をすべて束ね�
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **T.LEVEL** | 読み込んだ音の側の量 | [`ADPCMP_SLOT[0-31]_TONE`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone) |
-| **N.LEVEL** | ざらつきの側の量 | [`ADPCMP_SLOT[0-31]_NOISE`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise) |
-| **N.FREQ** | ざらつきの高さ | [`ADPCMP_SLOT[0-31]_NOISEFREQ`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisefreq) |
-| **TONE: Use VALUE** | 鍵盤の音へ T.VALUE から決まる倍率を掛ける | [`ADPCMP_SLOT[0-31]_TONE_VALUE_ON`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value-on) |
-| **T.VALUE** | 実機のトーンの設定値 To（0〜4095）。倍率は 47 ÷ To（初期値 47 で 1 倍） | [`ADPCMP_SLOT[0-31]_TONE_VALUE`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value) |
-| **NOISE: Use VALUE** | N.FREQ の代わりに N.VALUE でざらつきの高さを決める | [`ADPCMP_SLOT[0-31]_NOISE_VALUE_ON`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value-on) |
-| **N.VALUE** | 実機のノイズの設定値 Tn（0〜31）。667000 ÷ (32 × Tn) Hz | [`ADPCMP_SLOT[0-31]_NOISE_VALUE`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value) |
-| **MIX** | 2 つの混ぜ具合 | [`ADPCMP_SLOT[0-31]_NOISEMIX`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisemix) |
+| **T.LEVEL** | 読み込んだ音の側の量 | [`ADPCMP_SLOT[0-31]_TONE`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone) |
+| **N.LEVEL** | ざらつきの側の量 | [`ADPCMP_SLOT[0-31]_NOISE`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise) |
+| **N.FREQ** | ざらつきの高さ | [`ADPCMP_SLOT[0-31]_NOISEFREQ`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisefreq) |
+| **TONE: Use VALUE** | 鍵盤の音へ T.VALUE から決まる倍率を掛ける | [`ADPCMP_SLOT[0-31]_TONE_VALUE_ON`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value-on) |
+| **T.VALUE** | 実機のトーンの設定値 To（0〜4095）。倍率は 47 ÷ To（初期値 47 で 1 倍） | [`ADPCMP_SLOT[0-31]_TONE_VALUE`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-tone-value) |
+| **NOISE: Use VALUE** | N.FREQ の代わりに N.VALUE でざらつきの高さを決める | [`ADPCMP_SLOT[0-31]_NOISE_VALUE_ON`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value-on) |
+| **N.VALUE** | 実機のノイズの設定値 Tn（0〜31）。667000 ÷ (32 × Tn) Hz | [`ADPCMP_SLOT[0-31]_NOISE_VALUE`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-noise-value) |
+| **MIX** | 2 つの混ぜ具合 | [`ADPCMP_SLOT[0-31]_NOISEMIX`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-noisemix) |
 
 ### OPTIONAL — 鳴らし方
 
@@ -107,19 +107,19 @@ SLOT と TARGET は区分の外にあります。下の区分をすべて束ね�
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **SPEED** | 再生の速さに掛ける倍率 | [`ADPCMP_SLOT[0-31]_SPEED`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-speed) |
-| **CNT** | LP.START〜LP.END を何周したら先へ進むか。0 は無限 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
-| **P.OFFSET** | 頭出し（ミリ秒） | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
-| **P.RATIO** | 鳴らす長さの割合 | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
-| **LOOP** | ファイル全体を繰り返す | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
-| **Loop Point Enable** | 繰り返す範囲を指定する | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
-| **LP.START / LP.END** | その範囲。全体を 0.0〜1.0 とした位置 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
+| **SPEED** | 再生の速さに掛ける倍率 | [`ADPCMP_SLOT[0-31]_SPEED`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-speed) |
+| **CNT** | LP.START〜LP.END を何周したら先へ進むか。0 は無限 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
+| **P.OFFSET** | 頭出し（ミリ秒） | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
+| **P.RATIO** | 鳴らす長さの割合 | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
+| **LOOP** | ファイル全体を繰り返す | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
+| **Loop Point Enable** | 繰り返す範囲を指定する | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
+| **LP.START / LP.END** | その範囲。全体を 0.0〜1.0 とした位置 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
 
 ### PAN
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **PAN** | 定位。0 が左、0.5 が中央、1 が右 | [`ADPCMP_SLOT[0-31]_PAN`](/2686V_2686VFX/reference/automation/adpcmplus/#adpcmp-slot-0-31-pan) |
+| **PAN** | 定位。0 が左、0.5 が中央、1 が右 | [`ADPCMP_SLOT[0-31]_PAN`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pan) |
 
 素材ごとに持つので、**並べた PCM をそのまま左右へ散らせます。**
 
@@ -130,7 +130,7 @@ SLOT と TARGET は区分の外にあります。下の区分をすべて束ね�
 鍵盤の音程を無視して、決まった高さで鳴らします。打楽器のように、どの鍵を
 押しても同じ高さで鳴ってほしいときに使います。
 
-つまみは [FIX](/2686V_2686VFX/chips/common/#fix) を参照してください。
+つまみは [FIX](/2686V-v4-Manual/chips/common/#fix) を参照してください。
 
 ### QUALITY(PCM)
 
@@ -151,20 +151,20 @@ SLOT と TARGET は区分の外にあります。下の区分をすべて束ね�
 ## 共通の区分
 
 以下は音源に依らない部分です。それぞれの詳しい説明は
-[共通の区分](/2686V_2686VFX/chips/common/) にまとめてあります。
+[共通の区分](/2686V-v4-Manual/chips/common/) にまとめてあります。
 
 | 区分 | 内容 |
 | --- | --- |
-| [**QUALITY(PCM)**](/2686V_2686VFX/chips/common/#qualitypcm) | ビット数・記録方式・サンプリング周波数と、読み戻すときの補間 |
-| [**ENVELOPE**](/2686V_2686VFX/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-pitch-env256) |
-| [**WT PITCH MOD**](/2686V_2686VFX/chips/common/#wt-pitch-mod) | 波形メモリによる音程の変調 |
-| [**WT AMP MOD**](/2686V_2686VFX/chips/common/#wt-amp-mod) | 波形メモリによる音量の変調 |
-| [**LFO**](/2686V_2686VFX/chips/common/#lfo) | 音量・音程を周期的に揺らす |
-| [**MUL/DET**](/2686V_2686VFX/chips/common/#muldet) | 音程をずらす |
-| [**UNISON/HARMONY**](/2686V_2686VFX/chips/common/#unisonharmony) | 同じ音を重ねて厚くする |
-| [**UTILITY**](/2686V_2686VFX/chips/common/#utility) | パラメータの読み書き |
+| [**QUALITY(PCM)**](/2686V-v4-Manual/chips/common/#qualitypcm) | ビット数・記録方式・サンプリング周波数と、読み戻すときの補間 |
+| [**ENVELOPE**](/2686V-v4-Manual/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-pitch-env256) |
+| [**WT PITCH MOD**](/2686V-v4-Manual/chips/common/#wt-pitch-mod) | 波形メモリによる音程の変調 |
+| [**WT AMP MOD**](/2686V-v4-Manual/chips/common/#wt-amp-mod) | 波形メモリによる音量の変調 |
+| [**LFO**](/2686V-v4-Manual/chips/common/#lfo) | 音量・音程を周期的に揺らす |
+| [**MUL/DET**](/2686V-v4-Manual/chips/common/#muldet) | 音程をずらす |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/chips/common/#unisonharmony) | 同じ音を重ねて厚くする |
+| [**UTILITY**](/2686V-v4-Manual/chips/common/#utility) | パラメータの読み書き |
 
-QUALITYの詳細は、[リファレンス](/2686V_2686VFX/reference/lists-quality/) をご参照ください。
+QUALITYの詳細は、[リファレンス](/2686V-v4-Manual/reference/lists-quality/) をご参照ください。
 
 ## ファイルの扱い
 
@@ -173,17 +173,17 @@ QUALITYの詳細は、[リファレンス](/2686V_2686VFX/reference/lists-qualit
 別のものなので、取り違えることはありません。
 
 素材そのものはファイルへ入りません。場所だけを覚えて、読み直すときに
-そこから読みます。詳しくは [ファイル構成](/2686V_2686VFX/files/format/) を
+そこから読みます。詳しくは [ファイル構成](/2686V-v4-Manual/files/format/) を
 参照してください。
 
 ## 関連するページ
 
-- [ADPCM](/2686V_2686VFX/chips/adpcm/) — 素材を 1 本だけ鳴らす
-- [WT+](/2686V_2686VFX/chips/wtplus/) — 同じ造りの波形メモリ版
-- [RHYTHM](/2686V_2686VFX/chips/rhythm/) — 素材を鍵盤へ割り当てて同時に鳴らす
+- [ADPCM](/2686V-v4-Manual/chips/adpcm/) — 素材を 1 本だけ鳴らす
+- [WT+](/2686V-v4-Manual/chips/wtplus/) — 同じ造りの波形メモリ版
+- [RHYTHM](/2686V-v4-Manual/chips/rhythm/) — 素材を鍵盤へ割り当てて同時に鳴らす
 
 ## オートメーション
 
 ADPCM+ が DAW へ出すパラメータの一覧は
-[ADPCM+ のオートメーション](/2686V_2686VFX/reference/automation/adpcmplus/) に
+[ADPCM+ のオートメーション](/2686V-v4-Manual/reference/automation/adpcmplus/) に
 あります。ID・型・範囲・初期値が並びます。

@@ -58,7 +58,7 @@ block either; the current values are then kept, so nothing stops loading.
 
 `bits`, `rate` and `interp`, and `noiseReduction`'s `rate` and `lpf`, hold the
 **position in the list** rather than the value itself. The order of the effects is held on the
-[effect order](/2686V_2686VFX/en/reference/file-spec/fxo/) side.
+[effect order](/2686V-v4-Manual/en/reference/file-spec/fxo/) side.
 :::
 
 ## Output level (2686VFX)
@@ -105,4 +105,4 @@ Only 2686VFX has `keyAssign`; an instrument passes it by. Files written before
 3.6.0 have no such block, and then the current assignment is kept as it is.
 :::
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

@@ -35,7 +35,7 @@ FC FLUC's wavering.
 
 Only one of FC Mode, More Real FC and More Real NES can be on (all off is fine).
 They are off by default, so existing patches sound the same. See
-[SSG](/2686V_2686VFX/en/chips/ssg/) for details.
+[SSG](/2686V-v4-Manual/en/chips/ssg/) for details.
 
 ## Duplicate, Import and Export on the section right-click menu
 
@@ -47,7 +47,7 @@ The section heading's right-click menu gains **Duplicate** below CLEAR, and
 - **Import / Export** do what that section's [IM]… / [EX]… in UTILITY do. The
   UTILITY buttons stay
 
-See [Right-click a section](/2686V_2686VFX/en/chips/common/#right-click-a-section).
+See [Right-click a section](/2686V-v4-Manual/en/chips/common/#right-click-a-section).
 
 ## SSG SW AMP / PITCH ENV[256]
 
@@ -63,12 +63,12 @@ channel, operator and pad, plus 2686VFX.
 
 **[11] data is converted to [256] on load.** R1–R10 / L1–L10 become steps 1–10 and
 R11 / L11 become RR / LR, so it sounds the same. See
-[SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256).
+[SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256).
 
 ## The 6-step SSG SW AMP ENV is gone
 
 The 6-step SSG SW AMP ENV of 3.6.3 and earlier (5 steps + release) is removed and folded into
-[SSG SW AMP ENV\[256\]](/2686V_2686VFX/en/chips/common/#ssg-sw-amp-env256).
+[SSG SW AMP ENV\[256\]](/2686V-v4-Manual/en/chips/common/#ssg-sw-amp-env256).
 The section, the graph's "SSG" button, the [IM] / [EX] in UTILITY, the simple-view item and the
 SsgSwEnv target of ADV curves are gone.
 
@@ -101,7 +101,7 @@ envelopes like SSG SW AMP ENV[256], at the bottom of their groups.
 - **PEAK RATIO ENVELOPE** (triangle): values are peak positions, 0.0–1.0. While on, it replaces PEAK
 
 Switch them on with **Enable** at the top. They start off, so existing patches sound the same.
-See [SSG](/2686V_2686VFX/en/chips/ssg/) for details.
+See [SSG](/2686V-v4-Manual/en/chips/ssg/) for details.
 
 ## TL ENV for FM operators
 
@@ -109,7 +109,7 @@ The driver trick of rewriting TL on every key-on to move the level can now be dr
 **TL ENV**. It is a TL version of SSG SW AMP ENV[256], with TL register values, directly below each operator's AMP ENV section.
 
 Switch it on with **Enable** at the top. It starts off, so existing patches sound the same.
-See [PARAM ENV\[256\]](/2686V_2686VFX/en/chips/common/#param-env256) for details (in 4.3.0, TL ENV became the PARAM ENV target TL).
+See [PARAM ENV\[256\]](/2686V-v4-Manual/en/chips/common/#param-env256) for details (in 4.3.0, TL ENV became the PARAM ENV target TL).
 
 ## ALG ENV for FM channels
 
@@ -118,7 +118,7 @@ below FEEDBACK in ALGORITHM/FEEDBACK. You can, for example, use a different rout
 start of a note.
 
 Switch it on with **Enable** at the top. It starts off, so existing patches sound the same.
-See [ALG ENV](/2686V_2686VFX/en/chips/common/#alg-env) for details.
+See [ALG ENV](/2686V-v4-Manual/en/chips/common/#alg-env) for details.
 
 ## [[TAP SEQUENCER]]
 
@@ -131,7 +131,7 @@ Along with this, step value lists now show four per row, as "label: value" separ
 Switch them on with **Enable**. They start off, so existing patches sound the same.
 They are hidden in simple view mode; tick **TAP SEQUENCER** in SETTINGS' simple view customisation to
 keep them shown (2686VFX's AMP / PITCH SEQUENCER panels follow the same setting).
-See [TAP SEQUENCER](/2686V_2686VFX/en/chips/common/#tap-sequencer) for details.
+See [TAP SEQUENCER](/2686V-v4-Manual/en/chips/common/#tap-sequencer) for details.
 
 ## Larger operator / pad graphs
 
@@ -152,7 +152,7 @@ SSG SW ENV[256] with many steps can now be read in detail.
 
 ADV curve editing now has **CUT, COPY, PASTE, DUPLICATE and CLEAR** per parameter. PASTE works
 across Positions and Targets, and DUPLICATE copies to several other parameters of the same Target at
-once. See [ADV](/2686V_2686VFX/en/chips/adv/) for details.
+once. See [ADV](/2686V-v4-Manual/en/chips/adv/) for details.
 
 ## A board behind the TARGET row
 

@@ -28,7 +28,7 @@ for it to sit beside.
 ## The tabs
 
 They run left to right. Which ones you get depends on the plugin (see
-[Choosing a plugin](/2686V_2686VFX/en/plugins/compare/)).
+[Choosing a plugin](/2686V-v4-Manual/en/plugins/compare/)).
 
 ### Sound chip tabs
 
@@ -59,7 +59,7 @@ settings for every operator (or pad), there is one set, and **TARGET** chooses
 which one it points at.
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_opzx7s.png" alt="OPZX7S channel" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_opzx7s.png" alt="OPZX7S channel" style="width:600px;" />
 	<figcaption>OPZX7S: each frame shows the WAVE SHAPE wave and an envelope</figcaption>
 </figure>
 
@@ -94,7 +94,7 @@ On the FM tabs, the KEY SCALE / MUL/DET column sits right next to the
 AMP ENV / OPTIONAL column (from 4.3.0), since the two are often edited together.
 
 **Ctrl + ← / →** steps TARGET one at a time and **Ctrl + a digit** jumps to that
-number ([Keyboard shortcuts](/2686V_2686VFX/en/reference/shortcuts/)).
+number ([Keyboard shortcuts](/2686V-v4-Manual/en/reference/shortcuts/)).
 
 ## Shared controls
 
@@ -149,7 +149,7 @@ gathered under a **[[AMP ENV]]** heading and the ones that move pitch under
 to follow. Added in 3.4.0.
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/major_category.png" alt="Major categories" style="width:212px;" />
+	<img src="/2686V-v4-Manual/ui/parts/major_category.png" alt="Major categories" style="width:212px;" />
 	<figcaption>SSG with [[AMP ENV]] open and [[PITCH ENV]] closed</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@ on screen — **the sound does not change**, and the values of the hidden
 sections stay as they were.
 
 The first time the window opens, you are asked whether to turn it on
-([the initial settings question](/2686V_2686VFX/en/guide/install/#the-initial-settings-question)).
+([the initial settings question](/2686V-v4-Manual/en/guide/install/#the-initial-settings-question)).
 
 What gets hidden is decided per tab, and **a section the channel has as a
 feature of the real chip stays**. That is why SSG keeps SSG HW AMP ENV, and
@@ -255,7 +255,7 @@ N88-BASIC(86) numbers them (it starts off).
   means 0. TL (0–127, or 0–63 on OPL / OPL3) is reversed the same way: 0 on
   screen is 127 inside
 - The bar fill and the drag direction are reversed too
-- [MML input](/2686V_2686VFX/en/reference/mml/) reads AR / DR / SR / RR / SL / TL
+- [MML input](/2686V-v4-Manual/en/reference/mml/) reads AR / DR / SR / RR / SL / TL
   (D1R / D2R / D1L) reversed in the same way
 - **Only the display changes.** Inside, everything keeps working with the
   values you would see with it off, so neither the sound nor the parameter
@@ -408,7 +408,7 @@ For example, I will use the following image created with Adobe Firefly.
 *From v3.4.0, this image can also be used as wallpaper.*
 
 <p align="center">
-  <img alt="Wallpaper source image" src="/2686V_2686VFX/figures/wp/wp_sample0.png">
+  <img alt="Wallpaper source image" src="/2686V-v4-Manual/figures/wp/wp_sample0.png">
 </p>
 
 ## Wallpaper display modes
@@ -416,7 +416,7 @@ For example, I will use the following image created with Adobe Firefly.
 ### Stretch
 
 <p align="center">
-  <img alt="Stretch setting" src="/2686V_2686VFX/figures/wp/wp_sample1.png">
+  <img alt="Stretch setting" src="/2686V-v4-Manual/figures/wp/wp_sample1.png">
 </p>
 
 - Stretches or shrinks the image both vertically and horizontally to fit the screen.
@@ -424,7 +424,7 @@ For example, I will use the following image created with Adobe Firefly.
 ### Fill
 
 <p align="center">
-  <img alt="Fill setting" src="/2686V_2686VFX/figures/wp/wp_sample2.png">
+  <img alt="Fill setting" src="/2686V-v4-Manual/figures/wp/wp_sample2.png">
 </p>
 
 - Scales the image while maintaining its aspect ratio.
@@ -433,7 +433,7 @@ For example, I will use the following image created with Adobe Firefly.
 ### Fit
 
 <p align="center">
-  <img alt="Fit setting" src="/2686V_2686VFX/figures/wp/wp_sample3.png">
+  <img alt="Fit setting" src="/2686V-v4-Manual/figures/wp/wp_sample3.png">
 </p>
 
 - "Fit": Similar to "Fill", but the background might be clipped conversely.
@@ -442,7 +442,7 @@ For example, I will use the following image created with Adobe Firefly.
 ### Original
 
 <p align="center">
-  <img alt="Original setting" src="/2686V_2686VFX/figures/wp/wp_sample4.png">
+  <img alt="Original setting" src="/2686V-v4-Manual/figures/wp/wp_sample4.png">
 </p>
 
 - Displays the image in its original resolution, pasted in the center.
@@ -453,4 +453,4 @@ A MIDI keyboard can be shown along the bottom, so you can try a sound without
 sending MIDI from the DAW. Show or hide it in SETTINGS.
 
 For what the computer keyboard does, see
-[Keyboard shortcuts](/2686V_2686VFX/en/reference/shortcuts/).
+[Keyboard shortcuts](/2686V-v4-Manual/en/reference/shortcuts/).

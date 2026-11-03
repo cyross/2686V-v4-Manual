@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/logos/WTV.png" alt="WTV logo" width="128" height="128" />
+	<img src="/2686V-v4-Manual/logos/WTV.png" alt="WTV logo" width="128" height="128" />
 	<figcaption>Logo</figcaption>
 </figure>
 
@@ -16,12 +16,12 @@ One plugin for parts built from waveforms you draw or load yourself.
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/plugin/WTV.png" alt="WTV, the whole window" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/WTV.png" alt="WTV, the whole window" width="1426" height="738" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V_2686VFX/ui/about/WTV.png" alt="WTV ABOUT tab" width="373" height="486" />
+	<img src="/2686V-v4-Manual/ui/about/WTV.png" alt="WTV ABOUT tab" width="373" height="486" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 
@@ -29,19 +29,19 @@ One plugin for parts built from waveforms you draw or load yourself.
 
 | Channel | |
 | --- | :---: |
-| [WT](/2686V_2686VFX/en/chips/wt/) | ✔ |
-| [WT2](/2686V_2686VFX/en/chips/wt2/) | ✔ |
-| [WT+](/2686V_2686VFX/en/chips/wtplus/) | ✔ |
+| [WT](/2686V-v4-Manual/en/chips/wt/) | ✔ |
+| [WT2](/2686V-v4-Manual/en/chips/wt2/) | ✔ |
+| [WT+](/2686V-v4-Manual/en/chips/wtplus/) | ✔ |
 
 What each channel holds is on its own page. The sections that turn up in the
 same shape on every channel are collected under
-[Shared sections](/2686V_2686VFX/en/chips/common/).
+[Shared sections](/2686V-v4-Manual/en/chips/common/).
 
 ## Curve editing (ADV)
 
 **Available.**
 
-See [Curve editing](/2686V_2686VFX/en/chips/adv/) for the details.
+See [Curve editing](/2686V-v4-Manual/en/chips/adv/) for the details.
 
 ## When to reach for it
 
@@ -60,10 +60,10 @@ Every plugin uses its own preset extension, so you can keep one
 Parameter files, on the other hand, **can be read across plugins**.
 
 For where the files live, see
-[File formats and locations](/2686V_2686VFX/en/files/format/).
+[File formats and locations](/2686V-v4-Manual/en/files/format/).
 
 :::note
 Carrying fewer channels means **a lighter load when you run several at once**.
 When you need everything in one place, reach for
-[2686V](/2686V_2686VFX/en/plugins/2686v/).
+[2686V](/2686V-v4-Manual/en/plugins/2686v/).
 :::

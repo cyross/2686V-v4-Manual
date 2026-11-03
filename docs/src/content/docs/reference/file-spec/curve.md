@@ -5,7 +5,7 @@ sidebar:
   order: 52
 ---
 
-[カーブ編集（ADV）](/2686V_2686VFX/chips/adv/) の設定です。Position と Target の
+[カーブ編集（ADV）](/2686V-v4-Manual/chips/adv/) の設定です。Position と Target の
 組み合わせごとに 1 ファイルになります。
 
 | | |
@@ -53,4 +53,4 @@ R6（リリース）を R11 へ、LoopTo を LoopTo へ入れます。
 プリセットには保存されるので、まとめて差し替えるにはプリセットを使います。
 :::
 
-置き場所は [ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

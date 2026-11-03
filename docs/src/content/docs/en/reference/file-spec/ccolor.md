@@ -37,7 +37,7 @@ Unlike the other parameter files, it is not wrapped in `values` — it carries
 is fully opaque.
 
 The colour names are listed under
-[colour names](/2686V_2686VFX/en/reference/color-names/).
+[colour names](/2686V-v4-Manual/en/reference/color-names/).
 
 ## What gets written out
 
@@ -50,4 +50,4 @@ what you see after loading matches what you saw when you wrote the file. Names
 it does not know are skipped, so a file written by a version with fewer colours
 still loads.
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

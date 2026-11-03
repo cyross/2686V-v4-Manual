@@ -13,7 +13,7 @@ Holds the settings for one whole channel.
 | **format** | `opm` |
 | **version** | `1` |
 | **Export / import** | UTILITY's [EX] / [IM] |
-| **The chip's page** | [opm](/2686V_2686VFX/en/chips/opm/) |
+| **The chip's page** | [opm](/2686V-v4-Manual/en/chips/opm/) |
 
 ## Shape
 
@@ -53,13 +53,13 @@ the default.
 | Key | What it holds |
 | --- | --- |
 | `level` | The channel level and start delay. It holds `level` and `delay` |
-| `ssgHwEnv` | The same as [ssgHwEnv](/2686V_2686VFX/en/reference/file-spec/ssghwenv/) |
-| `ssgSwEnv256` | The same as [ssgSwEnv256](/2686V_2686VFX/en/reference/file-spec/ssgswenv256/) |
-| `quality` | The same as [quality](/2686V_2686VFX/en/reference/file-spec/quality/) |
-| `unison` | The same as [unison](/2686V_2686VFX/en/reference/file-spec/unison/) |
-| `ampEnv` | The same as [ampEnv](/2686V_2686VFX/en/reference/file-spec/ampenv/) |
-| `ssgSwPEnv256` | The same as [ssgSwPEnv256](/2686V_2686VFX/en/reference/file-spec/ssgswpenv256/) |
-| `wtMod` | The same as [wtMod](/2686V_2686VFX/en/reference/file-spec/wtmod/) |
+| `ssgHwEnv` | The same as [ssgHwEnv](/2686V-v4-Manual/en/reference/file-spec/ssghwenv/) |
+| `ssgSwEnv256` | The same as [ssgSwEnv256](/2686V-v4-Manual/en/reference/file-spec/ssgswenv256/) |
+| `quality` | The same as [quality](/2686V-v4-Manual/en/reference/file-spec/quality/) |
+| `unison` | The same as [unison](/2686V-v4-Manual/en/reference/file-spec/unison/) |
+| `ampEnv` | The same as [ampEnv](/2686V-v4-Manual/en/reference/file-spec/ampenv/) |
+| `ssgSwPEnv256` | The same as [ssgSwPEnv256](/2686V-v4-Manual/en/reference/file-spec/ssgswpenv256/) |
+| `wtMod` | The same as [wtMod](/2686V-v4-Manual/en/reference/file-spec/wtmod/) |
 
 ## The `ops` list
 
@@ -92,10 +92,10 @@ It also carries the following nested blocks.
 | Key | What it holds |
 | --- | --- |
 | `fix` | Holding the pitch. It holds `enable` and `freq` |
-| `pitchEnv` | The same as [pitchEnv](/2686V_2686VFX/en/reference/file-spec/pitchenv/) |
-| `ssgSwEnv` | The 6-step SSG SW AMP ENV of 3.6.3 and earlier. Not written from 4.0.0; on load it is carried into `ssgSwEnv256` ([ssgSwEnv](/2686V_2686VFX/en/reference/file-spec/ssgswenv/)) |
-| `ssgSwEnv256` | The same as [ssgSwEnv256](/2686V_2686VFX/en/reference/file-spec/ssgswenv256/) |
-| `ssgSwPEnv256` | The same as [ssgSwPEnv256](/2686V_2686VFX/en/reference/file-spec/ssgswpenv256/) |
+| `pitchEnv` | The same as [pitchEnv](/2686V-v4-Manual/en/reference/file-spec/pitchenv/) |
+| `ssgSwEnv` | The 6-step SSG SW AMP ENV of 3.6.3 and earlier. Not written from 4.0.0; on load it is carried into `ssgSwEnv256` ([ssgSwEnv](/2686V-v4-Manual/en/reference/file-spec/ssgswenv/)) |
+| `ssgSwEnv256` | The same as [ssgSwEnv256](/2686V-v4-Manual/en/reference/file-spec/ssgswenv256/) |
+| `ssgSwPEnv256` | The same as [ssgSwPEnv256](/2686V-v4-Manual/en/reference/file-spec/ssgswpenv256/) |
 
 :::note
 The **file locations** inside `ops` (`filePath` / `pcmFile` /
@@ -103,4 +103,4 @@ The **file locations** inside `ops` (`filePath` / `pcmFile` /
 An absolute path is used as it stands.
 :::
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

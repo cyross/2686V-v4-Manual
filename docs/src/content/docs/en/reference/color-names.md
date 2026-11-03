@@ -6,7 +6,7 @@ sidebar:
 ---
 
 The names you can use when picking a colour in the **COLORS** tab. For how to
-use them, see [Specifying colours](/2686V_2686VFX/en/reference/colors/).
+use them, see [Specifying colours](/2686V-v4-Manual/en/reference/colors/).
 
 ## The names this plugin adds
 

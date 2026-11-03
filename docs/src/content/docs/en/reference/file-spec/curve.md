@@ -5,7 +5,7 @@ sidebar:
   order: 52
 ---
 
-The [curve editing (ADV)](/2686V_2686VFX/en/chips/adv/) settings. There is one
+The [curve editing (ADV)](/2686V-v4-Manual/en/chips/adv/) settings. There is one
 file for each combination of Position and Target.
 
 | | |
@@ -55,4 +55,4 @@ Curve settings are **not exposed to automation** — there are far too many slot
 They are saved in presets, so use a preset when you want to swap a whole set.
 :::
 
-For where the files live, see [File formats and locations](/2686V_2686VFX/en/files/format/).
+For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

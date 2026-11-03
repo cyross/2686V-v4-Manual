@@ -59,7 +59,7 @@ FX の設定をまとめたファイルです。
 
 `bits` / `rate` / `interp` と `noiseReduction` の `rate` / `lpf` は一覧の
 **何番目か**を持ちます。効果の順番は
-[エフェクトの順番](/2686V_2686VFX/reference/file-spec/fxo/) の側で持ちます。
+[エフェクトの順番](/2686V-v4-Manual/reference/file-spec/fxo/) の側で持ちます。
 :::
 
 ## 出力の音量（2686VFX）
@@ -107,4 +107,4 @@ FX の設定をまとめたファイルです。
 いまの割り当てのまま変わりません。
 :::
 
-置き場所は [ファイルの形式と置き場所](/2686V_2686VFX/files/format/) を参照してください。
+置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

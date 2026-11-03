@@ -6,7 +6,7 @@ sidebar:
 ---
 
 **COLORS** タブで色を選ぶときに使える名前の一覧です。使い方は
-[色の指定](/2686V_2686VFX/reference/colors/) を参照してください。
+[色の指定](/2686V-v4-Manual/reference/colors/) を参照してください。
 
 ## このプラグインで付けた名前
 

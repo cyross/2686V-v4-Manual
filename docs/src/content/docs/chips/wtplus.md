@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/channel/ch_wtp.png" alt="WT+チャンネル" style="width:600px;" />
+	<img src="/2686V-v4-Manual/ui/channel/ch_wtp.png" alt="WT+チャンネル" style="width:600px;" />
 	<figcaption>WT+チャンネル</figcaption>
 </figure>
 
@@ -38,9 +38,9 @@ WT や WT2 が「ひと山を描く」ためのものなのに対し、WT+ は�
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **SLOT** | 鳴らす枠。0〜31。オートメーションから切り替えられる | [`WTPLUS_SLOT`](/2686V_2686VFX/reference/automation/wtplus/#wtplus-slot) |
-| **Interpolate** | 枠の切り替わりをつなぐ | [`WTPLUS_INTERPOLATE`](/2686V_2686VFX/reference/automation/wtplus/#wtplus-interpolate) |
-| **STEP** | 描くときの値の刻み | [`WTPLUS_STEPS`](/2686V_2686VFX/reference/automation/wtplus/#wtplus-steps) |
+| **SLOT** | 鳴らす枠。0〜31。オートメーションから切り替えられる | [`WTPLUS_SLOT`](/2686V-v4-Manual/reference/automation/wtplus/#wtplus-slot) |
+| **Interpolate** | 枠の切り替わりをつなぐ | [`WTPLUS_INTERPOLATE`](/2686V-v4-Manual/reference/automation/wtplus/#wtplus-interpolate) |
+| **STEP** | 描くときの値の刻み | [`WTPLUS_STEPS`](/2686V-v4-Manual/reference/automation/wtplus/#wtplus-steps) |
 
 ## 切り替え方
 
@@ -79,33 +79,33 @@ WT / WT2 と同じ変調が使えます。FDS / WS / PCE の 3 系統です。
 | **SPEED** | 速さ。搬送波の周波数に対する比 | 0.1〜10.0 |
 | **SHAPE** | 変調のしかた | 9 種類 |
 
-詳しくは [WT の MOD](/2686V_2686VFX/chips/wt/#mod--波形メモリのピッチ変調実機独自)
+詳しくは [WT の MOD](/2686V-v4-Manual/chips/wt/#mod--波形メモリのピッチ変調実機独自)
 を参照してください。
 
 ## 共通の区分
 
 以下は音源に依らない部分です。それぞれの詳しい説明は
-[共通の区分](/2686V_2686VFX/chips/common/) にまとめてあります。
+[共通の区分](/2686V-v4-Manual/chips/common/) にまとめてあります。
 
 | 区分 | 内容 |
 | --- | --- |
-| [**QUALITY**](/2686V_2686VFX/chips/common/#quality) | ビット数とサンプリング周波数を落として質感を作る |
-| [**ENVELOPE**](/2686V_2686VFX/chips/common/#envelope) | [AMP ENV](/2686V_2686VFX/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V_2686VFX/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V_2686VFX/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V_2686VFX/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V_2686VFX/chips/common/#ssg-sw-pitch-env256) |
-| [**LFO**](/2686V_2686VFX/chips/common/#lfo) | 音量・音程を周期的に揺らす（OPZX7S のものを使用） |
-| [**MUL/DET**](/2686V_2686VFX/chips/common/#muldet) | 音程をずらす |
-| [**UNISON/HARMONY**](/2686V_2686VFX/chips/common/#unisonharmony) | 同じ音を重ねて厚くする |
-| [**EDIT**](/2686V_2686VFX/chips/common/#edit) | 切り取り・コピー・貼り付け・初期化。**Duplicate Targets** / **Clear Targets** で TARGET をまとめて写す・消す。**Level -> All Ch** で他チャンネルへ音量を配れます |
-| [**UTILITY**](/2686V_2686VFX/chips/common/#utility) | パラメータの読み書き |
+| [**QUALITY**](/2686V-v4-Manual/chips/common/#quality) | ビット数とサンプリング周波数を落として質感を作る |
+| [**ENVELOPE**](/2686V-v4-Manual/chips/common/#envelope) | [AMP ENV](/2686V-v4-Manual/chips/common/#amp-env) / [SSG HW AMP ENV](/2686V-v4-Manual/chips/common/#ssg-hw-amp-env) / [SSG SW AMP ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-amp-env256) / [PITCH ENV](/2686V-v4-Manual/chips/common/#pitch-env) / [SSG HW PITCH ENV](/2686V-v4-Manual/chips/common/#ssg-hw-pitch-env) / [SSG SW PITCH ENV\[256\]](/2686V-v4-Manual/chips/common/#ssg-sw-pitch-env256) |
+| [**LFO**](/2686V-v4-Manual/chips/common/#lfo) | 音量・音程を周期的に揺らす（OPZX7S のものを使用） |
+| [**MUL/DET**](/2686V-v4-Manual/chips/common/#muldet) | 音程をずらす |
+| [**UNISON/HARMONY**](/2686V-v4-Manual/chips/common/#unisonharmony) | 同じ音を重ねて厚くする |
+| [**EDIT**](/2686V-v4-Manual/chips/common/#edit) | 切り取り・コピー・貼り付け・初期化。**Duplicate Targets** / **Clear Targets** で TARGET をまとめて写す・消す。**Level -> All Ch** で他チャンネルへ音量を配れます |
+| [**UTILITY**](/2686V-v4-Manual/chips/common/#utility) | パラメータの読み書き |
 
 QUALITYの詳細は、[リファレンス](../reference/lists-quality.md) をご参照ください。
 
 ## 関連するページ
 
-- [WT](/2686V_2686VFX/chips/wt/) — 波形を実数で描く
-- [WT2](/2686V_2686VFX/chips/wt2/) — 波形を段階で描く
+- [WT](/2686V-v4-Manual/chips/wt/) — 波形を実数で描く
+- [WT2](/2686V-v4-Manual/chips/wt2/) — 波形を段階で描く
 
 ## オートメーション
 
 WT+ が DAW へ出すパラメータの一覧は
-[WT+ のオートメーション](/2686V_2686VFX/reference/automation/wtplus/) に
+[WT+ のオートメーション](/2686V-v4-Manual/reference/automation/wtplus/) に
 あります。ID・型・範囲・初期値が並びます。

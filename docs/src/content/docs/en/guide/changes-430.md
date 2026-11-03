@@ -48,7 +48,7 @@ has no effect.
 It is saved in channel parameters, the QUALITY section parameter file, presets and the
 DAW state (`chipDac`). Reading an older file that lacks it leaves the current value.
 
-For details, see [CHIP DAC in the shared channel controls](/2686V_2686VFX/en/chips/common/#chip-dac--run-the-sound-through-the-real-dac).
+For details, see [CHIP DAC in the shared channel controls](/2686V-v4-Manual/en/chips/common/#chip-dac--run-the-sound-through-the-real-dac).
 
 Applies to: 2686V, 2686VLight, 26V, 86V, OPNV, OPLV, OPMV, PULSEV
 
@@ -124,7 +124,7 @@ You can choose the following. On/off toggles are not offered.
 - FIX frequency and the various frequencies and speeds (LFO, SSG HW ENV period, noise, SPEED, TIMER CLOCK, ARP FREQ and so on)
 
 Steps advance exactly as in TAP AMP / PITCH SEQUENCER (LOOP, SKIP, INCREMENT / DECREMENT / CLEAR STEP, one step per key
-press). See [TAP PARAM SEQUENCER](/2686V_2686VFX/en/chips/common/#tap-param-sequencer) for details.
+press). See [TAP PARAM SEQUENCER](/2686V-v4-Manual/en/chips/common/#tap-param-sequencer) for details.
 
 ## PARAM ENV[256] (TL ENV is now part of it)
 
@@ -145,7 +145,7 @@ files (`.tlEnv`) from 4.2.x and earlier are converted to PARAM ENV (TARGET set t
 The parameter IDs changed from `_TLENV_*` to `_PRMENV_*`; if you automated TL ENV in your DAW, assign the automation again.
 STL, the step values, LR and ENDL are now kept per TARGET, so they are no longer parameters and cannot be automated (there is nothing to re-assign them to). Instead, editing these values can be undone and redone, and the DAW is told that they changed. The same goes for the other values kept in the step tables (the step R / L of SSG SW AMP / PITCH ENV[256], the TAP SEQUENCER steps, the step loop sets and so on).
 
-See [PARAM ENV\[256\]](/2686V_2686VFX/en/chips/common/#param-env256) for details.
+See [PARAM ENV\[256\]](/2686V-v4-Manual/en/chips/common/#param-env256) for details.
 
 ## Graphs can show where the sound is playing
 
@@ -155,7 +155,7 @@ the FM operator EG (AMP / PIT / S256 / P256). SETTINGS switches "TAP SEQUENCER",
 separately and lets you choose the rate from 15 / 30 / 60 / 120 FPS (all start on, at 30 FPS).
 
 The channel graph switch, the FM operator graph switch and the RHYTHM pad graph switch gain **PRM** (PARAM ENV[256]). See
-[Where the sound is playing on the graphs](/2686V_2686VFX/en/guide/screen/#where-the-sound-is-playing-on-the-graphs).
+[Where the sound is playing on the graphs](/2686V-v4-Manual/en/guide/screen/#where-the-sound-is-playing-on-the-graphs).
 
 ## Step envelopes gain STRICT R
 
@@ -181,7 +181,7 @@ which suits moving the volume 1/16 at a time or the pitch a semitone at a time. 
 
 They are in SSG SW AMP / PITCH ENV[256], PARAM ENV[256], ALG ENV, DUTY RATIO ENVELOPE and PEAK RATIO ENVELOPE. Everything starts
 as TIME with START NOW and T SYNC off, so existing patches sound the same. See
-[MODE – RATE steps](/2686V_2686VFX/en/chips/common/#mode--rate-steps-move-by-a-fixed-amount).
+[MODE – RATE steps](/2686V-v4-Manual/en/chips/common/#mode--rate-steps-move-by-a-fixed-amount).
 
 ## The sustain part of the graphs stands out
 
@@ -209,7 +209,7 @@ Pages that teach the controls while you build sounds will be added over time. Th
 - The triangle settings gain **More Real FC**, the FC's 4-bit × 32-step staircase triangle
 - The lower half of the pulse / triangle group is now the **NOISE** group, with **More Real FC** (the FC's 15-bit LFSR noise)
 
-All of them start off, so existing sounds don't change. See [SSG](/2686V_2686VFX/en/chips/ssg/).
+All of them start off, so existing sounds don't change. See [SSG](/2686V-v4-Manual/en/chips/ssg/).
 
 ## STEPS for DUTY / PEAK RATIO ENVELOPE
 

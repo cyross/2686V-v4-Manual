@@ -15,29 +15,29 @@ sidebar:
 
 | プラグイン | 収録するチャンネル |
 | --- | --- |
-| [**OPNV**](/2686V_2686VFX/plugins/opnv/) | OPNA / OPN |
-| [**OPLV**](/2686V_2686VFX/plugins/oplv/) | OPL / OPL3 |
-| [**OPMV**](/2686V_2686VFX/plugins/opmv/) | OPM |
-| [**WTV**](/2686V_2686VFX/plugins/wtv/) | WT / WT2 / WT+ |
-| [**PCMV**](/2686V_2686VFX/plugins/pcmv/) | RHYTHM (8 パッド) / ADPCM |
-| [**PULSEV**](/2686V_2686VFX/plugins/pulsev/) | SSG / BEEP |
+| [**OPNV**](/2686V-v4-Manual/plugins/opnv/) | OPNA / OPN |
+| [**OPLV**](/2686V-v4-Manual/plugins/oplv/) | OPL / OPL3 |
+| [**OPMV**](/2686V-v4-Manual/plugins/opmv/) | OPM |
+| [**WTV**](/2686V-v4-Manual/plugins/wtv/) | WT / WT2 / WT+ |
+| [**PCMV**](/2686V-v4-Manual/plugins/pcmv/) | RHYTHM (8 パッド) / ADPCM |
+| [**PULSEV**](/2686V-v4-Manual/plugins/pulsev/) | SSG / BEEP |
 
 チャンネルを絞ったぶん、**同時に何本も挿したときの負荷が軽くなります**。
 2686V を何本も並べると重い、という場面のために用意しました。
 
 画面と操作はこれまでと同じです。プリセットの拡張子と置き場だけが
-プラグインごとに分かれます（[ファイルの形式と置き場所](/2686V_2686VFX/files/format/)）。
+プラグインごとに分かれます（[ファイルの形式と置き場所](/2686V-v4-Manual/files/format/)）。
 パラメータファイルは今までどおり**プラグインをまたいで読めます**ので、
 2686V で作った音色をそのまま持ち込めます。
 
-どれを選ぶかは [プラグインの選び方](/2686V_2686VFX/plugins/compare/) に
+どれを選ぶかは [プラグインの選び方](/2686V-v4-Manual/plugins/compare/) に
 まとめてあります。
 
 ## 足した変調
 
 ### SSG HW PITCH ENV
 
-[SSG HW AMP ENV](/2686V_2686VFX/chips/common/#ssg-hw-amp-env) と**同じ形の波**を、
+[SSG HW AMP ENV](/2686V-v4-Manual/chips/common/#ssg-hw-amp-env) と**同じ形の波**を、
 音量ではなく音程へ当てる区分です。実機のハードウェアエンベロープは音量にしか
 掛かりませんでしたが、同じ形を音程へ回すと、アルペジオやトリルのような動きが
 繰り返しで作れます。
@@ -49,12 +49,12 @@ sidebar:
 - 全チャンネル（FM を含む）・全オペレータ・RHYTHM の全パッドで使えます
 - 単体ファイル（`.ssgHwPEnv`）の読み書きに対応
 
-詳しくは [SSG HW PITCH ENV](/2686V_2686VFX/chips/common/#ssg-hw-pitch-env) を
+詳しくは [SSG HW PITCH ENV](/2686V-v4-Manual/chips/common/#ssg-hw-pitch-env) を
 参照してください。
 
 ### WT AMP MOD
 
-[WT PITCH MOD](/2686V_2686VFX/chips/common/#wt-pitch-mod) と**同じ変調波形**を、
+[WT PITCH MOD](/2686V-v4-Manual/chips/common/#wt-pitch-mod) と**同じ変調波形**を、
 音程ではなく音量へ当てる区分です。出力は MIN〜MAX の間を動きます。
 
 - MIN / MAX の初期値は 0.0 と 1.0。**波形スロットをまたいで 1 組だけ**持ちます
@@ -64,7 +64,7 @@ sidebar:
 - 全チャンネル（FM を含む）・全オペレータ・RHYTHM の全パッドで使えます
 - 単体ファイル（`.wtampmod`）の読み書きに対応
 
-詳しくは [WT AMP MOD](/2686V_2686VFX/chips/common/#wt-amp-mod) を参照してください。
+詳しくは [WT AMP MOD](/2686V-v4-Manual/chips/common/#wt-amp-mod) を参照してください。
 
 ### FDS TABLE の名前が 2 つに分かれました
 

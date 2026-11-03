@@ -29,14 +29,14 @@ The conversion in brief:
 
 Anything that cannot behave the same way (DT1, how the key scale bites, stages longer than 10 seconds and so on) is moved to the nearest value, and **a dialog lists what was approximated at the end.**
 
-The full table of what goes where is under [Passing sounds between the FM chips and OPZX7S](/2686V_2686VFX/en/chips/common/#passing-sounds-between-the-fm-chips-and-opzx7s).
+The full table of what goes where is under [Passing sounds between the FM chips and OPZX7S](/2686V-v4-Manual/en/chips/common/#passing-sounds-between-the-fm-chips-and-opzx7s).
 
 ## Major categories: [[AMP ENV]] / [[PITCH ENV]]
 
 Of the sections that act on the whole channel, the ones that move level are now gathered under **[[AMP ENV]]** and the ones that move pitch under **[[PITCH ENV]]**. The list of sections had grown long enough to be hard to follow.
 
 <figure class="shot">
-	<img src="/2686V_2686VFX/ui/parts/major_category.png" alt="Major categories" style="width:212px;" />
+	<img src="/2686V-v4-Manual/ui/parts/major_category.png" alt="Major categories" style="width:212px;" />
 	<figcaption>SSG with [[AMP ENV]] open</figcaption>
 </figure>
 
@@ -50,7 +50,7 @@ Of the sections that act on the whole channel, the ones that move level are now 
 - **They start closed.** OP / CL open and close them along with the sections inside
 - Closing one **does not change the sound**
 
-See [Major categories](/2686V_2686VFX/en/guide/screen/#major-categories--amp-env--pitch-env) for the detail.
+See [Major categories](/2686V-v4-Manual/en/guide/screen/#major-categories--amp-env--pitch-env) for the detail.
 
 ## Fixes
 
