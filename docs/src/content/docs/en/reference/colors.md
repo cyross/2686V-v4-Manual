@@ -68,6 +68,31 @@ out**: its steps are not evenly spaced, so despite also being 3-bit it produces
 different colours from the other two. The hardware worked that way, and this
 reproduces it.
 
+## Loading only some colours
+
+When loading a colour file, you can read **only the checked colours** (from 4.4.0). This helps
+when you want to borrow just a few colours from someone else's scheme.
+
+| Control | What it does |
+| --- | --- |
+| Load | Each row's check. Load reads only the checked colours; unchecked ones keep their current value |
+| Check all / Uncheck all | Switch every row shown on or off at once (only the matching rows while searching) |
+| Wildcard | When on, a check applies to every item with the same parent (`Category.ContentBg` applies to `Category.*`, `LevelMeter.Bar.Low` to `LevelMeter.Bar.*`) |
+| Search | Filters the rows by item name. The `*` and `?` wildcards work too (e.g. `LevelMeter.Bar.*`) |
+| Clear | Empties the search box and shows every row |
+
+- Checked colours missing from the file are reset to their defaults
+- The checks are kept until the window is closed. They are not saved
+
+## When changes show up
+
+Colours copied into components (button backgrounds, text and so on) take effect when the window is
+reopened. Colours read on every paint, such as graphs, change at once.
+
+In 4.4.0, colours that used to be written directly into components and could not be changed became
+COLORS items too (`Header.*`, `Scope.*`, `FmEnvGraph.*`, `CurveGraph.*`, `AlgRouting.*`, `TabBar.*`
+and so on).
+
 ## How the setting is kept
 
 Colours you change are saved to a file and are still there next time. They are

@@ -14,6 +14,7 @@ sidebar:
 | **Ctrl** + **Shift** + **Z** | redo (the Mac convention) |
 | **Ctrl** + **C** | copy the open channel's parameters as text |
 | **Ctrl** + **I** | reset the open tab's parameters to their defaults |
+| **Ctrl** + **M** | open the build process preview and build the waveform |
 | **Q** | reset the MIDI settings |
 
 :::note

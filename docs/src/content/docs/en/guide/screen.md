@@ -274,7 +274,8 @@ Faster rates move more smoothly but cost the screen more.
 | Show where PARAM ENV[256] is playing on the graph | A yellow vertical line when the graph switch is set to **PRM** |
 | Show where AMP / PITCH ENV, SSG SW ENV and EG are playing on the graph | A yellow vertical line when the graph switch is set to **AMP / PIT / S256 / P256** (channel, operator and pad; AMP on FM operators is the EG) |
 
-- The line follows the most recent note. It moves into the release when you let go and disappears when the note ends. While the envelope is held, the whole sustain part is filled in translucent yellow instead
+- The line follows the most recent note. It moves into the release when you let go and disappears when the note ends. While the envelope is held, the part from the start of the sustain to the release point is filled in translucent yellow instead (from 4.4.0; before that the whole sustain section was filled)
+- A divider is always drawn where the key is released (the start of the first release section) (from 4.4.0)
 - Within a part, volume envelopes (AMP ENV, EG) place it by the current level, the others by the time elapsed
 - Notes played to compute the waveform previews are not shown
 - While a setting is off nothing moves; the display only updates when values change
@@ -320,29 +321,98 @@ to 1.0, 0.5, 0.25 and so on. The RHYTHM pad's LEVEL has the same.
 Loaded audio files, wave memory and envelope movement are all drawn out, so you
 are never assembling something from numbers alone.
 
-### The generated waveform
+### The real-time oscilloscopes
 
-The current channel's settings are played and drawn as **three lanes,
-L / M / R**. It is built only when the **generate** button is pressed, never
-while you play.
+The sound being played is shown on three scopes, L / M / R.
 
-It runs to 10 seconds at most and stops 0.5 seconds after the sound dies away
-— ten seconds of a short sound is a moment of movement followed by a flat
-line.
+Their **vertical zoom** runs from 0.1x to 16x (from 4.4.0). L / M / R always share the same
+zoom, and when it is not 1x the zoom is shown in the top right of each scope. In the full view,
+change it with "V zoom" under the waveform preview heading (double-click for 1x). In any view,
+turning the mouse wheel over a scope also changes it. The zoom is saved in the settings file
+(`scopeZoom`).
 
-Pick 1, 2, 5 or 10 cycles. The view starts on a cycle boundary, so the
-waveform does not drift sideways.
+### Build process preview
 
-Under the waveform sit three controls for studying the shape at one moment.
+A separate window that builds the waveform from the current channel's settings and lays out,
+stage by stage, **how the waveform is built inside the sound source** (from 4.4.0; the earlier
+generated waveform preview has moved into this window). The "**Preview build process**" button
+under the oscilloscopes opens and closes it. **Ctrl** + **M** opens it and builds straight away.
+
+It is built only when **Generate** is pressed, never while you play, and no sound is played.
+Press Generate again after changing a value. "Delete" removes what was built.
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+#### The wave frames
+
+Eight frames sit in each of three rows.
+
+| Row | What it shows |
+| --- | --- |
+| Row 1 | For FM, each operator before modulation. For RHYTHM, each pad (each played on its own key). Otherwise the sound before processing |
+| Row 2 | FM only. Each operator after modulation |
+| Row 3 | (1) Raw (the operators simply added up) (2) after the processing inside the sound source (after SSG HW ENV, WT AMP MOD, AMP ENV, SSG SW ENV, BIT, interpolation and LEVEL) (3) after unison (4) after CHIP DAC (5) after FX (final) |
+
+- (1) is FM only. Unused stages keep their frame and show "OFF"
+- From (3) on, L / M / R are drawn on top of each other
+- For RHYTHM, row 3 is the mix of only the pads ticked under "Pads to mix"
+
+The vertical zoom (x1 to x8) and the view cycles (1, 2, 5 or 10 cycles) are shared by every
+frame. The view starts on a cycle boundary, so the waveform does not drift sideways. Change the
+vertical zoom with the box to the right of the cycle buttons, or with the mouse wheel over the frames.
+
+#### Playback
+
+Right under the Generate row is the playback row, where a window moves along the built waveform.
 
 | Control | What it does |
 | --- | --- |
 | ▶ / ❚❚ | Pause and resume |
-| Seek bar | Each cycle is one frame. Click or drag to move there; the mouse wheel steps one frame at a time (and pauses). The middle shows "current frame / frames". **Right-click** to type a frame number (the total is shown beside it; Enter pauses on that frame, Esc cancels) |
-| Zoom | Stretches the waveform vertically, x1 to x8, without changing the height of the view. Click for the choices, or use the wheel |
+| Loop | When on, playback returns to the top at the end (on by default). When off, it stops at the end and ▶ plays it again from the top |
+| Seek bar | Chooses the position. Click or drag to move there; the mouse wheel steps one frame at a time (and pauses). The middle shows "current frame / frames". **Right-click** to type a frame number (Enter pauses on that frame, Esc cancels) |
+| FPS | Frames per second (15, 30, 60 or 120; 30 by default). One frame is 1/FPS seconds, so the number of frames is length × FPS |
 
-What is built is kept in a file and not rebuilt next time. **Clear previews**
-in SETTINGS removes them all.
+#### The note pattern
+
+Decide how the keys are pressed before building.
+
+| Control | What it does |
+| --- | --- |
+| Key | The key to press (C3 at first). It also decides the width of one cycle. Hidden for RHYTHM |
+| Tempo | A number, or a value from the list of common ones (120 at first). "Follow DAW" uses the DAW's tempo and time signature at the moment Generate is pressed (not available in the standalone app) |
+| Beat | The note of one beat (quarter or eighth) and how many per bar (1 to 12). Changing the note resets the count to its default (4 for quarter, 6 for eighth). With Follow DAW on, the DAW's time signature is used |
+| Bars | How many bars to build (1 to 16; 1 at first) |
+| Interval | How often a key is pressed. Whole to 32nd notes, with triplet and dotted (a quarter note at first) |
+| Note | How long a key is held. Chosen the same way as Interval (a quarter note at first) |
+| Include last release | When on, the build runs on through the release after the last key-up (on by default). When off, it is cut at exactly the length of the bars, so looped playback has no gap at the seam |
+
+- Up to 30 seconds. Anything longer is cut off, and the window says so
+- When the last release is included, it keeps going until the sound has been silent for 0.5 seconds
+
+#### Switching processing off
+
+Under "Process", groups such as envelopes and LFOs (AMP ENV, OP EG, PITCH ENV, LFO, SSG HW ENV,
+SSG SW ENV, WT MOD, STEP ENV, PARAM ENV) can be switched off for the build. Only the groups the
+current channel has are listed.
+
+- They are off only when building in this window. The patch does not change, and nothing is saved
+- With an envelope off, the sound stays at full level while held and stops on release. With OP EG
+  off, TL no longer applies either, just as when BYPASS is pressed
+
+#### Window size
+
+The window can be resized. The wave frames grow and shrink with it, and both the window and the
+frames can be shrunk down to **half their initial width and height**.
+
+- When the control rows do not fit in the window, a horizontal scroll bar appears below them and
+  only the control rows scroll sideways. A horizontal wheel or **Shift** + wheel over them also scrolls
+- When the window is smaller than the frames' minimum, scroll bars appear at the window's edges
+
+#### How the settings are kept
+
+The note pattern, key, view cycles, FPS, loop and Include last release are saved in the settings
+file, not in the patch. The window's colours can be changed with the COLORS items starting with
+`GenWave.`, and the window follows at once.
 
 ## The file picker
 
@@ -396,6 +466,38 @@ Clicking outside closes the list without choosing.
 | **Full** | normal editing |
 | **Mini player** | checking the sound while keeping the window small |
 | **Minimum** | the smallest view, for when tracks are stacked up |
+
+## Level meters
+
+The level of the output (after the FX) is shown between the wallpaper and the on-screen controls
+(from 4.4.0): a spectrum (level per frequency band) on the left and the L / R levels at the right edge.
+
+- In the full view they fill the bottom 3/4 of the tab content area (not the FX column). The mini
+  player and the minimum view show them inside their own frames at the same proportion
+- **It only changes the display.** The sound stays the same
+
+They are set on the "level meter" row in SETTINGS and saved in the settings file.
+
+| Setting | Choices |
+| --- | --- |
+| Show | On or off |
+| Rate | 15 to 120 FPS (15 by default) |
+| Style | LED, bar, line, 80s-90s 01 to 04 |
+| Bands | 16 / 32 |
+| Peak hold | On or off |
+
+The four 80s-90s styles recall the displays of audio gear from that era.
+
+| Style | Look |
+| --- | --- |
+| 80s-90s 01 | Rows of round blue LEDs; lit ones glow |
+| 80s-90s 02 | Striped columns, pink at the base and light blue at the top, narrowing into the distance over a floor grid |
+| 80s-90s 03 | Wide, thin segments like a vacuum fluorescent display, with dotted scales between the columns |
+| 80s-90s 04 | Columns packed with fine white dots, with scale dots and a red mark at both ends |
+
+Each style has its own colours, which can be changed in COLORS (`LevelMeter.Led.Low`,
+`LevelMeter.Retro01.Dot` and so on). The L / R columns can be coloured separately from the spectrum
+(`LevelMeter.Lr.Led.Low` and so on; by default they match the spectrum).
 
 ## Wallpaper
 
