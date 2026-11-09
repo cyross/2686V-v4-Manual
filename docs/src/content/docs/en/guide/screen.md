@@ -66,7 +66,7 @@ which one it points at.
 | Part | What it does |
 | --- | --- |
 | Large frame on the left | a large view of the operator (or pad) TARGET points at (from 4.0.0). On tabs with a wave (OPZX7S / RHYTHM), the wave is shown large above it. Switching TARGET updates it at once |
-| Zoom | The large frame and the channel graphs can be stretched sideways (from 4.0.0): 1.0–32.0 times with the knob below (while dragging its bar, **Shift** aligns to 0.1, **Ctrl** to 1 and **Ctrl + Shift** to 10, from 4.2.0; **Alt** to 100, from 4.3.0), or directly with the x1 / x2 / x4 / x8 / x16 / x32 buttons. The mouse wheel over the graph changes it too; **drag with the right button** or use the scroll bar below to move along. The small frames do not zoom |
+| Zoom | The large frame and the channel graphs can be stretched sideways (from 4.0.0): 0.1–32.0 times with the knob below (x1 sits in the middle; below x1 from 4.4.1; while dragging its bar, **Shift** aligns to 0.1, **Ctrl** to 1 and **Ctrl + Shift** to 10, from 4.2.0; **Alt** to 100, from 4.3.0), or directly with the drop-down list on the right (x0.1 to x32, see [View zoom choices](#view-zoom-choices); from 4.4.1, x1 to x32 buttons before). Below x1 the graph is drawn squeezed towards the left of the frame. The mouse wheel over the graph changes it too; **drag with the right button** or use the scroll bar below to move along. The small frames do not zoom |
 | Small frames on the right | one envelope display per operator (or pad), four to a row. **Clicking one moves TARGET there** |
 | Outline | only the frame TARGET points at is drawn with a heavy border |
 | TARGET | the operator (or pad) the settings below point at. It is remembered when the window closes |
@@ -338,8 +338,31 @@ stage by stage, **how the waveform is built inside the sound source** (from 4.4.
 generated waveform preview has moved into this window). The "**Preview build process**" button
 under the oscilloscopes opens and closes it. **Ctrl** + **M** opens it and builds straight away.
 
-It is built only when **Generate** is pressed, never while you play, and no sound is played.
-Press Generate again after changing a value. "Delete" removes what was built.
+It is built only when **Generate** is pressed (or automatically, see below), never while you
+play, and no sound is played. "Delete" removes what was built. While it builds, the window is
+covered by a loading screen (bouncing bars and "Building the waveform…", from 4.4.1).
+
+The window is not kept on top (from 4.4.1; it always was before). To keep it on top, turn on
+"**Keep the build process preview window always on top**" in SETTINGS (off by default; applies
+straight away to an open window).
+
+#### Building automatically
+
+From 4.4.1, "Generate" can be pressed for you. It does not redraw while notes play (it is not
+real-time).
+
+- While the window is open, it builds once you stop editing parameters and the **wait time** has
+  passed. Nothing is built while the window is closed
+- When the window opens, it builds straight away if anything has been edited. The first time it
+  is opened after start-up (after the DAW is launched), it builds even if every parameter is
+  still at its initial value
+- Edits are taken from parameters (including DAW automation), changes that go on the undo history
+  (such as step tables), and this window's note pattern, processing and mixed pads. Nothing is
+  built while a control is held with the mouse
+
+The "**Auto-generate the build process preview**" row in SETTINGS turns it on or off (on by
+default) and sets the wait time (0.1 to 5.0 seconds, 1.0 by default). With it off, press
+Generate again after changing a value.
 
 Applies to: all plugins with a sound source (not 2686VFX)
 
@@ -357,13 +380,26 @@ Eight frames sit in each of three rows.
 - From (3) on, L / M / R are drawn on top of each other
 - For RHYTHM, row 3 is the mix of only the pads ticked under "Pads to mix"
 
-The vertical zoom (x1 to x8) and the view cycles (1, 2, 5 or 10 cycles) are shared by every
+The vertical zoom (**view zoom**) and the view cycles (1, 2, 5 or 10 cycles) are shared by every
 frame. The view starts on a cycle boundary, so the waveform does not drift sideways. Change the
-vertical zoom with the box to the right of the cycle buttons, or with the mouse wheel over the frames.
+view zoom with the "View zoom" box to the right of the cycle buttons, or with the mouse wheel over
+the frames (one choice at a time).
+
+##### View zoom choices
+
+The build process preview's and the file picker's view zoom, and the envelope graphs'
+horizontal zoom, all choose from the same list (from 4.4.1; x1 to x8 before). Each starts at x1.
+
+| Range | Choices |
+| --- | --- |
+| Below x1 | x0.1, x0.125, x0.167, x0.2, x0.25, x0.3, x0.333, x0.4, x0.5, x0.6, x0.625, x0.667, x0.7, x0.75, x0.8, x0.833, x0.875, x0.9 |
+| x1 and above | x1 to x8 (in steps of 1), x12, x16, x24, x32 |
 
 #### Playback
 
-Right under the Generate row is the playback row, where a window moves along the built waveform.
+Below the "Processing" row (below the scroll bar when one is shown) is the playback row, where a
+window moves along the built waveform (from 4.4.1; it was right under the Generate row before).
+Horizontal dividers run below the first row ("Generate" and so on) and below the "Processing" row.
 
 | Control | What it does |
 | --- | --- |
@@ -382,8 +418,8 @@ Decide how the keys are pressed before building.
 | Tempo | A number, or a value from the list of common ones (120 at first). "Follow DAW" uses the DAW's tempo and time signature at the moment Generate is pressed (not available in the standalone app) |
 | Beat | The note of one beat (quarter or eighth) and how many per bar (1 to 12). Changing the note resets the count to its default (4 for quarter, 6 for eighth). With Follow DAW on, the DAW's time signature is used |
 | Bars | How many bars to build (1 to 16; 1 at first) |
-| Interval | How often a key is pressed. Whole to 32nd notes, with triplet and dotted (a quarter note at first) |
-| Note | How long a key is held. Chosen the same way as Interval (a quarter note at first) |
+| Key-on interval | How often a key is pressed. 8, 4 and 2 whole notes, then whole to 32nd notes, with triplet and dotted (a quarter note at first). Called "Interval" in 4.4.0; the whole-note multiples are from 4.4.1 |
+| Note | How long a key is held. Chosen the same way as Key-on interval (a quarter note at first). Keys are released after 30 seconds at most |
 | Include last release | When on, the build runs on through the release after the last key-up (on by default). When off, it is cut at exactly the length of the bars, so looped playback has no gap at the seam |
 
 - Up to 30 seconds. Anything longer is cut off, and the window says so
@@ -410,8 +446,8 @@ frames can be shrunk down to **half their initial width and height**.
 
 #### How the settings are kept
 
-The note pattern, key, view cycles, FPS, loop and Include last release are saved in the settings
-file, not in the patch. The window's colours can be changed with the COLORS items starting with
+The note pattern, key, view cycles, FPS, loop and Include last release, and the SETTINGS
+auto-generate and always-on-top options, are saved in the settings file, not in the patch. The window's colours can be changed with the COLORS items starting with
 `GenWave.`, and the window follows at once.
 
 ## The file picker
@@ -428,16 +464,45 @@ all open the same list, covering most of the window.
 | Folder… | Jump straight to a distant folder |
 | New folder / Delete folder | Create or remove a folder here |
 | Default folder | Go back to the folder set in SETTINGS |
-| Pause all / Play all | Pause or resume every row preview at once (left of the cycle switch) |
+| ■ / ▶ | Pause or resume every row preview at once ("Pause all" / "Play all", shown in the tooltip) |
+| << | Rewind every preview to the start. Paused ones stay paused, showing the first frame (from 4.4.1) |
 | Generate / Regenerate | Build the waveform preview for that row |
 | Generate all / Delete all | Do the whole folder at once |
 
 When saving, the name field and the save button sit on a grey plate. The
 current folder is shown on the blue strip above the list.
 
-Each row's waveform preview has the same pause, seek bar and zoom as the
-generated waveform. For the still pictures of wave and audio files, only the
-zoom applies.
+Each row's waveform preview has the same pause, seek bar and view zoom as the
+build process preview. For the still pictures of wave and audio files, only the
+view zoom applies. Built previews are kept in files, so they are not built again
+the next time; "Clear all previews" in SETTINGS removes them all.
+
+### How row previews are built and shown
+
+The row below "Folder…" (below "Name" when saving) chooses how the row previews are
+built and shown (from 4.4.1). It is shared by every folder and saved to the settings file.
+
+| Group | Control | What it does |
+| --- | --- | --- |
+| Build | Tempo | BPM. DAW sync is available (not in the standalone app) |
+| Build | Bars | How many bars to build (1 to 16) |
+| Build | Key-on interval | How often a key is pressed. 8, 4 and 2 whole notes, then whole to 32nd notes, with triplet and dotted (a quarter note, with triplet and dotted off, at first) |
+| Build | Note length | How long a key is held. Chosen the same way as Key-on interval |
+| Build | Key | The key to press (C3 at first) |
+| Show | Cycles | How many cycles each box shows (1, 2, 5 or 10) |
+| Show | View zoom | Vertical zoom (x0.1 to x32, see [View zoom choices](#view-zoom-choices)). Applies to every row; each row's own box still works |
+| Show | FPS | Frames per second (15, 30, 60 or 120; 30 at first) |
+
+- The time signature is 4/4 (the DAW's with DAW sync). Keys are released after 30 seconds at
+  most, and a preview is never longer than 60 seconds. By default it is 120 BPM, one bar of four
+  quarter notes
+- Every file is built the same way, so files can be compared. Up to 4.4.0 it was always the
+  fixed "one A2 note for 10 seconds"
+- **Previews are kept separately for each way of building them.** Changing it switches to the
+  previews built that way ("Not built" if there are none). Previews kept up to 4.4.0 are not
+  used, so build them again
+- With "**When the file browser opens a folder, build all previews if any are missing**" on in
+  SETTINGS, opening a folder with any preview missing builds all of them (from 4.4.1; off by default)
 
 Rows are chosen with a **double click** — folders included: one click selects,
 two enters. The first row goes up to the parent folder.

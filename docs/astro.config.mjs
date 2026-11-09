@@ -103,6 +103,7 @@ export default defineConfig({
 						{ slug: 'guide/features' },
 						{ slug: 'guide/screen' },
 						{ slug: 'guide/install' },
+						{ slug: 'guide/changes-441' },
 						{ slug: 'guide/changes-440' },
 						{ slug: 'guide/changes-430' },
 						{ slug: 'guide/changes-420' },
