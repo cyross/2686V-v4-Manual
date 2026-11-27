@@ -83,8 +83,29 @@ FEEDBACK** のスイッチで切り替えて 1 つずつ出します（3.6.3 か
 | **WS** | オペレータの波形。73 種。31 番が PCM、15 番が `.wt`、23 番が `.wt2` | [`OPZX7_OP[0-7]_WS`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-ws) |
 | **P.OFFSET** | PCM の頭出し（ミリ秒） | [`OPZX7_OP[0-7]_PCM_OFFSET`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-offset) |
 | **P.RATIO** | PCM の再生の速さ | [`OPZX7_OP[0-7]_PCM_RATIO`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-ratio) |
+| **1秒モード** | 切り出した範囲を 1 秒の音にまとめてから鳴らす（下の説明） | [`OPZX7_OP[0-7]_PCM_ONE_SEC`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec) |
+| **長いとき** | 範囲が 1 秒より長いときのまとめ方。間引き / スライス | [`OPZX7_OP[0-7]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-long) |
+| **短いとき** | 範囲が 1 秒より短いときのまとめ方。拡張 / 繰り返し / 無音 | [`OPZX7_OP[0-7]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-short) |
 | **Loop Point Enable** | PCM の繰り返しを使う | [`OPZX7_OP[0-7]_LOOPPOINT_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-looppoint-en) |
 | **LP.START / LP.END** | 繰り返す範囲。全体を 0.0〜1.0 とした位置 | [`OPZX7_OP[0-7]_LOOPPOINT_ST`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-looppoint-st) |
+
+#### 1秒モード
+
+**1秒モード**を入れると、P.OFFSET / P.RATIO で切り出した範囲を、長さ 1 秒の音にまとめてから鳴らします（**独自**）。長さの違う素材を、同じ長さの音としてそろえられます。初期値は切です。
+
+鳴らす速さはいつもどおりキーで決まります。C3 で 1 秒で 1 周し、高いキーほど速く回ります。**等速**を入れていれば、どのキーでも 1 秒で 1 周します。
+
+範囲が 1 秒より長いときは **長いとき**、短いときは **短いとき** でまとめ方を選びます。
+
+| まとめ方 | 内容 |
+| --- | --- |
+| **間引き**（長いとき・初期値） | 間を置いて拾い、範囲全体を 1 秒へ縮める |
+| **スライス**（長いとき） | 頭から 1 秒だけを使う |
+| **拡張**（短いとき・初期値） | 範囲全体を 1 秒へ引き伸ばす |
+| **繰り返し**（短いとき） | 範囲の終わりまで来たら頭へ戻る |
+| **無音**（短いとき） | 範囲の終わりから 1 秒までは鳴らさない |
+
+1秒モードのあいだは **Loop Point Enable**・**LP.START / LP.END**・**CNT** は使えません（薄く表示されます）。**音色モード**を入れているあいだは、1秒モードとまとめ方は使えません（音色モードが優先します）。
 
 ### AMP ENV
 

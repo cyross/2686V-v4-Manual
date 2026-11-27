@@ -111,9 +111,30 @@ SLOT と TARGET は区分の外にあります。下の区分をすべて束ね�
 | **CNT** | LP.START〜LP.END を何周したら先へ進むか。0 は無限 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
 | **P.OFFSET** | 頭出し（ミリ秒） | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
 | **P.RATIO** | 鳴らす長さの割合 | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
+| **1秒モード** | 切り出した範囲を 1 秒の音にまとめてから鳴らす（下の説明） | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec) |
+| **長いとき** | 範囲が 1 秒より長いときのまとめ方。間引き / スライス | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-long) |
+| **短いとき** | 範囲が 1 秒より短いときのまとめ方。拡張 / 繰り返し / 無音 | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-short) |
 | **LOOP** | ファイル全体を繰り返す | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
 | **Loop Point Enable** | 繰り返す範囲を指定する | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
 | **LP.START / LP.END** | その範囲。全体を 0.0〜1.0 とした位置 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
+
+#### 1秒モード
+
+**1秒モード**を入れると、P.OFFSET / P.RATIO で切り出した範囲を、長さ 1 秒の音にまとめてから鳴らします（**独自**）。長さの違う素材を、同じ長さの音としてそろえられます。初期値は切です。
+
+鳴らす速さはいつもどおりキーで決まります。C3 で 1 秒ちょうど鳴り、高いキーほど短く、低いキーほど長くなります。
+
+範囲が 1 秒より長いときは **長いとき**、短いときは **短いとき** でまとめ方を選びます。
+
+| まとめ方 | 内容 |
+| --- | --- |
+| **間引き**（長いとき・初期値） | 間を置いて拾い、範囲全体を 1 秒へ縮める |
+| **スライス**（長いとき） | 頭から 1 秒だけを使う |
+| **拡張**（短いとき・初期値） | 範囲全体を 1 秒へ引き伸ばす |
+| **繰り返し**（短いとき） | 範囲の終わりまで来たら頭へ戻る |
+| **無音**（短いとき） | 範囲の終わりから 1 秒までは鳴らさない |
+
+1秒モードのあいだは **Loop Point Enable**・**LP.START / LP.END**・**CNT** は使えません（薄く表示されます）。**LOOP** は使え、入れるとまとめた 1 秒の音を繰り返します。**音色モード**を入れているあいだは、1秒モードとまとめ方は使えません（音色モードが優先します）。
 
 ### PAN
 

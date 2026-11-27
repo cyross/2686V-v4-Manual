@@ -48,8 +48,29 @@ RHYTHM が複数のパッドに短い音を並べるのに対し、こちらは*
 | **LOOP** | ファイル全体を繰り返す | [`ADPCM_LOOP`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-loop) |
 | **P.OFFSET** | 頭出し（ミリ秒） | [`ADPCM_PCM_OFFSET`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-pcm-offset) |
 | **P.RATIO** | 再生の速さ | [`ADPCM_PCM_RATIO`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-pcm-ratio) |
+| **1秒モード** | 切り出した範囲を 1 秒の音にまとめてから鳴らす（下の説明） | [`ADPCM_PCM_ONE_SEC`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-pcm-one-sec) |
+| **長いとき** | 範囲が 1 秒より長いときのまとめ方。間引き / スライス | [`ADPCM_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-pcm-one-sec-long) |
+| **短いとき** | 範囲が 1 秒より短いときのまとめ方。拡張 / 繰り返し / 無音 | [`ADPCM_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-pcm-one-sec-short) |
 | **Loop Point Enable** | 繰り返す範囲を指定する | [`ADPCM_LOOPPOINT_EN`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-looppoint-en) |
 | **LP.START / LP.END** | その範囲。全体を 0.0〜1.0 とした位置 | [`ADPCM_LOOPPOINT_ST`](/2686V-v4-Manual/reference/automation/adpcm/#adpcm-looppoint-st) |
+
+#### 1秒モード
+
+**1秒モード**を入れると、P.OFFSET / P.RATIO で切り出した範囲を、長さ 1 秒の音にまとめてから鳴らします（**独自**）。長さの違う素材を、同じ長さの音としてそろえられます。初期値は切です。
+
+鳴らす速さはいつもどおりキーで決まります。C3 で 1 秒ちょうど鳴り、高いキーほど短く、低いキーほど長くなります。
+
+範囲が 1 秒より長いときは **長いとき**、短いときは **短いとき** でまとめ方を選びます。
+
+| まとめ方 | 内容 |
+| --- | --- |
+| **間引き**（長いとき・初期値） | 間を置いて拾い、範囲全体を 1 秒へ縮める |
+| **スライス**（長いとき） | 頭から 1 秒だけを使う |
+| **拡張**（短いとき・初期値） | 範囲全体を 1 秒へ引き伸ばす |
+| **繰り返し**（短いとき） | 範囲の終わりまで来たら頭へ戻る |
+| **無音**（短いとき） | 範囲の終わりから 1 秒までは鳴らさない |
+
+1秒モードのあいだは **Loop Point Enable**・**LP.START / LP.END**・**CNT** は使えません（薄く表示されます）。**LOOP** は使え、入れるとまとめた 1 秒の音を繰り返します。**音色モード**を入れているあいだは、1秒モードとまとめ方は使えません（音色モードが優先します）。
 
 ### OPTIONAL
 

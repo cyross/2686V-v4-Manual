@@ -93,9 +93,30 @@ The four knobs that follow mix grit into the loaded sound (**ours**).
 | **CNT** | How many times to go round LP.START–LP.END before moving on. 0 means forever | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
 | **P.OFFSET** | Where to start, in milliseconds | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
 | **P.RATIO** | How much of the remaining length to play | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
+| **1 sec mode** | Fit the cut-out range into a one-second sound before playing it (see below) | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec) |
+| **If longer** | How a range longer than one second is fitted: Decimate / Slice | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-long) |
+| **If shorter** | How a range shorter than one second is fitted: Stretch / Repeat / Silence | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-short) |
 | **LOOP** | Repeat the whole file | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
 | **Loop Point Enable** | Set the stretch that repeats | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
 | **LP.START / LP.END** | That stretch, as 0.0–1.0 across the whole | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
+
+#### 1 sec mode
+
+Turn on **1 sec mode** and the range cut out by P.OFFSET / P.RATIO is first fitted into a sound one second long, which is then played (**original**). Material of different lengths can be evened out into sounds of the same length. Off by default.
+
+The playback speed is set by the key as usual. At C3 it lasts exactly one second; higher keys make it shorter and lower keys longer.
+
+Use **If longer** for a range longer than one second and **If shorter** for one shorter than a second.
+
+| Fit | What it does |
+| --- | --- |
+| **Decimate** (if longer, default) | Picks samples at intervals and shrinks the whole range into one second |
+| **Slice** (if longer) | Uses just the first second |
+| **Stretch** (if shorter, default) | Stretches the whole range to one second |
+| **Repeat** (if shorter) | Goes back to the start when it reaches the end of the range |
+| **Silence** (if shorter) | Stays silent from the end of the range up to one second |
+
+While 1 sec mode is on, **Loop Point Enable**, **LP.START / LP.END** and **CNT** are unavailable (drawn faded). **LOOP** still works and repeats the fitted one-second sound. While **Tone mode** is on, 1 sec mode and its fit settings are unavailable (tone mode takes priority).
 
 ### PAN
 

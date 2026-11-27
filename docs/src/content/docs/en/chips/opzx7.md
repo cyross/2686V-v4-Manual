@@ -73,8 +73,29 @@ For audio files you can also set **where playback starts and how fast it runs**.
 | **WS** | The operator's waveform. 73 of them. 31 is PCM, 15 is `.wt`, 23 is `.wt2` | [`OPZX7_OP[0-7]_WS`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-ws) |
 | **P.OFFSET** | Where the PCM starts (ms) | [`OPZX7_OP[0-7]_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-offset) |
 | **P.RATIO** | How fast the PCM plays | [`OPZX7_OP[0-7]_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-ratio) |
+| **1 sec mode** | Fit the cut-out range into a one-second sound before playing it (see below) | [`OPZX7_OP[0-7]_PCM_ONE_SEC`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec) |
+| **If longer** | How a range longer than one second is fitted: Decimate / Slice | [`OPZX7_OP[0-7]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-long) |
+| **If shorter** | How a range shorter than one second is fitted: Stretch / Repeat / Silence | [`OPZX7_OP[0-7]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-short) |
 | **Loop Point Enable** | Use the PCM loop | [`OPZX7_OP[0-7]_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-looppoint-en) |
 | **LP.START / LP.END** | The looped range, as a position from 0.0 to 1.0 of the whole | [`OPZX7_OP[0-7]_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-looppoint-st) |
+
+#### 1 sec mode
+
+Turn on **1 sec mode** and the range cut out by P.OFFSET / P.RATIO is first fitted into a sound one second long, which is then played (**original**). Material of different lengths can be evened out into sounds of the same length. Off by default.
+
+The playback speed is set by the key as usual. At C3 it goes round once a second, and higher keys go round faster. With **Fixed speed** on, every key goes round once a second.
+
+Use **If longer** for a range longer than one second and **If shorter** for one shorter than a second.
+
+| Fit | What it does |
+| --- | --- |
+| **Decimate** (if longer, default) | Picks samples at intervals and shrinks the whole range into one second |
+| **Slice** (if longer) | Uses just the first second |
+| **Stretch** (if shorter, default) | Stretches the whole range to one second |
+| **Repeat** (if shorter) | Goes back to the start when it reaches the end of the range |
+| **Silence** (if shorter) | Stays silent from the end of the range up to one second |
+
+While 1 sec mode is on, **Loop Point Enable**, **LP.START / LP.END** and **CNT** are unavailable (drawn faded). While **Tone mode** is on, 1 sec mode and its fit settings are unavailable (tone mode takes priority).
 
 ### AMP ENV
 

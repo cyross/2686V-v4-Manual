@@ -43,8 +43,29 @@ On 86V, to match the 86, this channel is named **PCM** and its quality defaults 
 | **LOOP** | Repeat the whole file | [`ADPCM_LOOP`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-loop) |
 | **P.OFFSET** | Where playback starts (ms) | [`ADPCM_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-offset) |
 | **P.RATIO** | How fast it plays | [`ADPCM_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-ratio) |
+| **1 sec mode** | Fit the cut-out range into a one-second sound before playing it (see below) | [`ADPCM_PCM_ONE_SEC`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-one-sec) |
+| **If longer** | How a range longer than one second is fitted: Decimate / Slice | [`ADPCM_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-one-sec-long) |
+| **If shorter** | How a range shorter than one second is fitted: Stretch / Repeat / Silence | [`ADPCM_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-one-sec-short) |
 | **Loop Point Enable** | Set the range that repeats | [`ADPCM_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-looppoint-en) |
 | **LP.START / LP.END** | That range, as a position from 0.0 to 1.0 of the whole | [`ADPCM_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-looppoint-st) |
+
+#### 1 sec mode
+
+Turn on **1 sec mode** and the range cut out by P.OFFSET / P.RATIO is first fitted into a sound one second long, which is then played (**original**). Material of different lengths can be evened out into sounds of the same length. Off by default.
+
+The playback speed is set by the key as usual. At C3 it lasts exactly one second; higher keys make it shorter and lower keys longer.
+
+Use **If longer** for a range longer than one second and **If shorter** for one shorter than a second.
+
+| Fit | What it does |
+| --- | --- |
+| **Decimate** (if longer, default) | Picks samples at intervals and shrinks the whole range into one second |
+| **Slice** (if longer) | Uses just the first second |
+| **Stretch** (if shorter, default) | Stretches the whole range to one second |
+| **Repeat** (if shorter) | Goes back to the start when it reaches the end of the range |
+| **Silence** (if shorter) | Stays silent from the end of the range up to one second |
+
+While 1 sec mode is on, **Loop Point Enable**, **LP.START / LP.END** and **CNT** are unavailable (drawn faded). **LOOP** still works and repeats the fitted one-second sound. While **Tone mode** is on, 1 sec mode and its fit settings are unavailable (tone mode takes priority).
 
 ### OPTIONAL
 
