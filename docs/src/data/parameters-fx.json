@@ -1,7 +1,7 @@
 {
   "plugin": "ParamDumpFx",
-  "version": "4.1.0",
-  "count": 334,
+  "version": "4.5.0",
+  "count": 361,
   "parameters": [
     {
       "id": "MODE",
@@ -751,6 +751,30 @@
       "default": false
     },
     {
+      "id": "MOD_SSGHWENV_PATTERNS",
+      "name": "MOD SSG HW ENV Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGHWENV_PATTERN",
+      "name": "MOD SSG HW ENV Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGHWENV_PATRESET",
+      "name": "MOD SSG HW ENV Reset To Change",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "MOD_AMPMOD_ENABLE",
       "name": "MOD Amp Mod Enable",
       "type": "Bool",
@@ -1251,6 +1275,54 @@
       "default": false
     },
     {
+      "id": "MOD_SSGSW256_STRICT_R",
+      "name": "MOD SSG SwEnv256 Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSW256_START_NOW",
+      "name": "MOD SSG SwEnv256 Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSW256_TSYNC",
+      "name": "MOD SSG SwEnv256 T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSW256_PATTERNS",
+      "name": "MOD SSG SW ENV[256] Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGSW256_PATTERN",
+      "name": "MOD SSG SW ENV[256] Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGSW256_PATRESET",
+      "name": "MOD SSG SW ENV[256] Reset To Change",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "MOD_SSGSW256_BYPASS",
       "name": "MOD SSG SwEnv256 Bypass",
       "type": "Bool",
@@ -1728,6 +1800,54 @@
     {
       "id": "MOD_SSGSWP256_KEEP",
       "name": "MOD SSG SwPEnv256 Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSWP256_STRICT_R",
+      "name": "MOD SSG SwPEnv256 Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSWP256_START_NOW",
+      "name": "MOD SSG SwPEnv256 Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSWP256_TSYNC",
+      "name": "MOD SSG SwPEnv256 T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_SSGSWP256_PATTERNS",
+      "name": "MOD SSG SW PITCH ENV[256] Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGSWP256_PATTERN",
+      "name": "MOD SSG SW PITCH ENV[256] Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGSWP256_PATRESET",
+      "name": "MOD SSG SW PITCH ENV[256] Reset To Change",
       "type": "Bool",
       "min": false,
       "max": true,
@@ -2277,6 +2397,30 @@
       "default": false
     },
     {
+      "id": "MOD_SSGHWPENV_PATTERNS",
+      "name": "MOD SSG HW PITCH ENV Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGHWPENV_PATTERN",
+      "name": "MOD SSG HW PITCH ENV Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_SSGHWPENV_PATRESET",
+      "name": "MOD SSG HW PITCH ENV Reset To Change",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "MOD_WTMOD_BASEFREQ",
       "name": "MOD WT Mod Base Freq",
       "type": "Float",
@@ -2520,6 +2664,30 @@
       "default": 0
     },
     {
+      "id": "MOD_UNI_PATTERNS",
+      "name": "MOD Unison Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_UNI_PATTERN",
+      "name": "MOD Unison Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_UNI_PATRESET",
+      "name": "MOD Unison Reset To Change",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "MOD_TAPAMP_ENABLE",
       "name": "MOD TapAmp Enable",
       "type": "Bool",
@@ -2568,6 +2736,30 @@
       "default": false
     },
     {
+      "id": "MOD_TAPAMP_PATTERNS",
+      "name": "MOD TapAmp Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_TAPAMP_PATTERN",
+      "name": "MOD TapAmp Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_TAPAMP_PATRESET",
+      "name": "MOD TapAmp Reset To Change",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "MOD_TAPPITCH_ENABLE",
       "name": "MOD TapPitch Enable",
       "type": "Bool",
@@ -2610,6 +2802,30 @@
     {
       "id": "MOD_TAPPITCH_RESET",
       "name": "MOD TapPitch Clear Step",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "MOD_TAPPITCH_PATTERNS",
+      "name": "MOD TapPitch Patterns",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_TAPPITCH_PATTERN",
+      "name": "MOD TapPitch Pattern",
+      "type": "Int",
+      "min": 1,
+      "max": 32,
+      "default": 1
+    },
+    {
+      "id": "MOD_TAPPITCH_PATRESET",
+      "name": "MOD TapPitch Reset To Change",
       "type": "Bool",
       "min": false,
       "max": true,
