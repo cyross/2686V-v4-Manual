@@ -43,6 +43,11 @@ the default.
 | `speed` | decimal | 0.0001 – 100 | 1 |
 | `pcmOffset` | decimal | 0 – 2000 | 0 |
 | `pcmRatio` | decimal | 0.05 – 1 | 1 |
+| `pcmTone` | boolean | false / true | false |
+| `pcmToneFit` | integer | 0 – 6 (choice number) | 0 |
+| `pcmOneSec` | boolean | false / true | false |
+| `pcmOneSecLong` | integer | 0 – 1 (choice number) | 0 |
+| `pcmOneSecShort` | integer | 0 – 2 (choice number) | 0 |
 | `loopPointEnable` | boolean | false / true | false |
 | `loopPointStart` | decimal | 0 – 0.999999 | 0 |
 | `loopPointEnd` | decimal | 1e-06 – 1 | 1 |

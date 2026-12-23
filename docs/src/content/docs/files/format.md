@@ -11,7 +11,7 @@ sidebar:
 並び順だけで値を持っていたため、項目を足すと古いファイルが読めなくなり、
 並べ間違えると黙って別の値が入っていました。名前で持てばどちらも起きません。
 
-SETTINGS タブの **「ファイル形式」** で JSON と YAML を選べます。
+SETTINGS タブの **「出力ファイル形式」** で JSON と YAML を選べます。
 
 - **JSON** — 既定。読み書きが速い
 - **YAML** — 人が読み書きしやすい。手で書き足すこともできる
@@ -50,10 +50,12 @@ SETTINGS タブの **「ファイル形式」** で JSON と YAML を選べま�
 | `PcmPlayParams` | PCM の再生 |
 | `ToneNoiseParams` | トーン／ノイズ |
 | `WtModParams` | WT PITCH MOD / WT AMP MOD |
+| `AlgMatrixParams` | アルゴリズムマトリックス（4.5.0 から） |
+| `MidiParams` | MIDI の設定（4.5.0 から） |
 | `CustomizeColorSettings` | 配色 |
 | `Resources` | 壁紙などの素材 |
 
-プリセットの置き場だけはプラグインごとに分かれています。拡張子も違うので、
+プリセットの置き場だけはプラグインごとに分かれています。OP24V と OPZX7S のほかは拡張子も違うので、
 1 つのフォルダへまとめて置いても取り違えませんが、初めて起動したときに
 作られるのはそれぞれ次のフォルダです。
 
@@ -64,6 +66,7 @@ SETTINGS タブの **「ファイル形式」** で JSON と YAML を選べま�
 | 26V | `26VPresets` |
 | 86V | `2686VOPresets` |
 | OPZX7S | `OPZX7Presets` |
+| OP24V | `OP24VPresets` |
 | OPNV | `OPNVPresets` |
 | OPLV | `OPLVPresets` |
 | OPMV | `OPMVPresets` |
@@ -79,15 +82,16 @@ SETTINGS タブの **「ファイル形式」** で JSON と YAML を選べま�
 | --- | --- |
 | `init.settings.json` | 起動時に読む標準設定 |
 | `2686V.library.json` | お気に入りと履歴 (プラグインごと) |
+| `midi_std.params.json` | 起動時に読む [MIDI の標準設定](/2686V-v4-Manual/chips/common/#midi-の設定の保存読み込み)。「標準設定保存」で作られる（4.5.0 から） |
 
 :::tip
-どちらも、YAML を選んでいるときは `.yaml` になります。起動時には両方を探して、
+上の 2 つは、YAML を選んでいるときは `.yaml` になります。起動時には両方を探して、
 あるほうを読みます。両方あるときは新しいほうを読みます。
 :::
 
 ## 拡張子
 
-プリセットはプラグインごとに拡張子が違います。
+プリセットはプラグインごとに拡張子が違います（OP24V だけは OPZX7S と同じです）。
 
 | プラグイン | 拡張子 |
 | --- | --- |
@@ -96,6 +100,7 @@ SETTINGS タブの **「ファイル形式」** で JSON と YAML を選べま�
 | 26V | `.26v.json` |
 | 86V | `.86v.json` |
 | OPZX7S | `.opzx7s.json` |
+| OP24V | `.opzx7s.json`（OPZX7S と同じ。フォルダは別） |
 | OPNV | `.opnv.json` |
 | OPLV | `.oplv.json` |
 | OPMV | `.opmv.json` |

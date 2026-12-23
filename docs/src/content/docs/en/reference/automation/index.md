@@ -5,7 +5,7 @@ sidebar:
   order: 0
 ---
 
-Every parameter you can drive from your DAW's automation — **7296** in total,
+Every parameter you can drive from your DAW's automation — **15,516** in total,
 split into one page per channel.
 
 The list is written out from what the plugin actually registers, so it cannot
@@ -15,6 +15,8 @@ That count is for **2686V / 2686VLight**. A plugin with fewer channels registers
 only what it carries: **26V** has OPN and SSG, **86V** has OPNA, SSG, RHYTHM and
 ADPCM, and **OPZX7S** has OPZX7 alone. The names and ranges are the same, so the
 page for that channel still applies.
+
+**OP24V**'s [OP24](/2686V-v4-Manual/en/reference/automation/op24/) is not part of that count. It has a page of its own.
 
 ## Reading the tables
 

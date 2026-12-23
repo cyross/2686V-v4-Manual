@@ -25,7 +25,7 @@ assigned keys are held.
 
 ## Switching modulation on and off
 
-Four switches sit in the Effector panel. **All four start bypassed** (that is,
+Four switches sit in the Main panel. **All four start bypassed** (that is,
 doing nothing). Switch off only the ones you want.
 
 | Knob | What it does | Range | Default | Automation |
@@ -37,7 +37,7 @@ doing nothing). Switch off only the ones you want.
 
 ## Key assign — which key drives the modulation
 
-Found in the Effects frame, above the file import/export buttons. It decides
+Found in the Main frame, above the file import/export buttons. It decides
 **which key drives which modulation**.
 
 | Knob | What it does | Range | Default | Automation |

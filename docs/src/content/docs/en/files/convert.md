@@ -18,7 +18,7 @@ There is no separate conversion screen.
 4. A notice tells you the original name and where the new file was saved
 
 Opening `bass.detune`, for example, produces `bass.detune.json` next to it. The
-format written follows the "File format" setting on the SETTINGS tab.
+format written follows the "Output file format" setting on the SETTINGS tab.
 
 ## Worth knowing
 

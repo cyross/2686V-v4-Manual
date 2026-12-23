@@ -32,7 +32,7 @@ Line **TIME** up with the tempo and the repeats lock to the groove. A quarter no
 
 ## Which plugins have it
 
-All twelve: the eleven instruments (2686V / 2686VLight / 26V / 86V /
-OPZX7S / OPNV / OPLV / OPMV / WTV / PCMV / PULSEV) and 2686VFX.
+All thirteen: the twelve instruments (2686V / 2686VLight / 26V / 86V /
+OPZX7S / OP24V / OPNV / OPLV / OPMV / WTV / PCMV / PULSEV) and 2686VFX.
 
 For how to change the order, see [About FX](/2686V-v4-Manual/en/fx/).

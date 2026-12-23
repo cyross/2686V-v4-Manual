@@ -45,7 +45,7 @@ What appears below changes with the waveform you pick.
 | Item | What it does | Range | Notes |
 | --- | --- | --- | --- |
 | **MODE** | How the duty cycle is chosen. `0: Preset Ratio` picks from the eight the hardware had; `1: Variable (Slider)` moves continuously (**ours**) | — | |
-| **PRESET** | The eight duty cycles the hardware had | see below | |
+| **PRESET** | Nine ready-made duty cycles | see below | |
 | **RATIO** | The ratio when MODE is Variable | 0.0–1.0 | |
 | **FC Mode** | Behave the way the FC did (**ours**) | on / off (off by default) | |
 | **FC FLUC** | How much it fluctuates in FC Mode (**ours**) | 0.0–1.0 (0.2 by default) | |
@@ -77,18 +77,22 @@ More Real SSG mimics how the SSG's output is built (4.3.0):
   of both (noise only gets through while the pulse is high — a gritty, metallic sound). In between, the nearer
   one is blended with the AND
 
-PRESET offers these eight duty cycles.
+PRESET offers these nine duty cycles.
 
 | Value | Ratio | Duty |
 | --- | --- | --- |
 | 0 | 1:1 | 50% |
-| 1 | 3:5 | 37.5% |
-| 2 | 5:11 | 31.25% |
-| 3 | 1:3 | 25% |
-| 4 | 1:4 | 20% |
-| 5 | 3:13 | 18.75% |
-| 6 | 1:7 | 12.5% |
-| 7 | 1:15 | 6.25% |
+| 1 | 7:9 | 43.75% |
+| 2 | 3:5 | 37.5% |
+| 3 | 5:11 | 31.25% |
+| 4 | 1:3 | 25% |
+| 5 | 1:4 | 20% |
+| 6 | 3:13 | 18.75% |
+| 7 | 1:7 | 12.5% |
+| 8 | 1:15 | 6.25% |
+
+Up to 4.4.1 there were eight, without "7:9", and the name shown was one step away from the ratio that sounded.
+4.5.0 fixes this. Saved patches sound the same; it is the name that now matches the sound.
 
 
 | Knob | What it does | Automation |

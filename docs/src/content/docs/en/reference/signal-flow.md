@@ -173,7 +173,7 @@ Being an effect, it **takes in audio** instead of making it.
 </svg>
 
 **LEVEL** at the end sets the output level (1.0, the default, leaves it
-unchanged). The Effector's **global bypass** passes the input straight
+unchanged). Main's **global bypass** passes the input straight
 through, skipping the modulation, the FX and LEVEL alike.
 
 Unlike the instruments, nothing is summed here, so there is **no headroom

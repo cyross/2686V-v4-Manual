@@ -49,6 +49,11 @@ its current value** — it is not reset to the default.
 | `sustain` | float | — | — |
 | `release` | float | — | — |
 | `kor` | boolean | false / true | false |
+| `attackLevelEnable` | boolean | false / true | false |
+| `attackLevel` | decimal | 0 – 1 | 1 |
+
+`attackLevelEnable` and `attackLevel` are the AL added in 4.5.0. Earlier files do not have them, and reading one
+leaves the current values as they are.
 
 :::note[Writing one by hand]
 - Knobs that pick from a list are held as **numbers**. Those are the ones whose

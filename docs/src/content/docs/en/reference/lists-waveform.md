@@ -88,7 +88,7 @@ The YM2608's SSG hardware envelope.
 
 The waveform an operator puts out. `[MA-7:nn]` and `[OPZ:nn]` are the numbers they had on the chip they came from; the ones without are ours.
 
-**73** of them.
+**74** of them.
 
 | Value | Name | Picture | Notes |
 | ---: | --- | :---: | --- |
@@ -165,6 +165,7 @@ The waveform an operator puts out. `[MA-7:nn]` and `[OPZ:nn]` are the numbers th
 | 70 | 70 [EX038]Cubic Triangle | <img src="/2686V-v4-Manual/figures/wave/opzx7-ws/70.png" alt="" loading="lazy" style="max-width:200px;width:200px;height:auto;" onerror="this.style.display=&#39;none&#39;" /> |   |
 | 71 | 71 [EX039]Inverse Circle | <img src="/2686V-v4-Manual/figures/wave/opzx7-ws/71.png" alt="" loading="lazy" style="max-width:200px;width:200px;height:auto;" onerror="this.style.display=&#39;none&#39;" /> |   |
 | 72 | 72 [EX040]Exponential Spike | <img src="/2686V-v4-Manual/figures/wave/opzx7-ws/72.png" alt="" loading="lazy" style="max-width:200px;width:200px;height:auto;" onerror="this.style.display=&#39;none&#39;" /> |   |
+| 73 | 73 ★★ PSG/SSG | — | The same waves as the SSG channel (from 4.5.0). The shape depends on FORM and the other settings ([PSG/SSG waves](/2686V-v4-Manual/en/chips/opzx7/#psgssg-waves)) |
 
 ## OPZX7S — LFO
 

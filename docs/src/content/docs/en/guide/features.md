@@ -50,15 +50,17 @@ contents. You can see what a file holds before loading it.
 
 Rows are selected, and folders entered, with a **double click**.
 
-### See the sound you built
+### Follow how a sound is made
 
-The current channel's settings are played and drawn as **three lanes,
-L / M / R**, so you can see what each side is doing even with stereo or
-panning in use.
+The **build process preview** builds the waveform from the current settings and
+lays it out stage by stage, from each operator to the finished sound. You can
+see how modulation and envelopes change the waveform.
 
-It is built only when the button is pressed, runs to 10 seconds at most, and
-stops 0.5 seconds after the sound dies away. Pick 1, 2, 5 or 10 cycles; the
-view is aligned to the cycle, so it does not drift sideways.
+The **3D waveform view** shows in depth how the overtones and the shape of the
+sound being played change. It can also line up the slots of wave memory, so you
+can check how the tone flows from one to the next.
+
+See [Reading the screen](/2686V-v4-Manual/en/guide/screen/#3d-waveform-view).
 
 ### Every colour is yours
 
@@ -89,6 +91,9 @@ editing and want it to run lighter, **2686VLight**.
 
 **OPZX7S**. Up to 8 operators, free routing through the algorithm matrix, and
 feedback set independently per operator. Curve editing is standard.
+
+When eight are not enough, there is **OP24V**: 24 operators, all wired in the
+matrix.
 
 A sound built on OPNA / OPN / OPL / OPL3 / OPM can be brought into OPZX7S with
 **[IM]FM Params**, so you can start from a real-chip patch and add operators to

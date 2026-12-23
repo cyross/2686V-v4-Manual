@@ -1,7 +1,7 @@
 {
   "plugin": "ParamDump",
   "version": "4.5.0",
-  "count": 14946,
+  "count": 15516,
   "parameters": [
     {
       "id": "MODE",
@@ -894,6 +894,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPNA_AL_EN",
+      "name": "OPNA AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPNA_AL",
+      "name": "OPNA AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPNA_ADSR_BYPASS",
@@ -10815,6 +10832,23 @@
       "default": false
     },
     {
+      "id": "OPN_AL_EN",
+      "name": "OPN AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPN_AL",
+      "name": "OPN AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "OPN_ADSR_BYPASS",
       "name": "OPN ADSR Bypass",
       "type": "Bool",
@@ -20401,6 +20435,23 @@
       "default": false
     },
     {
+      "id": "OPL_AL_EN",
+      "name": "OPL AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPL_AL",
+      "name": "OPL AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "OPL_ADSR_BYPASS",
       "name": "OPL ADSR Bypass",
       "type": "Bool",
@@ -26389,6 +26440,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPL3_AL_EN",
+      "name": "OPL3 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPL3_AL",
+      "name": "OPL3 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPL3_ADSR_BYPASS",
@@ -36212,6 +36280,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPM_AL_EN",
+      "name": "OPM AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPM_AL",
+      "name": "OPM AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPM_ADSR_BYPASS",
@@ -46560,6 +46645,23 @@
       "default": false
     },
     {
+      "id": "OPZX7_AL_EN",
+      "name": "OPZX7S AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_AL",
+      "name": "OPZX7S AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "OPZX7_ADSR_BYPASS",
       "name": "OPZX7S ADSR Bypass",
       "type": "Bool",
@@ -47832,7 +47934,7 @@
       "name": "OPZX7S Op1 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -47883,7 +47985,7 @@
       "name": "OPZX7S Op1 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -48183,6 +48285,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP0_AL_EN",
+      "name": "OPZX7S Op1 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_AL",
+      "name": "OPZX7S Op1 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP0_FIX",
@@ -50201,6 +50320,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP0_HOLD_EN",
+      "name": "OPZX7S Op1 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_HOLD_CNT",
+      "name": "OPZX7S Op1 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP0_HOLD_TGT",
+      "name": "OPZX7S Op1 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP0_HOLD_MIN",
+      "name": "OPZX7S Op1 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP0_HOLD_MAX",
+      "name": "OPZX7S Op1 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP0_KEEP_EN",
+      "name": "OPZX7S Op1 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_WAVE_ST",
+      "name": "OPZX7S Op1 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP0_KEEP_ST",
+      "name": "OPZX7S Op1 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_WAVE_ED",
+      "name": "OPZX7S Op1 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP0_KEEP_ED",
+      "name": "OPZX7S Op1 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_WAVEFORM",
+      "name": "OPZX7S Op1 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_TONE",
+      "name": "OPZX7S Op1 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP0_NOISE",
+      "name": "OPZX7S Op1 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP0_NOISEFREQ",
+      "name": "OPZX7S Op1 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP0_NOISE_ON_NOTE",
+      "name": "OPZX7S Op1 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_NOISEMIX",
+      "name": "OPZX7S Op1 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP0_TONE_VALUE_ON",
+      "name": "OPZX7S Op1 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_TONE_VALUE",
+      "name": "OPZX7S Op1 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP0_NOISE_VALUE_ON",
+      "name": "OPZX7S Op1 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_NOISE_VALUE",
+      "name": "OPZX7S Op1 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_MODE",
+      "name": "OPZX7S Op1 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_PRESET",
+      "name": "OPZX7S Op1 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_VAR",
+      "name": "OPZX7S Op1 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_INV",
+      "name": "OPZX7S Op1 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_FC_MODE",
+      "name": "OPZX7S Op1 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_FC_FLUC",
+      "name": "OPZX7S Op1 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_MORE_FC",
+      "name": "OPZX7S Op1 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_MORE_NES",
+      "name": "OPZX7S Op1 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTY_MORE_SSG",
+      "name": "OPZX7S Op1 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_TRI_KEYTRK",
+      "name": "OPZX7S Op1 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP0_TRI_PEAK",
+      "name": "OPZX7S Op1 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP0_TRI_FREQ",
+      "name": "OPZX7S Op1 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP0_TRI_MORE_FC",
+      "name": "OPZX7S Op1 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_NOISE_MORE_FC",
+      "name": "OPZX7S Op1 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_ENABLE",
+      "name": "OPZX7S Op1 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_STEPS",
+      "name": "OPZX7S Op1 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_LOOP",
+      "name": "OPZX7S Op1 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op1 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op1 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op1 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_STL",
+      "name": "OPZX7S Op1 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_LR",
+      "name": "OPZX7S Op1 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_RR",
+      "name": "OPZX7S Op1 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_ENDL",
+      "name": "OPZX7S Op1 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op1 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_KEEP",
+      "name": "OPZX7S Op1 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op1 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_START_NOW",
+      "name": "OPZX7S Op1 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_DUTYENV_TSYNC",
+      "name": "OPZX7S Op1 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_ENABLE",
+      "name": "OPZX7S Op1 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_STEPS",
+      "name": "OPZX7S Op1 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_LOOP",
+      "name": "OPZX7S Op1 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op1 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op1 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op1 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_STL",
+      "name": "OPZX7S Op1 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_LR",
+      "name": "OPZX7S Op1 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_RR",
+      "name": "OPZX7S Op1 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_ENDL",
+      "name": "OPZX7S Op1 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op1 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_KEEP",
+      "name": "OPZX7S Op1 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op1 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_START_NOW",
+      "name": "OPZX7S Op1 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP0_PEAKENV_TSYNC",
+      "name": "OPZX7S Op1 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP1_MUL",
       "name": "OPZX7S Op2 MUL",
       "type": "Int",
@@ -50263,7 +50914,7 @@
       "name": "OPZX7S Op2 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -50314,7 +50965,7 @@
       "name": "OPZX7S Op2 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -50614,6 +51265,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP1_AL_EN",
+      "name": "OPZX7S Op2 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_AL",
+      "name": "OPZX7S Op2 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP1_FIX",
@@ -52632,6 +53300,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP1_HOLD_EN",
+      "name": "OPZX7S Op2 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_HOLD_CNT",
+      "name": "OPZX7S Op2 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP1_HOLD_TGT",
+      "name": "OPZX7S Op2 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP1_HOLD_MIN",
+      "name": "OPZX7S Op2 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP1_HOLD_MAX",
+      "name": "OPZX7S Op2 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP1_KEEP_EN",
+      "name": "OPZX7S Op2 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_WAVE_ST",
+      "name": "OPZX7S Op2 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP1_KEEP_ST",
+      "name": "OPZX7S Op2 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_WAVE_ED",
+      "name": "OPZX7S Op2 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP1_KEEP_ED",
+      "name": "OPZX7S Op2 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_WAVEFORM",
+      "name": "OPZX7S Op2 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_TONE",
+      "name": "OPZX7S Op2 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP1_NOISE",
+      "name": "OPZX7S Op2 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP1_NOISEFREQ",
+      "name": "OPZX7S Op2 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP1_NOISE_ON_NOTE",
+      "name": "OPZX7S Op2 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_NOISEMIX",
+      "name": "OPZX7S Op2 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP1_TONE_VALUE_ON",
+      "name": "OPZX7S Op2 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_TONE_VALUE",
+      "name": "OPZX7S Op2 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP1_NOISE_VALUE_ON",
+      "name": "OPZX7S Op2 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_NOISE_VALUE",
+      "name": "OPZX7S Op2 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_MODE",
+      "name": "OPZX7S Op2 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_PRESET",
+      "name": "OPZX7S Op2 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_VAR",
+      "name": "OPZX7S Op2 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_INV",
+      "name": "OPZX7S Op2 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_FC_MODE",
+      "name": "OPZX7S Op2 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_FC_FLUC",
+      "name": "OPZX7S Op2 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_MORE_FC",
+      "name": "OPZX7S Op2 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_MORE_NES",
+      "name": "OPZX7S Op2 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTY_MORE_SSG",
+      "name": "OPZX7S Op2 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_TRI_KEYTRK",
+      "name": "OPZX7S Op2 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP1_TRI_PEAK",
+      "name": "OPZX7S Op2 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP1_TRI_FREQ",
+      "name": "OPZX7S Op2 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP1_TRI_MORE_FC",
+      "name": "OPZX7S Op2 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_NOISE_MORE_FC",
+      "name": "OPZX7S Op2 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_ENABLE",
+      "name": "OPZX7S Op2 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_STEPS",
+      "name": "OPZX7S Op2 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_LOOP",
+      "name": "OPZX7S Op2 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op2 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op2 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op2 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_STL",
+      "name": "OPZX7S Op2 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_LR",
+      "name": "OPZX7S Op2 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_RR",
+      "name": "OPZX7S Op2 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_ENDL",
+      "name": "OPZX7S Op2 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op2 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_KEEP",
+      "name": "OPZX7S Op2 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op2 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_START_NOW",
+      "name": "OPZX7S Op2 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_DUTYENV_TSYNC",
+      "name": "OPZX7S Op2 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_ENABLE",
+      "name": "OPZX7S Op2 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_STEPS",
+      "name": "OPZX7S Op2 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_LOOP",
+      "name": "OPZX7S Op2 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op2 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op2 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op2 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_STL",
+      "name": "OPZX7S Op2 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_LR",
+      "name": "OPZX7S Op2 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_RR",
+      "name": "OPZX7S Op2 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_ENDL",
+      "name": "OPZX7S Op2 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op2 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_KEEP",
+      "name": "OPZX7S Op2 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op2 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_START_NOW",
+      "name": "OPZX7S Op2 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP1_PEAKENV_TSYNC",
+      "name": "OPZX7S Op2 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP2_MUL",
       "name": "OPZX7S Op3 MUL",
       "type": "Int",
@@ -52694,7 +53894,7 @@
       "name": "OPZX7S Op3 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -52745,7 +53945,7 @@
       "name": "OPZX7S Op3 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -53045,6 +54245,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP2_AL_EN",
+      "name": "OPZX7S Op3 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_AL",
+      "name": "OPZX7S Op3 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP2_FIX",
@@ -55063,6 +56280,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP2_HOLD_EN",
+      "name": "OPZX7S Op3 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_HOLD_CNT",
+      "name": "OPZX7S Op3 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP2_HOLD_TGT",
+      "name": "OPZX7S Op3 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP2_HOLD_MIN",
+      "name": "OPZX7S Op3 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP2_HOLD_MAX",
+      "name": "OPZX7S Op3 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP2_KEEP_EN",
+      "name": "OPZX7S Op3 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_WAVE_ST",
+      "name": "OPZX7S Op3 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP2_KEEP_ST",
+      "name": "OPZX7S Op3 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_WAVE_ED",
+      "name": "OPZX7S Op3 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP2_KEEP_ED",
+      "name": "OPZX7S Op3 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_WAVEFORM",
+      "name": "OPZX7S Op3 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_TONE",
+      "name": "OPZX7S Op3 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP2_NOISE",
+      "name": "OPZX7S Op3 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP2_NOISEFREQ",
+      "name": "OPZX7S Op3 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP2_NOISE_ON_NOTE",
+      "name": "OPZX7S Op3 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_NOISEMIX",
+      "name": "OPZX7S Op3 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP2_TONE_VALUE_ON",
+      "name": "OPZX7S Op3 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_TONE_VALUE",
+      "name": "OPZX7S Op3 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP2_NOISE_VALUE_ON",
+      "name": "OPZX7S Op3 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_NOISE_VALUE",
+      "name": "OPZX7S Op3 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_MODE",
+      "name": "OPZX7S Op3 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_PRESET",
+      "name": "OPZX7S Op3 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_VAR",
+      "name": "OPZX7S Op3 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_INV",
+      "name": "OPZX7S Op3 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_FC_MODE",
+      "name": "OPZX7S Op3 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_FC_FLUC",
+      "name": "OPZX7S Op3 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_MORE_FC",
+      "name": "OPZX7S Op3 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_MORE_NES",
+      "name": "OPZX7S Op3 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTY_MORE_SSG",
+      "name": "OPZX7S Op3 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_TRI_KEYTRK",
+      "name": "OPZX7S Op3 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP2_TRI_PEAK",
+      "name": "OPZX7S Op3 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP2_TRI_FREQ",
+      "name": "OPZX7S Op3 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP2_TRI_MORE_FC",
+      "name": "OPZX7S Op3 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_NOISE_MORE_FC",
+      "name": "OPZX7S Op3 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_ENABLE",
+      "name": "OPZX7S Op3 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_STEPS",
+      "name": "OPZX7S Op3 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_LOOP",
+      "name": "OPZX7S Op3 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op3 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op3 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op3 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_STL",
+      "name": "OPZX7S Op3 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_LR",
+      "name": "OPZX7S Op3 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_RR",
+      "name": "OPZX7S Op3 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_ENDL",
+      "name": "OPZX7S Op3 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op3 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_KEEP",
+      "name": "OPZX7S Op3 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op3 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_START_NOW",
+      "name": "OPZX7S Op3 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_DUTYENV_TSYNC",
+      "name": "OPZX7S Op3 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_ENABLE",
+      "name": "OPZX7S Op3 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_STEPS",
+      "name": "OPZX7S Op3 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_LOOP",
+      "name": "OPZX7S Op3 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op3 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op3 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op3 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_STL",
+      "name": "OPZX7S Op3 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_LR",
+      "name": "OPZX7S Op3 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_RR",
+      "name": "OPZX7S Op3 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_ENDL",
+      "name": "OPZX7S Op3 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op3 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_KEEP",
+      "name": "OPZX7S Op3 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op3 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_START_NOW",
+      "name": "OPZX7S Op3 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP2_PEAKENV_TSYNC",
+      "name": "OPZX7S Op3 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP3_MUL",
       "name": "OPZX7S Op4 MUL",
       "type": "Int",
@@ -55125,7 +56874,7 @@
       "name": "OPZX7S Op4 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -55176,7 +56925,7 @@
       "name": "OPZX7S Op4 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -55476,6 +57225,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP3_AL_EN",
+      "name": "OPZX7S Op4 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_AL",
+      "name": "OPZX7S Op4 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP3_FIX",
@@ -57494,6 +59260,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP3_HOLD_EN",
+      "name": "OPZX7S Op4 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_HOLD_CNT",
+      "name": "OPZX7S Op4 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP3_HOLD_TGT",
+      "name": "OPZX7S Op4 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP3_HOLD_MIN",
+      "name": "OPZX7S Op4 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP3_HOLD_MAX",
+      "name": "OPZX7S Op4 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP3_KEEP_EN",
+      "name": "OPZX7S Op4 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_WAVE_ST",
+      "name": "OPZX7S Op4 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP3_KEEP_ST",
+      "name": "OPZX7S Op4 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_WAVE_ED",
+      "name": "OPZX7S Op4 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP3_KEEP_ED",
+      "name": "OPZX7S Op4 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_WAVEFORM",
+      "name": "OPZX7S Op4 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_TONE",
+      "name": "OPZX7S Op4 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP3_NOISE",
+      "name": "OPZX7S Op4 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP3_NOISEFREQ",
+      "name": "OPZX7S Op4 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP3_NOISE_ON_NOTE",
+      "name": "OPZX7S Op4 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_NOISEMIX",
+      "name": "OPZX7S Op4 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP3_TONE_VALUE_ON",
+      "name": "OPZX7S Op4 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_TONE_VALUE",
+      "name": "OPZX7S Op4 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP3_NOISE_VALUE_ON",
+      "name": "OPZX7S Op4 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_NOISE_VALUE",
+      "name": "OPZX7S Op4 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_MODE",
+      "name": "OPZX7S Op4 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_PRESET",
+      "name": "OPZX7S Op4 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_VAR",
+      "name": "OPZX7S Op4 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_INV",
+      "name": "OPZX7S Op4 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_FC_MODE",
+      "name": "OPZX7S Op4 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_FC_FLUC",
+      "name": "OPZX7S Op4 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_MORE_FC",
+      "name": "OPZX7S Op4 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_MORE_NES",
+      "name": "OPZX7S Op4 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTY_MORE_SSG",
+      "name": "OPZX7S Op4 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_TRI_KEYTRK",
+      "name": "OPZX7S Op4 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP3_TRI_PEAK",
+      "name": "OPZX7S Op4 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP3_TRI_FREQ",
+      "name": "OPZX7S Op4 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP3_TRI_MORE_FC",
+      "name": "OPZX7S Op4 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_NOISE_MORE_FC",
+      "name": "OPZX7S Op4 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_ENABLE",
+      "name": "OPZX7S Op4 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_STEPS",
+      "name": "OPZX7S Op4 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_LOOP",
+      "name": "OPZX7S Op4 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op4 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op4 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op4 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_STL",
+      "name": "OPZX7S Op4 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_LR",
+      "name": "OPZX7S Op4 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_RR",
+      "name": "OPZX7S Op4 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_ENDL",
+      "name": "OPZX7S Op4 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op4 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_KEEP",
+      "name": "OPZX7S Op4 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op4 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_START_NOW",
+      "name": "OPZX7S Op4 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_DUTYENV_TSYNC",
+      "name": "OPZX7S Op4 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_ENABLE",
+      "name": "OPZX7S Op4 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_STEPS",
+      "name": "OPZX7S Op4 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_LOOP",
+      "name": "OPZX7S Op4 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op4 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op4 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op4 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_STL",
+      "name": "OPZX7S Op4 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_LR",
+      "name": "OPZX7S Op4 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_RR",
+      "name": "OPZX7S Op4 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_ENDL",
+      "name": "OPZX7S Op4 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op4 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_KEEP",
+      "name": "OPZX7S Op4 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op4 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_START_NOW",
+      "name": "OPZX7S Op4 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP3_PEAKENV_TSYNC",
+      "name": "OPZX7S Op4 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP4_MUL",
       "name": "OPZX7S Op5 MUL",
       "type": "Int",
@@ -57556,7 +59854,7 @@
       "name": "OPZX7S Op5 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -57607,7 +59905,7 @@
       "name": "OPZX7S Op5 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -57907,6 +60205,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP4_AL_EN",
+      "name": "OPZX7S Op5 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_AL",
+      "name": "OPZX7S Op5 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP4_FIX",
@@ -59925,6 +62240,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP4_HOLD_EN",
+      "name": "OPZX7S Op5 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_HOLD_CNT",
+      "name": "OPZX7S Op5 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP4_HOLD_TGT",
+      "name": "OPZX7S Op5 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP4_HOLD_MIN",
+      "name": "OPZX7S Op5 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP4_HOLD_MAX",
+      "name": "OPZX7S Op5 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP4_KEEP_EN",
+      "name": "OPZX7S Op5 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_WAVE_ST",
+      "name": "OPZX7S Op5 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP4_KEEP_ST",
+      "name": "OPZX7S Op5 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_WAVE_ED",
+      "name": "OPZX7S Op5 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP4_KEEP_ED",
+      "name": "OPZX7S Op5 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_WAVEFORM",
+      "name": "OPZX7S Op5 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_TONE",
+      "name": "OPZX7S Op5 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP4_NOISE",
+      "name": "OPZX7S Op5 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP4_NOISEFREQ",
+      "name": "OPZX7S Op5 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP4_NOISE_ON_NOTE",
+      "name": "OPZX7S Op5 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_NOISEMIX",
+      "name": "OPZX7S Op5 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP4_TONE_VALUE_ON",
+      "name": "OPZX7S Op5 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_TONE_VALUE",
+      "name": "OPZX7S Op5 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP4_NOISE_VALUE_ON",
+      "name": "OPZX7S Op5 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_NOISE_VALUE",
+      "name": "OPZX7S Op5 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_MODE",
+      "name": "OPZX7S Op5 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_PRESET",
+      "name": "OPZX7S Op5 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_VAR",
+      "name": "OPZX7S Op5 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_INV",
+      "name": "OPZX7S Op5 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_FC_MODE",
+      "name": "OPZX7S Op5 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_FC_FLUC",
+      "name": "OPZX7S Op5 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_MORE_FC",
+      "name": "OPZX7S Op5 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_MORE_NES",
+      "name": "OPZX7S Op5 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTY_MORE_SSG",
+      "name": "OPZX7S Op5 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_TRI_KEYTRK",
+      "name": "OPZX7S Op5 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP4_TRI_PEAK",
+      "name": "OPZX7S Op5 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP4_TRI_FREQ",
+      "name": "OPZX7S Op5 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP4_TRI_MORE_FC",
+      "name": "OPZX7S Op5 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_NOISE_MORE_FC",
+      "name": "OPZX7S Op5 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_ENABLE",
+      "name": "OPZX7S Op5 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_STEPS",
+      "name": "OPZX7S Op5 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_LOOP",
+      "name": "OPZX7S Op5 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op5 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op5 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op5 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_STL",
+      "name": "OPZX7S Op5 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_LR",
+      "name": "OPZX7S Op5 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_RR",
+      "name": "OPZX7S Op5 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_ENDL",
+      "name": "OPZX7S Op5 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op5 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_KEEP",
+      "name": "OPZX7S Op5 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op5 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_START_NOW",
+      "name": "OPZX7S Op5 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_DUTYENV_TSYNC",
+      "name": "OPZX7S Op5 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_ENABLE",
+      "name": "OPZX7S Op5 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_STEPS",
+      "name": "OPZX7S Op5 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_LOOP",
+      "name": "OPZX7S Op5 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op5 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op5 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op5 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_STL",
+      "name": "OPZX7S Op5 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_LR",
+      "name": "OPZX7S Op5 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_RR",
+      "name": "OPZX7S Op5 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_ENDL",
+      "name": "OPZX7S Op5 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op5 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_KEEP",
+      "name": "OPZX7S Op5 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op5 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_START_NOW",
+      "name": "OPZX7S Op5 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP4_PEAKENV_TSYNC",
+      "name": "OPZX7S Op5 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP5_MUL",
       "name": "OPZX7S Op6 MUL",
       "type": "Int",
@@ -59987,7 +62834,7 @@
       "name": "OPZX7S Op6 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -60038,7 +62885,7 @@
       "name": "OPZX7S Op6 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -60338,6 +63185,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP5_AL_EN",
+      "name": "OPZX7S Op6 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_AL",
+      "name": "OPZX7S Op6 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP5_FIX",
@@ -62356,6 +65220,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP5_HOLD_EN",
+      "name": "OPZX7S Op6 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_HOLD_CNT",
+      "name": "OPZX7S Op6 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP5_HOLD_TGT",
+      "name": "OPZX7S Op6 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP5_HOLD_MIN",
+      "name": "OPZX7S Op6 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP5_HOLD_MAX",
+      "name": "OPZX7S Op6 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP5_KEEP_EN",
+      "name": "OPZX7S Op6 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_WAVE_ST",
+      "name": "OPZX7S Op6 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP5_KEEP_ST",
+      "name": "OPZX7S Op6 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_WAVE_ED",
+      "name": "OPZX7S Op6 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP5_KEEP_ED",
+      "name": "OPZX7S Op6 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_WAVEFORM",
+      "name": "OPZX7S Op6 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_TONE",
+      "name": "OPZX7S Op6 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP5_NOISE",
+      "name": "OPZX7S Op6 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP5_NOISEFREQ",
+      "name": "OPZX7S Op6 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP5_NOISE_ON_NOTE",
+      "name": "OPZX7S Op6 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_NOISEMIX",
+      "name": "OPZX7S Op6 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP5_TONE_VALUE_ON",
+      "name": "OPZX7S Op6 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_TONE_VALUE",
+      "name": "OPZX7S Op6 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP5_NOISE_VALUE_ON",
+      "name": "OPZX7S Op6 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_NOISE_VALUE",
+      "name": "OPZX7S Op6 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_MODE",
+      "name": "OPZX7S Op6 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_PRESET",
+      "name": "OPZX7S Op6 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_VAR",
+      "name": "OPZX7S Op6 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_INV",
+      "name": "OPZX7S Op6 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_FC_MODE",
+      "name": "OPZX7S Op6 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_FC_FLUC",
+      "name": "OPZX7S Op6 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_MORE_FC",
+      "name": "OPZX7S Op6 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_MORE_NES",
+      "name": "OPZX7S Op6 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTY_MORE_SSG",
+      "name": "OPZX7S Op6 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_TRI_KEYTRK",
+      "name": "OPZX7S Op6 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP5_TRI_PEAK",
+      "name": "OPZX7S Op6 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP5_TRI_FREQ",
+      "name": "OPZX7S Op6 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP5_TRI_MORE_FC",
+      "name": "OPZX7S Op6 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_NOISE_MORE_FC",
+      "name": "OPZX7S Op6 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_ENABLE",
+      "name": "OPZX7S Op6 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_STEPS",
+      "name": "OPZX7S Op6 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_LOOP",
+      "name": "OPZX7S Op6 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op6 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op6 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op6 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_STL",
+      "name": "OPZX7S Op6 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_LR",
+      "name": "OPZX7S Op6 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_RR",
+      "name": "OPZX7S Op6 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_ENDL",
+      "name": "OPZX7S Op6 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op6 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_KEEP",
+      "name": "OPZX7S Op6 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op6 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_START_NOW",
+      "name": "OPZX7S Op6 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_DUTYENV_TSYNC",
+      "name": "OPZX7S Op6 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_ENABLE",
+      "name": "OPZX7S Op6 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_STEPS",
+      "name": "OPZX7S Op6 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_LOOP",
+      "name": "OPZX7S Op6 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op6 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op6 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op6 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_STL",
+      "name": "OPZX7S Op6 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_LR",
+      "name": "OPZX7S Op6 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_RR",
+      "name": "OPZX7S Op6 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_ENDL",
+      "name": "OPZX7S Op6 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op6 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_KEEP",
+      "name": "OPZX7S Op6 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op6 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_START_NOW",
+      "name": "OPZX7S Op6 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP5_PEAKENV_TSYNC",
+      "name": "OPZX7S Op6 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP6_MUL",
       "name": "OPZX7S Op7 MUL",
       "type": "Int",
@@ -62418,7 +65814,7 @@
       "name": "OPZX7S Op7 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -62469,7 +65865,7 @@
       "name": "OPZX7S Op7 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -62769,6 +66165,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP6_AL_EN",
+      "name": "OPZX7S Op7 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_AL",
+      "name": "OPZX7S Op7 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP6_FIX",
@@ -64787,6 +68200,538 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP6_HOLD_EN",
+      "name": "OPZX7S Op7 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_HOLD_CNT",
+      "name": "OPZX7S Op7 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP6_HOLD_TGT",
+      "name": "OPZX7S Op7 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP6_HOLD_MIN",
+      "name": "OPZX7S Op7 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP6_HOLD_MAX",
+      "name": "OPZX7S Op7 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP6_KEEP_EN",
+      "name": "OPZX7S Op7 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_WAVE_ST",
+      "name": "OPZX7S Op7 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP6_KEEP_ST",
+      "name": "OPZX7S Op7 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_WAVE_ED",
+      "name": "OPZX7S Op7 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP6_KEEP_ED",
+      "name": "OPZX7S Op7 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_WAVEFORM",
+      "name": "OPZX7S Op7 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_TONE",
+      "name": "OPZX7S Op7 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP6_NOISE",
+      "name": "OPZX7S Op7 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP6_NOISEFREQ",
+      "name": "OPZX7S Op7 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP6_NOISE_ON_NOTE",
+      "name": "OPZX7S Op7 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_NOISEMIX",
+      "name": "OPZX7S Op7 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP6_TONE_VALUE_ON",
+      "name": "OPZX7S Op7 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_TONE_VALUE",
+      "name": "OPZX7S Op7 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP6_NOISE_VALUE_ON",
+      "name": "OPZX7S Op7 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_NOISE_VALUE",
+      "name": "OPZX7S Op7 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_MODE",
+      "name": "OPZX7S Op7 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_PRESET",
+      "name": "OPZX7S Op7 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_VAR",
+      "name": "OPZX7S Op7 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_INV",
+      "name": "OPZX7S Op7 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_FC_MODE",
+      "name": "OPZX7S Op7 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_FC_FLUC",
+      "name": "OPZX7S Op7 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_MORE_FC",
+      "name": "OPZX7S Op7 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_MORE_NES",
+      "name": "OPZX7S Op7 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTY_MORE_SSG",
+      "name": "OPZX7S Op7 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_TRI_KEYTRK",
+      "name": "OPZX7S Op7 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP6_TRI_PEAK",
+      "name": "OPZX7S Op7 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP6_TRI_FREQ",
+      "name": "OPZX7S Op7 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP6_TRI_MORE_FC",
+      "name": "OPZX7S Op7 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_NOISE_MORE_FC",
+      "name": "OPZX7S Op7 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_ENABLE",
+      "name": "OPZX7S Op7 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_STEPS",
+      "name": "OPZX7S Op7 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_LOOP",
+      "name": "OPZX7S Op7 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op7 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op7 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op7 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_STL",
+      "name": "OPZX7S Op7 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_LR",
+      "name": "OPZX7S Op7 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_RR",
+      "name": "OPZX7S Op7 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_ENDL",
+      "name": "OPZX7S Op7 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op7 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_KEEP",
+      "name": "OPZX7S Op7 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op7 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_START_NOW",
+      "name": "OPZX7S Op7 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_DUTYENV_TSYNC",
+      "name": "OPZX7S Op7 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_ENABLE",
+      "name": "OPZX7S Op7 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_STEPS",
+      "name": "OPZX7S Op7 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_LOOP",
+      "name": "OPZX7S Op7 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op7 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op7 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op7 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_STL",
+      "name": "OPZX7S Op7 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_LR",
+      "name": "OPZX7S Op7 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_RR",
+      "name": "OPZX7S Op7 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_ENDL",
+      "name": "OPZX7S Op7 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op7 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_KEEP",
+      "name": "OPZX7S Op7 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op7 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_START_NOW",
+      "name": "OPZX7S Op7 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP6_PEAKENV_TSYNC",
+      "name": "OPZX7S Op7 SSG PeakEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_OP7_MUL",
       "name": "OPZX7S Op8 MUL",
       "type": "Int",
@@ -64849,7 +68794,7 @@
       "name": "OPZX7S Op8 Wave Shape",
       "type": "Int",
       "min": 0,
-      "max": 72,
+      "max": 73,
       "default": 0
     },
     {
@@ -64900,7 +68845,7 @@
       "name": "OPZX7S Op8 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -65200,6 +69145,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP7_AL_EN",
+      "name": "OPZX7S Op8 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_AL",
+      "name": "OPZX7S Op8 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "OPZX7_OP7_FIX",
@@ -67212,6 +71174,538 @@
     {
       "id": "OPZX7_OP7_MASK",
       "name": "OPZX7S Op8 Mask",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_HOLD_EN",
+      "name": "OPZX7S Op8 SSG Hold Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_HOLD_CNT",
+      "name": "OPZX7S Op8 SSG Hold Count",
+      "type": "Int",
+      "min": 1,
+      "max": 3000,
+      "default": 8
+    },
+    {
+      "id": "OPZX7_OP7_HOLD_TGT",
+      "name": "OPZX7S Op8 SSG Hold Target",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": "OPZX7_OP7_HOLD_MIN",
+      "name": "OPZX7S Op8 SSG Hold Min",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP7_HOLD_MAX",
+      "name": "OPZX7S Op8 SSG Hold Max",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP7_KEEP_EN",
+      "name": "OPZX7S Op8 SSG Keep Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_WAVE_ST",
+      "name": "OPZX7S Op8 SSG Wave Start",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP7_KEEP_ST",
+      "name": "OPZX7S Op8 SSG Keep Start",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_WAVE_ED",
+      "name": "OPZX7S Op8 SSG Wave End",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP7_KEEP_ED",
+      "name": "OPZX7S Op8 SSG Keep End",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_WAVEFORM",
+      "name": "OPZX7S Op8 SSG Waveform",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_TONE",
+      "name": "OPZX7S Op8 SSG Tone",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP7_NOISE",
+      "name": "OPZX7S Op8 SSG Noise",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
+      "id": "OPZX7_OP7_NOISEFREQ",
+      "name": "OPZX7S Op8 SSG Noise Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 30000.0,
+      "step": 0.000099999997474,
+      "default": 12000.0
+    },
+    {
+      "id": "OPZX7_OP7_NOISE_ON_NOTE",
+      "name": "OPZX7S Op8 SSG Noise On Note",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_NOISEMIX",
+      "name": "OPZX7S Op8 SSG Tone/Noise Mix",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP7_TONE_VALUE_ON",
+      "name": "OPZX7S Op8 SSG Tone Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_TONE_VALUE",
+      "name": "OPZX7S Op8 SSG Tone Value",
+      "type": "Int",
+      "min": 0,
+      "max": 4095,
+      "default": 47
+    },
+    {
+      "id": "OPZX7_OP7_NOISE_VALUE_ON",
+      "name": "OPZX7S Op8 SSG Noise Value Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_NOISE_VALUE",
+      "name": "OPZX7S Op8 SSG Noise Value",
+      "type": "Int",
+      "min": 0,
+      "max": 31,
+      "default": 2
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_MODE",
+      "name": "OPZX7S Op8 SSG Duty Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_PRESET",
+      "name": "OPZX7S Op8 SSG Duty Preset",
+      "type": "Int",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_VAR",
+      "name": "OPZX7S Op8 SSG Duty Var",
+      "type": "Float",
+      "min": 0.0,
+      "max": 0.5,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_INV",
+      "name": "OPZX7S Op8 SSG Duty Invert",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_FC_MODE",
+      "name": "OPZX7S Op8 SSG Duty FC Mode",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_FC_FLUC",
+      "name": "OPZX7S Op8 SSG Duty FC Fluctuation",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.199999988079071
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_MORE_FC",
+      "name": "OPZX7S Op8 SSG Duty More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_MORE_NES",
+      "name": "OPZX7S Op8 SSG Duty More Real NES",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTY_MORE_SSG",
+      "name": "OPZX7S Op8 SSG Duty More Real SSG",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_TRI_KEYTRK",
+      "name": "OPZX7S Op8 SSG Triangle Key Track",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": true
+    },
+    {
+      "id": "OPZX7_OP7_TRI_PEAK",
+      "name": "OPZX7S Op8 SSG Triangle Peak",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP7_TRI_FREQ",
+      "name": "OPZX7S Op8 SSG Tri Manual Freq",
+      "type": "Float",
+      "min": 0.0,
+      "max": 8000.0,
+      "step": 0.000099999997474,
+      "default": 440.0
+    },
+    {
+      "id": "OPZX7_OP7_TRI_MORE_FC",
+      "name": "OPZX7S Op8 SSG Triangle More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_NOISE_MORE_FC",
+      "name": "OPZX7S Op8 SSG Noise More Real FC",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_ENABLE",
+      "name": "OPZX7S Op8 SSG DutyEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_STEPS",
+      "name": "OPZX7S Op8 SSG DutyEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_LOOP",
+      "name": "OPZX7S Op8 SSG DutyEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_LOOPTO",
+      "name": "OPZX7S Op8 SSG DutyEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_LOOPCNT",
+      "name": "OPZX7S Op8 SSG DutyEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_LOOPMODE",
+      "name": "OPZX7S Op8 SSG DutyEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_STL",
+      "name": "OPZX7S Op8 SSG DutyEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_LR",
+      "name": "OPZX7S Op8 SSG DutyEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_RR",
+      "name": "OPZX7S Op8 SSG DutyEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_ENDL",
+      "name": "OPZX7S Op8 SSG DutyEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.000099999997474,
+      "default": 50.0
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_ENDL_EN",
+      "name": "OPZX7S Op8 SSG DutyEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_KEEP",
+      "name": "OPZX7S Op8 SSG DutyEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_STRICT_R",
+      "name": "OPZX7S Op8 SSG DutyEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_START_NOW",
+      "name": "OPZX7S Op8 SSG DutyEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_DUTYENV_TSYNC",
+      "name": "OPZX7S Op8 SSG DutyEnv T Sync",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_ENABLE",
+      "name": "OPZX7S Op8 SSG PeakEnv Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_STEPS",
+      "name": "OPZX7S Op8 SSG PeakEnv Steps",
+      "type": "Int",
+      "min": 1,
+      "max": 256,
+      "default": 10
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_LOOP",
+      "name": "OPZX7S Op8 SSG PeakEnv Loop",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_LOOPTO",
+      "name": "OPZX7S Op8 SSG PeakEnv Loop To",
+      "type": "Int",
+      "min": 0,
+      "max": 254,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_LOOPCNT",
+      "name": "OPZX7S Op8 SSG PeakEnv Loop Count",
+      "type": "Int",
+      "min": 0,
+      "max": 200,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_LOOPMODE",
+      "name": "OPZX7S Op8 SSG PeakEnv Loop Mode",
+      "type": "Int",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_STL",
+      "name": "OPZX7S Op8 SSG PeakEnv STL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_LR",
+      "name": "OPZX7S Op8 SSG PeakEnv LR",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_RR",
+      "name": "OPZX7S Op8 SSG PeakEnv RR",
+      "type": "Float",
+      "min": 0.001000000047497,
+      "max": 10.0,
+      "step": 0.000099999997474,
+      "default": 0.001000000047497
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_ENDL",
+      "name": "OPZX7S Op8 SSG PeakEnv EndL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.5
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_ENDL_EN",
+      "name": "OPZX7S Op8 SSG PeakEnv EndL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_KEEP",
+      "name": "OPZX7S Op8 SSG PeakEnv Keep",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_STRICT_R",
+      "name": "OPZX7S Op8 SSG PeakEnv Strict R",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_START_NOW",
+      "name": "OPZX7S Op8 SSG PeakEnv Start Now",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "OPZX7_OP7_PEAKENV_TSYNC",
+      "name": "OPZX7S Op8 SSG PeakEnv T Sync",
       "type": "Bool",
       "min": false,
       "max": true,
@@ -69583,6 +74077,23 @@
       "default": false
     },
     {
+      "id": "SSG_AL_EN",
+      "name": "SSG AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "SSG_AL",
+      "name": "SSG AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "SSG_PITCH_AR",
       "name": "SSG PitchEnv Ar",
       "type": "Float",
@@ -71873,6 +76384,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "WT_AL_EN",
+      "name": "WT AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "WT_AL",
+      "name": "WT AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "WT_PITCH_AR",
@@ -78831,6 +83359,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "WT2_AL_EN",
+      "name": "WT2 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "WT2_AL",
+      "name": "WT2 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "WT2_PITCH_AR",
@@ -88186,6 +92731,23 @@
       "default": false
     },
     {
+      "id": "WTPLUS_AL_EN",
+      "name": "WT+ AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "WTPLUS_AL",
+      "name": "WT+ AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "WTPLUS_PITCH_AR",
       "name": "WT+ PitchEnv Ar",
       "type": "Float",
@@ -90057,6 +94619,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "RHYTHM_PAD0_AL_EN",
+      "name": "RHYTHM Pad1 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD0_AL",
+      "name": "RHYTHM Pad1 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "RHYTHM_PAD0_PITCH_AR",
@@ -92414,6 +96993,23 @@
       "default": false
     },
     {
+      "id": "RHYTHM_PAD1_AL_EN",
+      "name": "RHYTHM Pad2 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD1_AL",
+      "name": "RHYTHM Pad2 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "RHYTHM_PAD1_PITCH_AR",
       "name": "RHYTHM Pad2 PitchEnv Ar",
       "type": "Float",
@@ -94767,6 +99363,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "RHYTHM_PAD2_AL_EN",
+      "name": "RHYTHM Pad3 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD2_AL",
+      "name": "RHYTHM Pad3 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "RHYTHM_PAD2_PITCH_AR",
@@ -97124,6 +101737,23 @@
       "default": false
     },
     {
+      "id": "RHYTHM_PAD3_AL_EN",
+      "name": "RHYTHM Pad4 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD3_AL",
+      "name": "RHYTHM Pad4 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "RHYTHM_PAD3_PITCH_AR",
       "name": "RHYTHM Pad4 PitchEnv Ar",
       "type": "Float",
@@ -99477,6 +104107,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "RHYTHM_PAD4_AL_EN",
+      "name": "RHYTHM Pad5 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD4_AL",
+      "name": "RHYTHM Pad5 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "RHYTHM_PAD4_PITCH_AR",
@@ -101834,6 +106481,23 @@
       "default": false
     },
     {
+      "id": "RHYTHM_PAD5_AL_EN",
+      "name": "RHYTHM Pad6 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD5_AL",
+      "name": "RHYTHM Pad6 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "RHYTHM_PAD5_PITCH_AR",
       "name": "RHYTHM Pad6 PitchEnv Ar",
       "type": "Float",
@@ -104189,6 +108853,23 @@
       "default": false
     },
     {
+      "id": "RHYTHM_PAD6_AL_EN",
+      "name": "RHYTHM Pad7 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD6_AL",
+      "name": "RHYTHM Pad7 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
+    },
+    {
       "id": "RHYTHM_PAD6_PITCH_AR",
       "name": "RHYTHM Pad7 PitchEnv Ar",
       "type": "Float",
@@ -106542,6 +111223,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "RHYTHM_PAD7_AL_EN",
+      "name": "RHYTHM Pad8 AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "RHYTHM_PAD7_AL",
+      "name": "RHYTHM Pad8 AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "RHYTHM_PAD7_PITCH_AR",
@@ -109088,7 +113786,7 @@
       "name": "ADPCM PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -109250,6 +113948,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "ADPCM_AL_EN",
+      "name": "ADPCM AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "ADPCM_AL",
+      "name": "ADPCM AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "ADPCM_PITCH_AR",
@@ -111819,7 +116534,7 @@
       "name": "ADPCMP Slot0 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -112013,7 +116728,7 @@
       "name": "ADPCMP Slot1 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -112207,7 +116922,7 @@
       "name": "ADPCMP Slot2 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -112401,7 +117116,7 @@
       "name": "ADPCMP Slot3 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -112595,7 +117310,7 @@
       "name": "ADPCMP Slot4 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -112789,7 +117504,7 @@
       "name": "ADPCMP Slot5 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -112983,7 +117698,7 @@
       "name": "ADPCMP Slot6 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -113177,7 +117892,7 @@
       "name": "ADPCMP Slot7 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -113371,7 +118086,7 @@
       "name": "ADPCMP Slot8 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -113565,7 +118280,7 @@
       "name": "ADPCMP Slot9 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -113759,7 +118474,7 @@
       "name": "ADPCMP Slot10 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -113953,7 +118668,7 @@
       "name": "ADPCMP Slot11 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -114147,7 +118862,7 @@
       "name": "ADPCMP Slot12 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -114341,7 +119056,7 @@
       "name": "ADPCMP Slot13 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -114535,7 +119250,7 @@
       "name": "ADPCMP Slot14 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -114729,7 +119444,7 @@
       "name": "ADPCMP Slot15 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -114923,7 +119638,7 @@
       "name": "ADPCMP Slot16 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -115117,7 +119832,7 @@
       "name": "ADPCMP Slot17 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -115311,7 +120026,7 @@
       "name": "ADPCMP Slot18 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -115505,7 +120220,7 @@
       "name": "ADPCMP Slot19 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -115699,7 +120414,7 @@
       "name": "ADPCMP Slot20 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -115893,7 +120608,7 @@
       "name": "ADPCMP Slot21 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -116087,7 +120802,7 @@
       "name": "ADPCMP Slot22 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -116281,7 +120996,7 @@
       "name": "ADPCMP Slot23 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -116475,7 +121190,7 @@
       "name": "ADPCMP Slot24 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -116669,7 +121384,7 @@
       "name": "ADPCMP Slot25 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -116863,7 +121578,7 @@
       "name": "ADPCMP Slot26 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -117057,7 +121772,7 @@
       "name": "ADPCMP Slot27 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -117251,7 +121966,7 @@
       "name": "ADPCMP Slot28 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -117445,7 +122160,7 @@
       "name": "ADPCMP Slot29 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -117639,7 +122354,7 @@
       "name": "ADPCMP Slot30 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -117833,7 +122548,7 @@
       "name": "ADPCMP Slot31 PCM Tone Fit",
       "type": "Int",
       "min": 0,
-      "max": 1,
+      "max": 6,
       "default": 0
     },
     {
@@ -118012,6 +122727,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "ADPCMP_AL_EN",
+      "name": "ADPCMP AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "ADPCMP_AL",
+      "name": "ADPCMP AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "ADPCMP_PITCH_AR",
@@ -120574,6 +125306,23 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "BEEP_AL_EN",
+      "name": "BEEP AL Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
+      "id": "BEEP_AL",
+      "name": "BEEP AL",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 1.0
     },
     {
       "id": "BEEP_PITCH_AR",

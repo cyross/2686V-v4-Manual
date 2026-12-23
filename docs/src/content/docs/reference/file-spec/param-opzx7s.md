@@ -96,12 +96,18 @@ sidebar:
 | `xof` | 真偽 | false / true | false |
 | `kor` | 真偽 | false / true | false |
 | `mask` | 真偽 | false / true | false |
-| `ws` | 整数 | 1 〜 73（選択肢の番号 + 1） | 1 |
+| `ws` | 整数 | 1 〜 74（選択肢の番号 + 1） | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |
 | `wt2File` | ? | — | — |
 | `pcmOffset` | 小数 | 0 〜 2000 | 0 |
 | `pcmRatio` | 小数 | 0.05 〜 1 | 1 |
+| `pcmFixedSpeed` | 真偽 | false / true | false |
+| `pcmTone` | 真偽 | false / true | false |
+| `pcmToneFit` | 整数 | 0 〜 6（選択肢の番号） | 0 |
+| `pcmOneSec` | 真偽 | false / true | false |
+| `pcmOneSecLong` | 整数 | 0 〜 1（選択肢の番号） | 0 |
+| `pcmOneSecShort` | 整数 | 0 〜 2（選択肢の番号） | 0 |
 | `loopPointEnable` | 真偽 | false / true | false |
 | `loopPointStart` | 小数 | 0 〜 0.999999 | 0 |
 | `loopPointEnd` | 小数 | 1e-06 〜 1 | 1 |
@@ -112,6 +118,7 @@ sidebar:
 
 | 鍵 | 中身 |
 | --- | --- |
+| `ssg` | [PSG/SSG の波形](/2686V-v4-Manual/reference/file-spec/ssgwave/)の区分をまとめたもの（4.5.0 から） |
 | `mulDetune` | [mulDetune](/2686V-v4-Manual/reference/file-spec/detune/) と同じ |
 | `fix` | 音程の固定。`enable` と `freq` を持ちます |
 | `lfo` | [lfo](/2686V-v4-Manual/reference/file-spec/lfoopzx7/) と同じ |

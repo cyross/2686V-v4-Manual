@@ -8,9 +8,9 @@ sidebar:
 2686V ファミリーは、1980〜90 年代のパソコンやゲーム機に載っていた音源チップの鳴り方を
 再現するソフトウェア音源とエフェクトの集合体です。VST3 とスタンドアロンの両方で動きます。
 
-## 様々な方向性を鑑みた 12 のプラグイン
+## 様々な方向性を鑑みた 13 のプラグイン
 
-ファミリーのプラグインのうち、**11 は音を作る音源**で、残る 1 つ
+ファミリーのプラグインのうち、**12 は音を作る音源**で、残る 1 つ
 **2686VFX は音を加工するエフェクト**です。
 音源どうしは収録する音源の数だけが違い、共通の画面と操作は同じなので、この
 マニュアルの大半はどれにも当てはまります。違いは
@@ -23,6 +23,7 @@ sidebar:
 | <img src="/2686V-v4-Manual/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**26V**](/2686V-v4-Manual/plugins/26v/) | 音源 | 26 に構成を合わせた版 |
 | <img src="/2686V-v4-Manual/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**86V**](/2686V-v4-Manual/plugins/86v/) | 音源 | 86 に構成を合わせた版 |
 | <img src="/2686V-v4-Manual/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**OPZX7S**](/2686V-v4-Manual/plugins/opzx7s/) | 音源 | OPZX7 音源に特化した版。カーブ編集は標準で付く |
+| <img src="/2686V-v4-Manual/logos/OP24V.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**OP24V**](/2686V-v4-Manual/plugins/op24v/) | 音源 | 24 オペレータの独自の FM。つなぎ方はマトリックスで組む |
 | <img src="/2686V-v4-Manual/logos/OPNV.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**OPNV**](/2686V-v4-Manual/plugins/opnv/) | 音源 | OPNA と OPN。FM のパートを 1 つ差したいとき |
 | <img src="/2686V-v4-Manual/logos/OPLV.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**OPLV**](/2686V-v4-Manual/plugins/oplv/) | 音源 | OPL と OPL3。2 オペレータと 4 オペレータを行き来したいとき |
 | <img src="/2686V-v4-Manual/logos/OPMV.png" alt="" width="28" height="28" style="vertical-align:middle;" /> | [**OPMV**](/2686V-v4-Manual/plugins/opmv/) | 音源 | OPM だけ。X68K やアーケードの音を 1 パート差したいとき |

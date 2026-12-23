@@ -32,16 +32,44 @@ For the details, see [the reference](/2686V-v4-Manual/en/reference/lists-algorit
 
 ### The algorithm matrix
 
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/alg_matrix_edit.png" alt="The algorithm matrix edit dialog" style="width:460px;" />
+	<figcaption>The edit dialog: the matrix on the left, the operator diagram on the right (nothing connected yet)</figcaption>
+</figure>
+
 Instead of picking a fixed algorithm, **you can wire the modulation and feedback paths yourself with checkboxes.**
 
 - From 1OP to 8OP, say directly which operator reaches which
 - Routings no real specification would allow are available
 
+Press "**Edit**" below the operator diagram to open the grid in a dialog (from 4.5.0). Changes are heard at
+once. **Esc** or a click outside closes it.
+
 The routing grid (modulation and output) and the feedback grid are shown one at a
 time; switch between them with **ROUTING / FEEDBACK** at the top (since 3.6.3). Which
 one is showing is not saved.
 
-The algorithm diagram is drawn on screen as you work, so you can see the wiring you just built.
+The buttons below the grid switch many boxes at once (from 4.5.0).
+
+| Button | What it does |
+| --- | --- |
+| **Clear All** | Clears ROUTING and FEEDBACK |
+| **Clear ROUTING** | Clears ROUTING (OUT included) |
+| **Clear FEEDBACK** | Clears FEEDBACK |
+| **Clear Carriers** | Clears OUT |
+| **Clear Modulators** | Clears ROUTING except OUT |
+| **FB to Self** | Makes every operator feed back into itself |
+| **FB on MOD Heads Only** | Makes only the operators at the head of a modulation chain feed back into themselves |
+
+Connections that no longer reach the output are cleared for you. Clearing every OUT clears the modulation
+and the feedback too.
+
+The algorithm diagram is drawn on screen as you work, so you can see the wiring you just built. Its height
+follows the number of stages connected (from 4.5.0). Drag the handle at the bottom for a height of your own;
+"**Auto Height**", or a double-click on the handle, puts it back.
+
+The routing and the FB amounts can be written to and read from `.algmatrix.json` with **[EX]ALG/FB** and
+**[IM]ALG/FB** in UTILITY (from 4.5.0). They can be exchanged with [OP24](/2686V-v4-Manual/en/chips/op24/) too.
 
 ## The sections on screen
 
@@ -65,19 +93,52 @@ Choosing the algorithm, the matrix, and the feedback on each operator.
 | Built-in waves | The MA-7 and OPZ waves, plus ours |
 | Audio files | Use a loaded sound as the wave (recreating the OPX) |
 | Wavetable memory | `.wt` / `.wt2` files (recreating the MA-7) |
+| PSG/SSG | Waves that sound the way the SSG channel does (**ours**, from 4.5.0) |
 
 For audio files you can also set **where playback starts and how fast it runs**. The loaded wave is drawn on screen.
 
 | Knob | What it does | Automation |
 | --- | --- | --- |
-| **WS** | The operator's waveform. 73 of them. 31 is PCM, 15 is `.wt`, 23 is `.wt2` | [`OPZX7_OP[0-7]_WS`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-ws) |
+| **WS** | The operator's waveform. 74 of them. 31 is PCM, 15 is `.wt`, 23 is `.wt2`, 73 is [PSG/SSG](#psgssg-waves) | [`OPZX7_OP[0-7]_WS`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-ws) |
 | **P.OFFSET** | Where the PCM starts (ms) | [`OPZX7_OP[0-7]_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-offset) |
 | **P.RATIO** | How fast the PCM plays | [`OPZX7_OP[0-7]_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-ratio) |
+| **Fixed speed** | Play at the material's own speed whatever the key (see below) | [`OPZX7_OP[0-7]_PCM_FIXED_SPEED`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-fixed-speed) |
+| **Tone mode** | Play the cut-out range as one cycle of a tone (see below) | [`OPZX7_OP[0-7]_PCM_TONE`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-tone) |
+| **Fit** | How tone mode fits long material into one cycle. 7 ways | [`OPZX7_OP[0-7]_PCM_TONE_FIT`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-tone-fit) |
 | **1 sec mode** | Fit the cut-out range into a one-second sound before playing it (see below) | [`OPZX7_OP[0-7]_PCM_ONE_SEC`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec) |
 | **If longer** | How a range longer than one second is fitted: Decimate / Slice | [`OPZX7_OP[0-7]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-long) |
 | **If shorter** | How a range shorter than one second is fitted: Stretch / Repeat / Silence | [`OPZX7_OP[0-7]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-short) |
 | **Loop Point Enable** | Use the PCM loop | [`OPZX7_OP[0-7]_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-looppoint-en) |
 | **LP.START / LP.END** | The looped range, as a position from 0.0 to 1.0 of the whole | [`OPZX7_OP[0-7]_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-looppoint-st) |
+
+#### Fixed speed
+
+With **Fixed speed** on, the material plays at its own speed whatever key is pressed (**original**, from
+4.5.0). It works on carriers and modulators alike. **FIX** takes priority when it is on, and Fixed speed is
+unavailable while **Tone mode** is on.
+
+#### Tone mode
+
+With **Tone mode** on, the range cut out by P.OFFSET / P.RATIO is taken as **one tone (one cycle)** and
+repeated at the pitch of the key (**original**, from 4.5.0): 440 times a second for a 440 Hz key. Off by
+default.
+
+**Fit** decides how material too long for one cycle is made to fit.
+
+| Fit | What it does | Good for |
+| --- | --- | --- |
+| **Decimate** (default) | Shrinks the whole range into one cycle | Short waveforms |
+| **Slice** | Keeps the material's speed and uses only as much from the start as fits in one cycle | Material whose opening texture you want |
+| **Compress (mean)** | Takes the mean while shrinking. Rounder | Noisy material |
+| **Compress (median)** | Takes the median while shrinking. Keeps more of the core than the mean | Material with spiky noise |
+| **Peak** | Takes the largest value while shrinking. Bright and rough | Material with a strong attack |
+| **Cycle average** | Finds the cycles in the material, stacks them and averages | Sustained sounds such as voice and strings |
+| **Harmonics** | Measures the strength of the overtones and rebuilds the wave from sines. No aliasing noise | Pitched sounds |
+
+- On material with no cycle to find (drums and so on), Cycle average works the same as Compress (mean)
+- The five from Compress (mean) down build the waveform when the key is pressed. Moving P.OFFSET and so on
+  while a note plays takes effect from the next note
+- While tone mode is on, the loop settings, **Fixed speed** and **1 sec mode** are unavailable
 
 #### 1 sec mode
 
@@ -97,9 +158,29 @@ Use **If longer** for a range longer than one second and **If shorter** for one 
 
 While 1 sec mode is on, **Loop Point Enable**, **LP.START / LP.END** and **CNT** are unavailable (drawn faded). While **Tone mode** is on, 1 sec mode and its fit settings are unavailable (tone mode takes priority).
 
+#### PSG/SSG waves
+
+Choose "**73 ★★ PSG/SSG**" in **WS** and the operator sounds with the same waves as the
+[SSG channel](/2686V-v4-Manual/en/chips/ssg/): square, or triangle and saw, plus noise (**ours**, from 4.5.0). FM modulation
+applies to it as well.
+
+While it is chosen, these sections appear below WAVE SHAPE. Each operator has its own.
+
+| Section | What it holds |
+| --- | --- |
+| **FORM** | The kind of wave, the amounts of tone and noise, how high the noise sits, and MIX |
+| **OPTIONAL** | SPEED, and HOLD, which stops the wave |
+| **DUTY** / **DUTY RATIO ENVELOPE** | The duty cycle and how it moves (when FORM is `0: Pulse`) |
+| **TRIANGLE / SAW** / **PEAK RATIO ENVELOPE** | Where the peak sits and how it moves (when FORM is `1: Triangle / Saw`) |
+| **NOISE** | More Real FC |
+
+The knobs mean the same as on the [SSG channel](/2686V-v4-Manual/en/chips/ssg/). Right-click a section's heading to copy, paste,
+load or save it. FORM files (`.toneNoise`) and envelope files (`.dutyEnv` / `.peakEnv`) can be exchanged with
+the SSG channel.
+
 ### AMP ENV
 
-The level envelope on each operator. It **follows the MA-7**, and can be switched over to real numbers. **KOR / XOF / Bypass** of ours are here as well.
+The level envelope on each operator. It **follows the MA-7**, and can be switched over to real numbers. **KOR / XOF / Bypass / AL** of ours are here as well.
 
 #### Switching Register Mode
 
@@ -138,7 +219,11 @@ The level envelope on each operator. It **follows the MA-7**, and can be switche
 | **SUS** | Hold the sound on after key-off | [`OPZX7_OP[0-7]_SUS`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-sus) |
 | **XOF** | Ignore RR and never decay (**ours**) | [`OPZX7_OP[0-7]_XOF`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-xof) |
 | **KOR** | Hold the level for a set time after release (**ours**) | [`OPZX7_OP[0-7]_KOR`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-kor) |
+| **USE AL** / **AL** | Make AL the level the attack climbs to (**ours**, from 4.5.0). "SHOW AL" brings them up | [`OPZX7_OP[0-7]_AL_EN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-al-en) / [`OPZX7_OP[0-7]_AL`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-al) |
 | **Bypass** | Do not run this operator's level envelope (**ours**) | [`OPZX7_OP[0-7]_AMP_BYPASS`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-amp-bypass) |
+
+AL runs from 0.0 to 1.0, and the envelope heads for SL from there. The speed of the rate does not change, so
+the lower AL is, the sooner the attack ends.
 
 ### MUL / DET
 
@@ -253,6 +338,12 @@ See the ADV tab for the details.
 It takes the same family of symbols as OPM: `AR` `D1R` `D1L` `D2R` `RR` `TL` `MUL` `MASK` `DT1` (`DT` / `DTO`) `DT2` (`DTT`).
 
 For how to write it, see [MML entry](/2686V-v4-Manual/en/reference/mml/).
+
+## How heavy it is
+
+Operators that do not reach the output are not calculated (from 4.5.0), so disconnecting the ones you do not
+use makes a patch lighter. If it is still too heavy, try the settings under
+[Reducing the load](/2686V-v4-Manual/en/guide/screen/#reducing-the-load) in SETTINGS.
 
 ## Automation
 

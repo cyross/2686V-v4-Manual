@@ -87,7 +87,7 @@ YM2608 の SSG ハードウェアエンベロープです。
 
 オペレータが出す波形です。`[MA-7:nn]` や `[OPZ:nn]` は元になった音源での番号、それが無いものは独自波形です。
 
-**73 種類**あります。
+**74 種類**あります。
 
 | 値 | 名前 | 図 | 備考 |
 | ---: | --- | :---: | --- |
@@ -164,6 +164,7 @@ YM2608 の SSG ハードウェアエンベロープです。
 | 70 | 70 [EX038]Cubic Triangle | <img src="/2686V-v4-Manual/figures/wave/opzx7-ws/70.png" alt="" loading="lazy" style="max-width:200px;width:200px;height:auto;" onerror="this.style.display=&#39;none&#39;" /> |   |
 | 71 | 71 [EX039]Inverse Circle | <img src="/2686V-v4-Manual/figures/wave/opzx7-ws/71.png" alt="" loading="lazy" style="max-width:200px;width:200px;height:auto;" onerror="this.style.display=&#39;none&#39;" /> |   |
 | 72 | 72 [EX040]Exponential Spike | <img src="/2686V-v4-Manual/figures/wave/opzx7-ws/72.png" alt="" loading="lazy" style="max-width:200px;width:200px;height:auto;" onerror="this.style.display=&#39;none&#39;" /> |   |
+| 73 | 73 ★★ PSG/SSG | — | SSG チャンネルと同じ波形（4.5.0 から）。形は FORM などの設定で変わる（[PSG/SSG の波形](/2686V-v4-Manual/chips/opzx7/#psgssg-の波形)） |
 
 ## OPZX7S — LFO
 

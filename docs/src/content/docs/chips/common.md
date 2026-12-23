@@ -194,6 +194,13 @@ SSG SW AMP ENV[256] でその上に細かい動きを乗せる、という組み
 | **KOR** | **独自**。鍵を離しても最後まで鳴らし切る | False / True | False | [`SSG_KOR`](/2686V-v4-Manual/reference/automation/ssg/#ssg-kor) |
 | **Use Endl** | **独自**。リリースのあとに音を残す | False / True | False | [`SSG_ENDL_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-endl-en) |
 | **ENDL** | **独自**。そのときに保つ音量 | 0 〜 1 | 0 | [`SSG_ENDL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-endl) |
+| **USE AL** | **独自**。アタックの登り着く先を AL にする（4.5.0 から） | False / True | False | [`SSG_AL_EN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-al-en) |
+| **AL** | **独自**。アタックが登り着く音量 | 0 〜 1 | 1 | [`SSG_AL`](/2686V-v4-Manual/reference/automation/ssg/#ssg-al) |
+
+**USE AL** を入れると、アタックは最大（1.0）ではなく **AL** で登り終え、そこから SL へ向かいます。
+AL が SL より低ければ、ディケイで SL まで**上がります**。AR・DR の時間は変わりません。つまみは
+KOR の下の「**SHOW AL**」で出します。RHYTHM のパッドと、OPZX7・OP24 のオペレータの AMP ENV にも
+あります。
 
 **STEPS** は LEVEL の STEPS と同じもので、選んだ刻みへ値を寄せます（3.6.3 から）。
 範囲が 0〜1 なので、LEVEL にある「1 刻み」はありません。SSG HW AMP ENV・
@@ -510,6 +517,35 @@ Enable にすると 1 オクターブの範囲で音程が動きます。MIN と
 LEVEL の右の **N** では、半音・オクターブなど音程向けのボタンが出ます。
 3.6.3 までの [11] は、AMP と同じく読み込むときに写します（`.ssgSwPEnv11` も読めます）。
 
+### パターン
+
+**独自**。エンベロープやシーケンサーの設定を **32 組まで**持ち、演奏中に切り替えられます
+（4.5.0 から）。区分の一番下の「**SHOW PATTERNS**」で出します。
+
+| つまみ | 内容 | 範囲 | 初期値 | オートメーション |
+| --- | --- | --- | ---: | --- |
+| **PATTERNS** | 組の数 | 1 〜 32 | 1 | [`SSG_SSGSW256_PATTERNS`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-patterns) |
+| **PATTERN** | 使う組 | 1 〜 PATTERNS | 1 | [`SSG_SSGSW256_PATTERN`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-pattern) |
+| **RESET TO CHANGE** | 切り替えたときに頭から始める | False / True | False | [`SSG_SSGSW256_PATRESET`](/2686V-v4-Manual/reference/automation/ssg/#ssg-ssgsw256-patreset) |
+
+あるのは次の区分です。区分ごとに別々に持ちます。
+
+- SSG HW AMP ENV・SSG HW PITCH ENV
+- SSG SW AMP ENV[256]・SSG SW PITCH ENV[256]
+- TAP AMP SEQUENCER・TAP PITCH SEQUENCER
+- UNISON/HARMONY
+
+決まりは次のとおりです。
+
+- 1 つの組には、段の値やループを含めて**区分の設定がすべて**入ります。Enable / Bypass と、
+  TAP SEQUENCER の INCREMENT・DECREMENT・CLEAR STEP は組に入りません
+- 区分のつまみは、**PATTERN で選んでいる組**の値を出します。読み込み・書き出し・コピー・貼り付けも、
+  選んでいる組が相手です
+- PATTERN を変えると、鳴っている途中でもその場で切り替わります
+- **RESET TO CHANGE** を切っていると、いまの位置を保ったまま新しい組の値で続けます。入れていると、
+  エンベロープは頭から、TAP SEQUENCER は開始前から、アルペジオは頭の声から始め直します
+- 組ごとの値は、プリセットと DAW のプロジェクトへ保存します
+
 ## TAP SEQUENCER
 
 **独自**の大区分 **[[TAP SEQUENCER]]** です（4.0.0 から）。各チャンネルのグローバルにあり、
@@ -786,8 +822,8 @@ FM 音源ではオペレータごとに指定できるので、片方だけ固�
 作る、といった使い方もできます。
 
 MUL/DET と FIX は、**押したときの値**で音の高さを決めます。鳴らしている最中に
-動かしても、効くのは次に押した音からです。SETTINGS の「MUL/DET・FIX を
-鳴らしながら反映」を入れると、鳴っている音にもその場で効きます（初期状態は
+動かしても、効くのは次に押した音からです。SETTINGS の「MUL/DET・FIX の
+リアルタイム反映」を入れると、鳴っている音にもその場で効きます（初期状態は
 切）。実機のレジスタを書き換えたときと同じ効き方です。
 
 ## UNISON/HARMONY
@@ -821,6 +857,39 @@ MUL/DET と FIX は、**押したときの値**で音の高さを決めます。
 ここに入ります。
 
 何が出るかは各音源のページを参照してください。
+
+## MIDI
+
+鍵盤の受け取り方を決めます。設定はチャンネルごとではなく、**プラグインに 1 組**です。
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/midi.png" alt="MIDI 区分" />
+	<figcaption>MIDI 区分</figcaption>
+</figure>
+
+| つまみ | 内容 | 範囲 | 初期値 | オートメーション |
+| --- | --- | --- | ---: | --- |
+| **MonoPhonic** | 単音で鳴らす | False / True | True（OP24V は False） | [`MONO_MODE`](/2686V-v4-Manual/reference/automation/global/#mono-mode) |
+| **Use Velocity** | 鍵盤の強さを音量に使う | False / True | True | [`USE_VELICITY`](/2686V-v4-Manual/reference/automation/global/#use-velicity) |
+| **Fixed Velocity** | 強さを使わないときの、決まった強さ | 0 〜 1 | 1 | [`FIXED_VELICITY`](/2686V-v4-Manual/reference/automation/global/#fixed-velicity) |
+| **PitchEnv Reset On Legato** | 単音で音をつなげたとき、音程のエンベロープを頭から始める | False / True | True | [`PITCH_RESET_LEGATO`](/2686V-v4-Manual/reference/automation/global/#pitch-reset-legato) |
+
+**-> Monophonic** / **-> Polyphonic** は、それぞれの弾き方に合わせて上の設定をまとめて切り替えます。
+
+### MIDI の設定の保存・読み込み
+
+4.5.0 から、設定をファイルで持ち運べます。
+
+| ボタン | はたらき |
+| --- | --- |
+| **インポート** / **エクスポート** | 上の 4 つを `.midiParam.json` で読み書きします |
+| **標準設定保存** | いまの設定を標準設定にします。**次の起動から使われます** |
+| **標準設定読込** | 標準設定を読んで、すぐに反映します |
+
+- 標準設定のファイルは `(ドキュメント)\2686V\midi_std.params.json` で、**全プラグインで共通**です。
+  出力ファイル形式を YAML にしていても JSON で書きます
+- DAW のプロジェクトやプリセットに MIDI の設定が入っているときは、**そちらが優先**されます
+- スタンドアロンは前回終わったときの状態から始まりますが、MIDI の設定だけは標準設定を優先します
 
 ## EDIT
 
@@ -927,6 +996,23 @@ FROM の行と TO の行に分かれていて、それぞれのまとまりを 1
   いるときは、まとまりの中のつながりも写します。まとまりの外のオペレーターと
   つながっているときは、警告を出して何も写しません
 
+### 複写ダイアログ
+
+FM 音源のタブで、オペレータの設定をいくつもまとめて写せます（4.5.0 から）。
+
+| 開き方 | 写すもの |
+| --- | --- |
+| EDIT の「**複写ダイアログ表示**」 | オペレータの設定すべて |
+| オペレータの区分の見出しを右クリックして「**複写ダイアログ表示**」 | その区分だけ |
+
+**送信元**と**送信先**の組が「オペレータの数 − 1」行並びます。使う行だけ選んで「**実行**」を
+押してください。
+
+- 同じ送信元をいくつもの行で選べます。1 つのオペレータを何か所へも写せます
+- 送信先がほかの行の送信元になっていても、**写す前の値**が写ります。OP1 と OP2 の入れ替えも
+  一度でできます
+- 実行してもダイアログは閉じません。「**閉じる**」か **ESC**、外側のクリックで閉じます
+
 ### Duplicate Targets / Clear Targets（WT+ / ADPCM+）
 
 EDIT の一番上にあります。押すとダイアログが出ます。WAVE MEMORY / FORM の枠を
@@ -961,6 +1047,13 @@ EDIT の一番上にあります。押すとダイアログが出ます。WAVE M
 **Level -> All Ch**（このチャンネルの音量を他のすべてのチャンネルへ一度に
 反映する）は、3.6.3 で [EDIT](#edit) へ移しました。
 
+ボタンは「**SHOW OP IM/EX**」（RHYTHM は PAD IM/EX）と「**SHOW CH IM/EX**」の中にあります
+（4.5.0 から）。前がオペレータ・パッド 1 つぶん、後ろがチャンネル全体のものです。
+
+OPZX7・OP24 には **[IM]ALG/FB** / **[EX]ALG/FB** があります（4.5.0 から）。
+[アルゴリズムマトリックス](/2686V-v4-Manual/chips/opzx7/#アルゴリズムマトリックス)のつながりと、
+オペレータごとの FB の量を `.algmatrix.json` で読み書きします。
+
 ファイルの形式と置き場所は
 [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。
 パラメータファイルは**音源をまたいで読めます**。OPN で作った AMP ENV を SSG で
@@ -977,7 +1070,7 @@ EDIT の一番上にあります。押すとダイアログが出ます。WAVE M
 | **[IM]FM Params** | OPZX7S の UTILITY | OPNA / OPN / OPL / OPL3 / OPM の CH Params ファイルを選び、OPZX7S の値へ直して読み込みます |
 
 [EX]OPZX7S Params は 2686V・2686VLight・26V・86V・OPNV・OPLV・OPMV に、
-[IM]FM Params は 2686V・2686VLight・OPZX7S にあります。**OPZX7S プラグインは
+[IM]FM Params は 2686V・2686VLight・OPZX7S と、OP24V（OP24 の音色へ直します）にあります。**OPZX7S プラグインは
 FM 音源を持っていませんが、ほかのプラグインで保存したファイルを読めます。**
 
 [IM]FM Params で読み込むと、読み込んだことを知らせるダイアログが出ます。
@@ -1010,7 +1103,8 @@ LEVEL・AMP ENV・SSG HW ENV・UNISON・QUALITY・オペレーターの PITCH EN
 **どの音源も同じ部品を使っている区分は、そのまま写します。**
 
 元の音源に無いオペレーター（OPL なら 3〜8、ほかは 5〜8）は、**どこにも
-つながず**、OPZX7S の初期値を入れます。音には出ません。
+つながず**、OPZX7S の初期値を入れます。音には出ません。OP24V で読んだときの、残りの
+オペレーター（OP24 まで）も同じです。
 
 #### 近い値へ寄せるもの
 

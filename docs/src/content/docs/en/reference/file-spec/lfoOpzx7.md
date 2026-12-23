@@ -9,7 +9,7 @@ The settings for the shared LFO.
 
 | | |
 | --- | --- |
-| **Extension** | `.lfoOpzx7.json` / `.lfoOpzx7.yaml` |
+| **Extension** | `.lfoOpzx7.json` / `.lfoOpzx7.yaml` (`.lfoOp24` for OP24) |
 | **format** | `opzx7Lfo` |
 | **version** | `1` |
 | **Export / import** | UTILITY's [EX]LFO / [IM]LFO |

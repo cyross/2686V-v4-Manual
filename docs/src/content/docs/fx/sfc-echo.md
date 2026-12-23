@@ -47,7 +47,7 @@ SFC の音源(SPC-700)が持っていたエコーを再現したものです。�
 
 ## 使えるプラグイン
 
-音源 11 本（2686V / 2686VLight / 26V / 86V / OPZX7S / OPNV / OPLV /
+音源 12 本（2686V / 2686VLight / 26V / 86V / OPZX7S / OP24V / OPNV / OPLV /
 OPMV / WTV / PCMV / PULSEV）と 2686VFX のすべてにあります。
 
 順番の変え方は [FX について](/2686V-v4-Manual/fx/) を参照してください。

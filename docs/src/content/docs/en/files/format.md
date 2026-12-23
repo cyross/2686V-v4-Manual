@@ -11,7 +11,7 @@ Version 3.0.0 moved parameter files to a **named** format. Previously values
 were held by line position alone, so adding a field broke older files, and a
 mistake in the ordering silently loaded the wrong value. Names avoid both.
 
-Pick the format under **"File format"** on the SETTINGS tab.
+Pick the format under **"Output file format"** on the SETTINGS tab.
 
 - **JSON** — the default; fastest to read and write
 - **YAML** — easier to read and edit by hand
@@ -50,10 +50,12 @@ Everything is kept in the shared folder under your Documents folder:
 | `PcmPlayParams` | PCM playback settings |
 | `ToneNoiseParams` | Tone and noise settings |
 | `WtModParams` | WT PITCH MOD and WT AMP MOD |
+| `AlgMatrixParams` | The algorithm matrix (from 4.5.0) |
+| `MidiParams` | MIDI settings (from 4.5.0) |
 | `CustomizeColorSettings` | Colour schemes |
 | `Resources` | Wallpapers and other assets |
 
-The preset folder is the one place each plugin keeps to itself. The extensions
+The preset folder is the one place each plugin keeps to itself. Apart from OP24V and OPZX7S, the extensions
 differ too, so one folder can hold them all without a mix-up, but on first
 launch each plugin creates its own:
 
@@ -64,6 +66,7 @@ launch each plugin creates its own:
 | 26V | `26VPresets` |
 | 86V | `2686VOPresets` |
 | OPZX7S | `OPZX7Presets` |
+| OP24V | `OP24VPresets` |
 | OPNV | `OPNVPresets` |
 | OPLV | `OPLVPresets` |
 | OPMV | `OPMVPresets` |
@@ -73,21 +76,22 @@ launch each plugin creates its own:
 
 2686VFX has no presets, so it never uses one.
 
-Two files sit directly in that folder:
+These files sit directly in the shared folder:
 
 | File | Contents |
 | --- | --- |
 | `init.settings.json` | Default settings, read at launch |
 | `2686V.library.json` | Favourites and history (one per plugin) |
+| `midi_std.params.json` | [The default MIDI settings](/2686V-v4-Manual/en/chips/common/#saving-and-loading-the-midi-settings), read at launch. Made by "Save as Default" (from 4.5.0) |
 
 :::tip
-Both become `.yaml` when YAML is selected. At launch both names are looked for;
+The first two become `.yaml` when YAML is selected. At launch both names are looked for;
 whichever exists is used, and the newer one wins if both are present.
 :::
 
 ## Extensions
 
-Each plugin uses its own preset extension.
+Each plugin uses its own preset extension, except that OP24V shares OPZX7S's.
 
 | Plugin | Extension |
 | --- | --- |
@@ -96,6 +100,7 @@ Each plugin uses its own preset extension.
 | 26V | `.26v.json` |
 | 86V | `.86v.json` |
 | OPZX7S | `.opzx7s.json` |
+| OP24V | `.opzx7s.json` (the same as OPZX7S; the folder is separate) |
 | OPNV | `.opnv.json` |
 | OPLV | `.oplv.json` |
 | OPMV | `.opmv.json` |

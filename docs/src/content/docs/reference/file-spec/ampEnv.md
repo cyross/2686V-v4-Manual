@@ -49,6 +49,11 @@ AMP ENV の設定。
 | `sustain` | float | — | — |
 | `release` | float | — | — |
 | `kor` | 真偽 | false / true | false |
+| `attackLevelEnable` | 真偽 | false / true | false |
+| `attackLevel` | 小数 | 0 〜 1 | 1 |
+
+`attackLevelEnable` と `attackLevel` は 4.5.0 で足した AL です。前のファイルには無く、読んでも今の値の
+まま残ります。
 
 :::note[書き方について]
 - 選択肢のつまみは**番号**で持ちます。表の範囲に「選択肢の番号」と書いてある

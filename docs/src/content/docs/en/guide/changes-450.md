@@ -1,0 +1,200 @@
+---
+title: What changed in v4.5.0
+description: What's added and changed in 4.5.0
+sidebar:
+  order: 0
+---
+
+This page sums up the changes from 4.4.1 to 4.5.0. 4.5.0 adds **OP24V**, a new plugin that
+carries only a 24-operator FM chip, and the **3D waveform view**, which shows the sound being
+played in depth. Envelope **patterns** you can switch between, **PSG/SSG waves** for FM
+operators, and settings that lighten the CPU load are new as well.
+
+Every new item starts out unused, so **existing presets and DAW projects sound the same.**
+
+## OP24V — a 24-operator FM synth
+
+A plugin that carries only **OP24**, a chip of our own based on OPZX7. It has 24 operators, and
+the algorithm is wired in a 24 × 24 matrix.
+
+See [OP24V](/2686V-v4-Manual/en/plugins/op24v/) and the [OP24 channel](/2686V-v4-Manual/en/chips/op24/).
+
+## 3D waveform view
+
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/wave3d_waterfall.png" alt="The 3D waveform view's waterfall" style="width:600px;" />
+	<figcaption>3D waveform view (waterfall)</figcaption>
+</figure>
+
+A separate window that shows waveforms in depth.
+
+- **Wavetable**: the slots of WT+, ADPCM+ and so on, side by side
+- **Waterfall**: how the level at each frequency of the sound being played changes
+- **3D scope**: how the shape of one cycle of the sound being played changes
+
+See [3D waveform view](/2686V-v4-Manual/en/guide/screen/#3d-waveform-view).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## Build process preview
+
+- **You can choose how it is drawn.** "Draw" offers 2D (amplitude), 2D (frequency), Waterfall,
+  3D scope (amplitude) and 3D scope (frequency)
+- Point at a line to see the value there
+- It can be operated with [keys](/2686V-v4-Manual/en/reference/shortcuts/#build-process-preview) such as space and the arrows
+- **HEADROOM** joins the "Process" row, so you can build without it
+- 240 is added to FPS
+- SETTINGS lets you choose the window's wallpaper, and whether it plays as soon as it is built
+- On OPZX7S, operators that do not reach the output through the algorithm are not built, and
+  their frames say so
+
+See [Build process preview](/2686V-v4-Manual/en/guide/screen/#build-process-preview).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## The "3DV" and "Stages" buttons
+
+Buttons that open and close the 3D waveform view and the build process preview sit to the right
+of the MIDI lamp at the bottom left. They are there in the smaller views too.
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## File browser
+
+- You can choose **how the row previews are drawn** (the same five as "Draw" in the build process preview)
+- You can choose the **row height**, from five sizes or as a number from 49 to 400 px
+- 240 is added to FPS
+- File and folder names are shown in larger text
+- When saving, the name field holds only the name, and the extension is shown to its right
+- Only the previews built the current way are kept, one per file
+
+See [The file picker](/2686V-v4-Manual/en/guide/screen/#the-file-picker).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## The operator wave "73 ★★ PSG/SSG"
+
+FM operators can use waves that sound the way the SSG channel does (square, or triangle and saw,
+plus noise). See [PSG/SSG waves](/2686V-v4-Manual/en/chips/opzx7/#psgssg-waves).
+
+Applies to: 2686V, 2686VLight, OPZX7S and OP24V
+
+## "Fixed speed", "Tone mode" and "1 sec mode" for PCM
+
+| Item | What it does |
+| --- | --- |
+| **Fixed speed** | Plays the material at its own speed whatever key is pressed (operators only) |
+| **Tone mode** | Treats the material as one cycle of a tone and repeats it at the pitch of the key. Seven ways to **fit** long material |
+| **1 sec mode** | Fits the cut-out range into a one-second sound before playing it |
+
+See [OPZX7S](/2686V-v4-Manual/en/chips/opzx7/#fixed-speed), [ADPCM](/2686V-v4-Manual/en/chips/adpcm/#tone-mode) and
+[ADPCM+](/2686V-v4-Manual/en/chips/adpcmplus/#tone-mode).
+
+Applies to: OPZX7 and OP24 operators, ADPCM (PCM on 86V) and ADPCM+
+
+## "Patterns" for envelopes and sequencers
+
+Hold up to 32 sets of settings and switch between them with **PATTERN** while playing. It can be
+automated too.
+
+The sections that have them are SSG HW AMP / PITCH ENV, SSG SW AMP / PITCH ENV[256],
+TAP AMP / PITCH SEQUENCER and UNISON/HARMONY. See [Patterns](/2686V-v4-Manual/en/chips/common/#patterns).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## "AL" in AMP ENV
+
+Sets the level the attack climbs to. It only applies with **USE AL** on. See
+[AMP ENV](/2686V-v4-Manual/en/chips/common/#amp-env).
+
+Applies to: the AMP ENV of channels and RHYTHM pads, and of OPZX7 and OP24 operators
+
+## The algorithm matrix dialog
+
+- The matrix is now wired in a dialog opened with "**Edit**", with buttons that switch many boxes at once
+- The operator diagram in the main group takes a height that suits the routing
+- The routing and the FB amounts can be read from and written to a file (`.algmatrix`)
+
+See [The algorithm matrix](/2686V-v4-Manual/en/chips/opzx7/#the-algorithm-matrix).
+
+Applies to: 2686V, 2686VLight, OPZX7S and OP24V
+
+## The operator copy dialog
+
+Pick any number of source and destination pairs, and copy whole operators or just one section in
+one go. See [The copy dialog](/2686V-v4-Manual/en/chips/common/#the-copy-dialog).
+
+Applies to: all plugins with an FM chip
+
+## Saving and loading the MIDI settings
+
+The MIDI section gains "Import", "Export", "Save as Default" and "Load Default". The defaults are
+used from the next start. See [MIDI](/2686V-v4-Manual/en/chips/common/#midi).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## Lightening the CPU load
+
+OPZX7 is lighter to run. Operators that do not reach the output are not calculated, so the
+default patch takes about half the work. The sound does not change.
+
+SETTINGS gains these options, all off by default.
+
+| Setting | What it does | Applies to |
+| --- | --- | --- |
+| **Render voices on several CPU threads** | Splits the voices being played across CPU threads | all plugins with a sound source ("CPU threads" on OP24V) |
+| **Load reduction mode** / **Features on/off** | Limits the features used and the number of voices | plugins with OPZX7 or OP24 |
+| **Use GPU** | Plays voices on an NVIDIA RTX (Windows and Linux) | plugins with OPZX7 or OP24 |
+
+See [Reducing the load](/2686V-v4-Manual/en/guide/screen/#reducing-the-load).
+
+## Matching FM rates and DT to the hardware
+
+Turn on "**Match FM rates and DT to the hardware**" in SETTINGS and the length of RR 0 and 1 and
+of the fastest rates, and the direction and amount of DT on OPNA and OPN and of DT1 on OPM, take the hardware's
+values (off by default). See [Hardware rates and DT](/2686V-v4-Manual/en/guide/screen/#hardware-rates-and-dt).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+## The SETTINGS tab
+
+Items are now grouped into major categories and scroll vertically, and their names are shorter.
+See [SETTINGS](/2686V-v4-Manual/en/guide/screen/#settings).
+
+Toggle alignment now defaults to "Left" (it was centred before; a value chosen in the settings
+file is kept).
+
+Applies to: all plugins
+
+## A tidier screen
+
+- Groups (frames) can be **hidden** by right-clicking their heading
+- Sections can be opened and closed together from a **checklist**
+- Blocks inside a section are shown and hidden with "**SHOW xxx**" / "**HIDE xxx**" buttons. They
+  start out hidden
+- **Clicking a list** of waves, rates, levels or sets makes the slot or step you clicked the
+  TARGET (R.TARGET, L.TARGET, S.TARGET)
+
+See [Hiding groups and opening sections together](/2686V-v4-Manual/en/guide/screen/#hiding-groups-and-opening-sections-together).
+
+Applies to: hiding groups and the checklists, all plugins; the rest, all but 2686VFX
+
+## FX in a single "Effects" group
+
+The separate frames for each effect are now one group. The effects' sections are listed **in the
+order they run**, and rearrange on the spot when you change the order. "Effector" is now called
+"**Main**". See [About FX](/2686V-v4-Manual/en/fx/).
+
+Applies to: all plugins
+
+## Fixes
+
+- In the SSG DUTY section, the PRESET shown and the duty cycle that sounded were one step apart.
+  "1: 7:9 (43.75%)" was added, making nine, and the names now match. Saved patches sound the same
+- Waveforms in the build process preview and the file browser looked clipped at ±1
+- While the file browser was building previews, the build process preview could be built with a
+  different sound
+- The files that keep the file browser's previews kept growing in number
+- Writing out parameters could double the extension and make the file name longer
+- With many sections open, you could not always scroll to the very bottom
+- OPZX7's operator copy could not choose OP7 and OP8

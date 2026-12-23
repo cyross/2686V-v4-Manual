@@ -55,6 +55,11 @@ Thirty-two keys named `slot` plus a number. Each has the same shape.
 | `speed` | float | 0.0001 – 100 | 1 |
 | `pcmOffset` | float | 0 – 2000 | 0 |
 | `pcmRatio` | float | 0.05 – 1 | 1 |
+| `pcmTone` | boolean | false / true | false |
+| `pcmToneFit` | integer | 0 – 6 (choice number) | 0 |
+| `pcmOneSec` | boolean | false / true | false |
+| `pcmOneSecLong` | integer | 0 – 1 (choice number) | 0 |
+| `pcmOneSecShort` | integer | 0 – 2 (choice number) | 0 |
 | `loop` | boolean | false / true | true |
 | `loopPointEnable` | boolean | false / true | false |
 | `loopPointStart` | float | 0 – 0.999999 | 0 |

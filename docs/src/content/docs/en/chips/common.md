@@ -201,6 +201,12 @@ The basic shape of the level. It runs **start level → attack → decay → sus
 | **KOR** | **Ours.** Play the envelope out even after release | False / True | False | [`SSG_KOR`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-kor) |
 | **Use Endl** | Ours. Leave sound behind after the release | False / True | False | [`SSG_ENDL_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-endl-en) |
 | **ENDL** | Ours. The level held once it is there | 0 – 1 | 0 | [`SSG_ENDL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-endl) |
+| **USE AL** | **Ours.** Make AL the level the attack climbs to (from 4.5.0) | False / True | False | [`SSG_AL_EN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-al-en) |
+| **AL** | **Ours.** The level the attack climbs to | 0 – 1 | 1 | [`SSG_AL`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-al) |
+
+With **USE AL** on, the attack ends at **AL** rather than at full level (1.0), and heads for SL from
+there. If AL is below SL, the decay **rises** to SL. The AR and DR times do not change. "**SHOW AL**"
+below KOR brings the knobs up. The AMP ENV of RHYTHM pads and of OPZX7 and OP24 operators has it too.
 
 **STEPS** works like the one on LEVEL: it snaps the value to the step you pick
 (from 3.6.3). As the range is 0–1, there is no "by 1" step. SSG HW AMP ENV,
@@ -518,6 +524,36 @@ normal (with Use Endl it holds ENDL).
 **N** next to LEVEL shows pitch buttons (semitone, octave and so on). [11] data from
 3.6.3 and earlier is converted on load, as with AMP (`.ssgSwPEnv11` files load too).
 
+### Patterns
+
+**Ours.** Envelopes and sequencers can hold **up to 32 sets** of settings, and you can switch between
+them while playing (from 4.5.0). "**SHOW PATTERNS**" at the bottom of the section brings them up.
+
+| Knob | What it does | Range | Default | Automation |
+| --- | --- | --- | ---: | --- |
+| **PATTERNS** | Number of sets | 1 – 32 | 1 | [`SSG_SSGSW256_PATTERNS`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-patterns) |
+| **PATTERN** | The set in use | 1 – PATTERNS | 1 | [`SSG_SSGSW256_PATTERN`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-pattern) |
+| **RESET TO CHANGE** | Start over when the set changes | False / True | False | [`SSG_SSGSW256_PATRESET`](/2686V-v4-Manual/en/reference/automation/ssg/#ssg-ssgsw256-patreset) |
+
+These sections have them, each with sets of its own.
+
+- SSG HW AMP ENV, SSG HW PITCH ENV
+- SSG SW AMP ENV[256], SSG SW PITCH ENV[256]
+- TAP AMP SEQUENCER, TAP PITCH SEQUENCER
+- UNISON/HARMONY
+
+How they work:
+
+- A set holds **all of the section's settings**, step values and loops included. Enable / Bypass, and
+  TAP SEQUENCER's INCREMENT, DECREMENT and CLEAR STEP, are not part of it
+- The section's knobs show the values of the set chosen with **PATTERN**. Loading, saving, copying and
+  pasting act on that set too
+- Changing PATTERN takes effect at once, even in the middle of a note
+- With **RESET TO CHANGE** off, the current position is kept and carries on with the new set's values.
+  With it on, envelopes start from the top, TAP SEQUENCER from before its first step, and the arpeggio
+  from its first voice
+- The sets' values are saved in presets and DAW projects
+
 ## TAP SEQUENCER
 
 **Ours**: the **[[TAP SEQUENCER]]** major section (from 4.0.0), in every channel's global section
@@ -801,7 +837,7 @@ of them is a way to get a metallic ring.
 
 MUL/DET and FIX set the pitch from **their values when the key is pressed**.
 Moving them while a note plays takes effect from the next note. Turn on
-"Apply MUL/DET and FIX while notes play" in SETTINGS to have them act on the
+"Apply MUL/DET and FIX in real time" in SETTINGS to have them act on the
 sounding note straight away (off by default), the way writing the register on
 the real chip does.
 
@@ -835,6 +871,40 @@ sound-effect mode (giving each operator its own pitch), how noise is handled,
 what happens at key-off, and so on.
 
 What appears is covered on each chip's page.
+
+## MIDI
+
+Decides how the keyboard is received. There is **one set for the plugin**, not one per channel.
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/midi.png" alt="The MIDI section" />
+	<figcaption>The MIDI section</figcaption>
+</figure>
+
+| Knob | What it does | Range | Default | Automation |
+| --- | --- | --- | ---: | --- |
+| **MonoPhonic** | Play one note at a time | False / True | True (False on OP24V) | [`MONO_MODE`](/2686V-v4-Manual/en/reference/automation/global/#mono-mode) |
+| **Use Velocity** | Let how hard a key is hit set the level | False / True | True | [`USE_VELICITY`](/2686V-v4-Manual/en/reference/automation/global/#use-velicity) |
+| **Fixed Velocity** | The strength used when velocity is not | 0 – 1 | 1 | [`FIXED_VELICITY`](/2686V-v4-Manual/en/reference/automation/global/#fixed-velicity) |
+| **PitchEnv Reset On Legato** | When notes are tied in mono, start the pitch envelope from the top | False / True | True | [`PITCH_RESET_LEGATO`](/2686V-v4-Manual/en/reference/automation/global/#pitch-reset-legato) |
+
+**-> Monophonic** and **-> Polyphonic** switch all of the above to suit each way of playing.
+
+### Saving and loading the MIDI settings
+
+From 4.5.0 the settings can be carried around as files.
+
+| Button | What it does |
+| --- | --- |
+| **Import** / **Export** | Reads and writes the four settings above as `.midiParam.json` |
+| **Save as Default** | Makes the current settings the defaults. **They are used from the next start** |
+| **Load Default** | Reads the defaults and applies them at once |
+
+- The defaults are kept in `(Documents)\2686V\midi_std.params.json`, **shared by every plugin**. It is
+  written as JSON even when the output file format is YAML
+- When a DAW project or a preset holds MIDI settings, **those win**
+- The standalone build starts from the state it was in when it was last closed, except that the default
+  MIDI settings take priority
 
 ## EDIT
 
@@ -939,6 +1009,23 @@ row and a TO row, and move that run by one operator.
   connections inside the run are copied as well. If either run is connected to
   an operator outside the two, a warning appears and nothing is copied
 
+### The copy dialog
+
+On the FM tabs, the settings of several operators can be copied in one go (from 4.5.0).
+
+| How to open it | What it copies |
+| --- | --- |
+| "**Show Copy Dialog**" in EDIT | Everything in the operator |
+| Right-click the heading of an operator's section and choose "**Show Copy Dialog**" | That section only |
+
+It lists pairs of **Source** and **Destination**, one row fewer than there are operators. Set only the
+rows you need and press "**Run**".
+
+- The same source can be chosen on several rows, so one operator can go to many places
+- Even if a destination is another row's source, **the values from before the copy** are used. OP1 and
+  OP2 can be swapped in one go
+- Running it does not close the dialog. "**Close**", **Esc** or a click outside does
+
 ### Duplicate Targets / Clear Targets (WT+ / ADPCM+)
 
 At the top of EDIT. Each opens a dialog, placed so that the WAVE MEMORY / FORM
@@ -972,6 +1059,12 @@ can also go into a single file.
 **Level -> All Ch** (copies this channel's level to every other channel at once)
 moved to [EDIT](#edit) in 3.6.3.
 
+The buttons are inside "**SHOW OP IM/EX**" (PAD IM/EX on RHYTHM) and "**SHOW CH IM/EX**" (from 4.5.0).
+The first is for one operator or pad, the second for the whole channel.
+
+OPZX7 and OP24 have **[IM]ALG/FB** and **[EX]ALG/FB** (from 4.5.0). They read and write the routing of
+[the algorithm matrix](/2686V-v4-Manual/en/chips/opzx7/#the-algorithm-matrix) and each operator's FB as `.algmatrix.json`.
+
 For the formats and where they live, see
 [File formats and locations](/2686V-v4-Manual/en/files/format/). Parameter files **can be read
 across chips** — an AMP ENV built on OPN can be loaded on SSG.
@@ -987,7 +1080,7 @@ sound.** There are two buttons, and both convert in exactly the same way.
 | **[IM]FM Params** | UTILITY on OPZX7S | picks an OPNA / OPN / OPL / OPL3 / OPM CH Params file, converts it to OPZX7S values and loads it |
 
 [EX]OPZX7S Params is in 2686V, 2686VLight, 26V, 86V, OPNV, OPLV and OPMV;
-[IM]FM Params is in 2686V, 2686VLight and OPZX7S. **The OPZX7S plugin has no FM
+[IM]FM Params is in 2686V, 2686VLight and OPZX7S, and in OP24V, where it converts to an OP24 sound. **The OPZX7S plugin has no FM
 chips of its own, but it can read files saved by the other plugins.**
 
 After [IM]FM Params loads a file, a dialog says so. Closing it opens the save
@@ -1022,6 +1115,7 @@ are.
 
 Operators the original chip does not have (3 to 8 for OPL, 5 to 8 otherwise)
 are **left unconnected** and given OPZX7S's defaults. They make no sound.
+The same goes for the remaining operators (up to OP24) when read on OP24V.
 
 #### What gets approximated
 

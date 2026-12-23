@@ -97,12 +97,18 @@ Eight operators are listed. Each one carries the following.
 | `xof` | boolean | false / true | false |
 | `kor` | boolean | false / true | false |
 | `mask` | boolean | false / true | false |
-| `ws` | integer | 1 – 73 (choice number + 1) | 1 |
+| `ws` | integer | 1 – 74 (choice number + 1) | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |
 | `wt2File` | ? | — | — |
 | `pcmOffset` | decimal | 0 – 2000 | 0 |
 | `pcmRatio` | decimal | 0.05 – 1 | 1 |
+| `pcmFixedSpeed` | boolean | false / true | false |
+| `pcmTone` | boolean | false / true | false |
+| `pcmToneFit` | integer | 0 – 6 (choice number) | 0 |
+| `pcmOneSec` | boolean | false / true | false |
+| `pcmOneSecLong` | integer | 0 – 1 (choice number) | 0 |
+| `pcmOneSecShort` | integer | 0 – 2 (choice number) | 0 |
 | `loopPointEnable` | boolean | false / true | false |
 | `loopPointStart` | decimal | 0 – 0.999999 | 0 |
 | `loopPointEnd` | decimal | 1e-06 – 1 | 1 |
@@ -113,6 +119,7 @@ It also carries the following nested blocks.
 
 | Key | What it holds |
 | --- | --- |
+| `ssg` | The sections of [PSG/SSG waves](/2686V-v4-Manual/en/reference/file-spec/ssgwave/), together (from 4.5.0) |
 | `mulDetune` | The same as [mulDetune](/2686V-v4-Manual/en/reference/file-spec/detune/) |
 | `fix` | Holding the pitch. It holds `enable` and `freq` |
 | `lfo` | The same as [lfo](/2686V-v4-Manual/en/reference/file-spec/lfoopzx7/) |

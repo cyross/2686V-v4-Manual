@@ -1,0 +1,18 @@
+---
+title: OP24
+description: Automation parameters for OP24
+sidebar:
+  order: 7
+---
+
+import ParameterTable from '../../../../../components/ParameterTable.astro';
+
+These are the parameters of the OP24 chip that **OP24V** exposes to the DAW. The IDs follow OPZX7,
+except that they begin with `OP24_` instead of `OPZX7_`. The 24 operators are `OP0` to `OP23`.
+
+The FX and global settings are the same as in the other instruments
+([FX](/2686V-v4-Manual/en/reference/automation/fx/),
+[Global](/2686V-v4-Manual/en/reference/automation/global/)). The one difference is that MonoPhonic
+(`MONO_MODE`) defaults to False in OP24V.
+
+<ParameterTable group="OP24" lang="en" plugin="OP24V" />

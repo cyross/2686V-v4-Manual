@@ -40,9 +40,18 @@ sidebar:
 | --- | --- | --- | ---: |
 | `pcmOffset` | 小数 | 0 〜 2000 | 0 |
 | `pcmRatio` | 小数 | 0.05 〜 1 | 1 |
+| `pcmFixedSpeed` | 真偽 | false / true | false |
+| `pcmTone` | 真偽 | false / true | false |
+| `pcmToneFit` | 整数 | 0 〜 6（選択肢の番号） | 0 |
+| `pcmOneSec` | 真偽 | false / true | false |
+| `pcmOneSecLong` | 整数 | 0 〜 1（選択肢の番号） | 0 |
+| `pcmOneSecShort` | 整数 | 0 〜 2（選択肢の番号） | 0 |
 | `loopPointEnable` | 真偽 | false / true | false |
 | `loopPointStart` | 小数 | 0 〜 0.999999 | 0 |
 | `loopPointEnd` | 小数 | 1e-06 〜 1 | 1 |
+
+`pcmFixedSpeed` から `pcmOneSecShort` までは 4.5.0 で足したものです。`pcmFixedSpeed`（等速）は、
+OPZX7・OP24 のオペレータだけが使います。
 
 :::note[書き方について]
 - 選択肢のつまみは**番号**で持ちます。表の範囲に「選択肢の番号」と書いてある

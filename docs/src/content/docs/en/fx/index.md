@@ -6,7 +6,7 @@ sidebar:
 ---
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/parts/fx_pane.png" alt="The FX pane" style="width:200px;" />
+	<img src="/2686V-v4-Manual/ui/parts/fx_pane.png" alt="The FX pane" style="width:300px;" />
 	<figcaption>The FX pane</figcaption>
 </figure>
 
@@ -14,6 +14,15 @@ sidebar:
 instruments it is not a tab — it sits **in a pane down the right-hand side**,
 always visible. In 2686VFX it is the whole plugin, applied to whatever audio
 you feed it.
+
+## How the screen is laid out
+
+From 4.5.0 the effects sit in a single "**Effects**" group. Each effect has a section, listed from the top **in
+the order they run**; change the order and they rearrange on the spot. The sections all start folded. Click a
+heading to open one.
+
+The bypass for the whole chain, the parameter reset, the order and so on are in "**Main**" ("Effector" up to
+4.4.1). On the instruments it is the top section of the "Effects" group; on 2686VFX, the leftmost frame.
 
 ## The effects
 
@@ -72,7 +81,7 @@ buttons that move the value.
 Effects run from the top down. **Distorting and then adding space** sounds
 nothing like **adding space and then distorting**.
 
-You can reorder them under **Settings**. Exporting the order gives you a
+You can reorder them under **Main**. Exporting the order gives you a
 `.fxo.json` file.
 
 :::note[Stored by name]

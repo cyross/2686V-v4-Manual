@@ -57,6 +57,9 @@ are laid out the same either way.
 | [`.lfoN88.json`](/2686V-v4-Manual/en/reference/file-spec/lfon88/) | N88 LFO |
 | [`.lfoOpm.json`](/2686V-v4-Manual/en/reference/file-spec/lfoopm/) | OPM LFO |
 | [`.lfoOpl.json`](/2686V-v4-Manual/en/reference/file-spec/lfoopl/) | OPL LFO |
+| [`.midiParam.json`](/2686V-v4-Manual/en/reference/file-spec/midiparam/) | MIDI settings (from 4.5.0) |
+| [`.algmatrix.json`](/2686V-v4-Manual/en/reference/file-spec/algmatrix/) | Algorithm matrix (from 4.5.0) |
+| [`.ssgDuty.json` and others](/2686V-v4-Manual/en/reference/file-spec/ssgwave/) | An operator's PSG/SSG waves (from 4.5.0) |
 
 ## Channel files
 
@@ -67,7 +70,7 @@ are laid out the same either way.
 | [`.param.opl.json`](/2686V-v4-Manual/en/reference/file-spec/param-opl/) | OPL channel |
 | [`.param.opl3.json`](/2686V-v4-Manual/en/reference/file-spec/param-opl3/) | OPL3 channel |
 | [`.param.opm.json`](/2686V-v4-Manual/en/reference/file-spec/param-opm/) | OPM channel |
-| [`.param.opzx7s.json`](/2686V-v4-Manual/en/reference/file-spec/param-opzx7s/) | OPZX7 channel |
+| [`.param.opzx7s.json`](/2686V-v4-Manual/en/reference/file-spec/param-opzx7s/) | OPZX7 channel (OP24V's OP24 uses the same extension) |
 | [`.param.ssg.json`](/2686V-v4-Manual/en/reference/file-spec/param-ssg/) | SSG channel |
 | [`.param.wt.json`](/2686V-v4-Manual/en/reference/file-spec/param-wt/) | Wavetable channel |
 | [`.param.wt2.json`](/2686V-v4-Manual/en/reference/file-spec/param-wt2/) | Wavetable 2 channel |

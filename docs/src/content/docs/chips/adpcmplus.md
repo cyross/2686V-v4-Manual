@@ -111,12 +111,37 @@ SLOT と TARGET は区分の外にあります。下の区分をすべて束ね�
 | **CNT** | LP.START〜LP.END を何周したら先へ進むか。0 は無限 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
 | **P.OFFSET** | 頭出し（ミリ秒） | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
 | **P.RATIO** | 鳴らす長さの割合 | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
+| **音色モード** | 切り出した範囲を 1 周期の音色とみなして鳴らす（下の説明） | [`ADPCMP_SLOT[0-31]_PCM_TONE`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-tone) |
+| **端折り方** | 音色モードで、長い素材を 1 周期へ収めるやり方。7 種 | [`ADPCMP_SLOT[0-31]_PCM_TONE_FIT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-tone-fit) |
 | **1秒モード** | 切り出した範囲を 1 秒の音にまとめてから鳴らす（下の説明） | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec) |
 | **長いとき** | 範囲が 1 秒より長いときのまとめ方。間引き / スライス | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-long) |
 | **短いとき** | 範囲が 1 秒より短いときのまとめ方。拡張 / 繰り返し / 無音 | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-short) |
 | **LOOP** | ファイル全体を繰り返す | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
 | **Loop Point Enable** | 繰り返す範囲を指定する | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
 | **LP.START / LP.END** | その範囲。全体を 0.0〜1.0 とした位置 | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V-v4-Manual/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
+
+#### 音色モード
+
+**音色モード**を入れると、P.OFFSET / P.RATIO で切り出した範囲を **1 つの音色**（1 周期）とみなし、
+押したキーの高さで繰り返します（**独自**・4.5.0 から）。440Hz のキーなら 1 秒に 440 回です。初期値は
+切です。
+
+1 周期に入りきらない長い素材は、**端折り方**で収め方を選びます。
+
+| 端折り方 | 内容 | 向いている素材 |
+| --- | --- | --- |
+| **間引き**（初期値） | 範囲全体を 1 周期へ縮める | 短い波形 |
+| **スライス** | 素材の速さのまま、頭から 1 周期に入るだけを使う | 頭の質感を使いたいもの |
+| **圧縮(平均値)** | 縮めるときに平均をとる。丸い音になる | 雑音の多いもの |
+| **圧縮(中央値)** | 縮めるときに中央の値をとる。平均より芯が残る | とがった雑音のあるもの |
+| **ピーク** | 縮めるときに、いちばん大きい値をとる。明るくざらつく | アタックの強いもの |
+| **周期平均** | 素材の中の周期を見つけ、重ねて平均する | 声・弦などの伸びる音 |
+| **倍音抽出** | 倍音の強さを調べ、正弦波を足して作り直す。折り返しの雑音が出ない | 音程のある音 |
+
+- 周期平均は、周期が見つからない素材（ドラムなど）では圧縮(平均値)と同じになります
+- 圧縮(平均値) から下の 5 つは、鍵を押したときに波形を作ります。鳴っているあいだに P.OFFSET などを
+  動かしても、効くのは次に押した音からです
+- 音色モードのあいだは、ループの設定（**LOOP** を含む）と**1秒モード**は使えません
 
 #### 1秒モード
 

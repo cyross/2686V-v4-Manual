@@ -37,18 +37,45 @@ OPZX7S は、**実機には存在しない独自のチャンネル**です。OPZ
 
 ### アルゴリズムマトリックス
 
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/alg_matrix_edit.png" alt="アルゴリズムマトリックスの編集ダイアログ" style="width:460px;" />
+	<figcaption>編集ダイアログ。左がマトリックス、右が OP 図（何もつないでいない状態）</figcaption>
+</figure>
+
 決まったアルゴリズムから選ぶ代わりに、**変調とフィードバックの経路を
 チェックボックスで自分で組めます。**
 
 - 1OP から 8OP まで、どのオペレータがどこへ掛かるかを直接指定
 - 従来の仕様ではあり得ない結線もできます
 
+OP 図の下の「**編集**」を押すと、マス目のダイアログが開きます（4.5.0 から）。変えたところは
+その場で音に反映します。**ESC** か、外側のクリックで閉じます。
+
 ルーティング（変調と出力）とフィードバックのマス目は、上の **ROUTING /
 FEEDBACK** のスイッチで切り替えて 1 つずつ出します（3.6.3 から）。どちらを
 出しているかは保存しません。
 
+マス目の下のボタンで、チェックをまとめて入切できます（4.5.0 から）。
+
+| ボタン | はたらき |
+| --- | --- |
+| **全てクリア** | ROUTING と FEEDBACK をすべて外す |
+| **ROUTINGをクリア** | ROUTING（OUT を含む）をすべて外す |
+| **FEEDBACKをクリア** | FEEDBACK をすべて外す |
+| **キャリアーをクリア** | OUT をすべて外す |
+| **モジュレーターをクリア** | OUT 以外の ROUTING をすべて外す |
+| **自身にFB** | すべてのオペレータを、自分へ戻すフィードバックにする |
+| **MODの先頭のみFB** | 変調の先頭のオペレータだけを、自分へ戻すフィードバックにする |
+
+出力へ届かなくなったつながりは、自動で外れます。OUT をすべて外すと、変調とフィードバックも
+外れます。
+
 アルゴリズムの図は画面にリアルタイムで描かれるので、組んだ結線がそのまま
-確認できます。
+確認できます。図の高さは、つないだ段の数に合わせて変わります（4.5.0 から）。下端のつまみを
+ドラッグすると好きな高さにでき、「**高さの自動調整**」かつまみのダブルクリックで元へ戻ります。
+
+つながりと FB の量は、UTILITY の **[EX]ALG/FB** / **[IM]ALG/FB** で `.algmatrix.json` へ
+書き出し・読み込みできます（4.5.0 から）。[OP24](/2686V-v4-Manual/chips/op24/) とも行き来できます。
 
 ## 画面の区分
 
@@ -73,6 +100,7 @@ FEEDBACK** のスイッチで切り替えて 1 つずつ出します（3.6.3 か
 | 内蔵波形 | MA-7 / OPZ の波形 ＋ 独自波形 |
 | 音声ファイル | 読み込んだ音を波形として使う（OPX の再現） |
 | 波形メモリ | `.wt` / `.wt2` ファイル（MA-7 の再現） |
+| PSG/SSG | SSG チャンネルと同じ鳴り方の波形（**独自**・4.5.0 から） |
 
 音声ファイルは**再生開始位置と再生割合**も決められます。読み込んだ波形は画面
 で確認できます。
@@ -80,14 +108,45 @@ FEEDBACK** のスイッチで切り替えて 1 つずつ出します（3.6.3 か
 
 | つまみ | 内容 | オートメーション |
 | --- | --- | --- |
-| **WS** | オペレータの波形。73 種。31 番が PCM、15 番が `.wt`、23 番が `.wt2` | [`OPZX7_OP[0-7]_WS`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-ws) |
+| **WS** | オペレータの波形。74 種。31 番が PCM、15 番が `.wt`、23 番が `.wt2`、73 番が [PSG/SSG](#psgssg-の波形) | [`OPZX7_OP[0-7]_WS`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-ws) |
 | **P.OFFSET** | PCM の頭出し（ミリ秒） | [`OPZX7_OP[0-7]_PCM_OFFSET`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-offset) |
 | **P.RATIO** | PCM の再生の速さ | [`OPZX7_OP[0-7]_PCM_RATIO`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-ratio) |
+| **等速** | どのキーでも素材の速さのまま鳴らす（下の説明） | [`OPZX7_OP[0-7]_PCM_FIXED_SPEED`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-fixed-speed) |
+| **音色モード** | 切り出した範囲を 1 周期の音色とみなして鳴らす（下の説明） | [`OPZX7_OP[0-7]_PCM_TONE`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-tone) |
+| **端折り方** | 音色モードで、長い素材を 1 周期へ収めるやり方。7 種 | [`OPZX7_OP[0-7]_PCM_TONE_FIT`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-tone-fit) |
 | **1秒モード** | 切り出した範囲を 1 秒の音にまとめてから鳴らす（下の説明） | [`OPZX7_OP[0-7]_PCM_ONE_SEC`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec) |
 | **長いとき** | 範囲が 1 秒より長いときのまとめ方。間引き / スライス | [`OPZX7_OP[0-7]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-long) |
 | **短いとき** | 範囲が 1 秒より短いときのまとめ方。拡張 / 繰り返し / 無音 | [`OPZX7_OP[0-7]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-pcm-one-sec-short) |
 | **Loop Point Enable** | PCM の繰り返しを使う | [`OPZX7_OP[0-7]_LOOPPOINT_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-looppoint-en) |
 | **LP.START / LP.END** | 繰り返す範囲。全体を 0.0〜1.0 とした位置 | [`OPZX7_OP[0-7]_LOOPPOINT_ST`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-looppoint-st) |
+
+#### 等速
+
+**等速**を入れると、どのキーを押しても素材の速さのまま鳴らします（**独自**・4.5.0 から）。キャリアでも
+モジュレータでも効きます。**FIX** を入れているときは FIX が優先し、**音色モード**のあいだは使えません。
+
+#### 音色モード
+
+**音色モード**を入れると、P.OFFSET / P.RATIO で切り出した範囲を **1 つの音色**（1 周期）とみなし、
+押したキーの高さで繰り返します（**独自**・4.5.0 から）。440Hz のキーなら 1 秒に 440 回です。初期値は
+切です。
+
+1 周期に入りきらない長い素材は、**端折り方**で収め方を選びます。
+
+| 端折り方 | 内容 | 向いている素材 |
+| --- | --- | --- |
+| **間引き**（初期値） | 範囲全体を 1 周期へ縮める | 短い波形 |
+| **スライス** | 素材の速さのまま、頭から 1 周期に入るだけを使う | 頭の質感を使いたいもの |
+| **圧縮(平均値)** | 縮めるときに平均をとる。丸い音になる | 雑音の多いもの |
+| **圧縮(中央値)** | 縮めるときに中央の値をとる。平均より芯が残る | とがった雑音のあるもの |
+| **ピーク** | 縮めるときに、いちばん大きい値をとる。明るくざらつく | アタックの強いもの |
+| **周期平均** | 素材の中の周期を見つけ、重ねて平均する | 声・弦などの伸びる音 |
+| **倍音抽出** | 倍音の強さを調べ、正弦波を足して作り直す。折り返しの雑音が出ない | 音程のある音 |
+
+- 周期平均は、周期が見つからない素材（ドラムなど）では圧縮(平均値)と同じになります
+- 圧縮(平均値) から下の 5 つは、鍵を押したときに波形を作ります。鳴っているあいだに P.OFFSET などを
+  動かしても、効くのは次に押した音からです
+- 音色モードのあいだは、ループの設定と**等速**・**1秒モード**は使えません
 
 #### 1秒モード
 
@@ -107,10 +166,30 @@ FEEDBACK** のスイッチで切り替えて 1 つずつ出します（3.6.3 か
 
 1秒モードのあいだは **Loop Point Enable**・**LP.START / LP.END**・**CNT** は使えません（薄く表示されます）。**音色モード**を入れているあいだは、1秒モードとまとめ方は使えません（音色モードが優先します）。
 
+#### PSG/SSG の波形
+
+**WS** で「**73 ★★ PSG/SSG**」を選ぶと、そのオペレータを [SSG チャンネル](/2686V-v4-Manual/chips/ssg/)と
+同じ波形（矩形波 / 三角波・ノコギリ波 + ノイズ）で鳴らします（**独自**・4.5.0 から）。FM の変調も
+掛かります。
+
+選んでいるあいだ、WAVE SHAPE の下に次の区分が並びます。どれもオペレータごとに持ちます。
+
+| 区分 | 内容 |
+| --- | --- |
+| **FORM** | 波形の種類・トーンとノイズの量・ノイズの高さ・MIX |
+| **OPTIONAL** | SPEED と、波形を止める HOLD |
+| **DUTY** / **DUTY RATIO ENVELOPE** | デューティ比と、その動き（FORM が `0: Pulse` のとき） |
+| **TRIANGLE / SAW** / **PEAK RATIO ENVELOPE** | 頂点の位置と、その動き（FORM が `1: Triangle / Saw` のとき） |
+| **NOISE** | More Real FC |
+
+つまみの意味は [SSG チャンネル](/2686V-v4-Manual/chips/ssg/) と同じです。区分の見出しの右クリックから、
+区分ごとにコピー・貼り付け・読み込み・書き出しができます。FORM のファイル（`.toneNoise`）と
+エンベロープのファイル（`.dutyEnv` / `.peakEnv`）は、SSG チャンネルと行き来できます。
+
 ### AMP ENV
 
 オペレータごとの音量エンベロープです。**MA-7 準拠**で、切り替えると実数でも
-設定できます。**KOR / XOF / Bypass** の独自オプションが付きます。
+設定できます。**KOR / XOF / Bypass / AL** の独自オプションが付きます。
 
 
 #### Register Mode の切り替え
@@ -150,7 +229,11 @@ FEEDBACK** のスイッチで切り替えて 1 つずつ出します（3.6.3 か
 | **SUS** | キーオフのあとも音を保つ | [`OPZX7_OP[0-7]_SUS`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-sus) |
 | **XOF** | RR を無視して減衰させない（**独自**） | [`OPZX7_OP[0-7]_XOF`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-xof) |
 | **KOR** | 鍵を離しても、指定の時間まで減衰させない（**独自**） | [`OPZX7_OP[0-7]_KOR`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-kor) |
+| **USE AL** / **AL** | アタックの登り着く先を AL にする（**独自**・4.5.0 から）。「SHOW AL」で出します | [`OPZX7_OP[0-7]_AL_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-al-en) / [`OPZX7_OP[0-7]_AL`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-al) |
 | **Bypass** | このオペレータの音量エンベロープを通さない（**独自**） | [`OPZX7_OP[0-7]_AMP_BYPASS`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-amp-bypass) |
+
+AL は 0.0〜1.0 で、そこから SL へ向かいます。レートの速さは変わらないので、AL が低いほど早く
+登り終えます。
 
 ### MUL / DET
 
@@ -276,6 +359,12 @@ OPM と同じ系統の記号を受け付けます。`AR` `D1R` `D1L` `D2R` `RR` 
 `MUL` `MASK` `DT1`（`DT` / `DTO`）`DT2`（`DTT`）。
 
 書き方は [MML 入力](/2686V-v4-Manual/reference/mml/) を参照してください。
+
+## 処理の重さ
+
+出力へ届かないオペレータは計算しません（4.5.0 から）。使わないオペレータを外しておくと、その分
+軽くなります。それでも重いときは、SETTINGS の
+[負荷を減らす](/2686V-v4-Manual/guide/screen/#負荷を減らす)設定を使ってください。
 
 ## オートメーション
 

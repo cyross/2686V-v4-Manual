@@ -93,12 +93,37 @@ The four knobs that follow mix grit into the loaded sound (**ours**).
 | **CNT** | How many times to go round LP.START–LP.END before moving on. 0 means forever | [`ADPCMP_SLOT[0-31]_LOOPPOINT_CNT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-cnt) |
 | **P.OFFSET** | Where to start, in milliseconds | [`ADPCMP_SLOT[0-31]_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-offset) |
 | **P.RATIO** | How much of the remaining length to play | [`ADPCMP_SLOT[0-31]_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-ratio) |
+| **Tone mode** | Play the cut-out range as one cycle of a tone (see below) | [`ADPCMP_SLOT[0-31]_PCM_TONE`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-tone) |
+| **Fit** | How tone mode fits long material into one cycle. 7 ways | [`ADPCMP_SLOT[0-31]_PCM_TONE_FIT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-tone-fit) |
 | **1 sec mode** | Fit the cut-out range into a one-second sound before playing it (see below) | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec) |
 | **If longer** | How a range longer than one second is fitted: Decimate / Slice | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-long) |
 | **If shorter** | How a range shorter than one second is fitted: Stretch / Repeat / Silence | [`ADPCMP_SLOT[0-31]_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-pcm-one-sec-short) |
 | **LOOP** | Repeat the whole file | [`ADPCMP_SLOT[0-31]_LOOP`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-loop) |
 | **Loop Point Enable** | Set the stretch that repeats | [`ADPCMP_SLOT[0-31]_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-en) |
 | **LP.START / LP.END** | That stretch, as 0.0–1.0 across the whole | [`ADPCMP_SLOT[0-31]_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/adpcmplus/#adpcmp-slot-0-31-looppoint-st) |
+
+#### Tone mode
+
+With **Tone mode** on, the range cut out by P.OFFSET / P.RATIO is taken as **one tone (one cycle)** and
+repeated at the pitch of the key (**original**, from 4.5.0): 440 times a second for a 440 Hz key. Off by
+default.
+
+**Fit** decides how material too long for one cycle is made to fit.
+
+| Fit | What it does | Good for |
+| --- | --- | --- |
+| **Decimate** (default) | Shrinks the whole range into one cycle | Short waveforms |
+| **Slice** | Keeps the material's speed and uses only as much from the start as fits in one cycle | Material whose opening texture you want |
+| **Compress (mean)** | Takes the mean while shrinking. Rounder | Noisy material |
+| **Compress (median)** | Takes the median while shrinking. Keeps more of the core than the mean | Material with spiky noise |
+| **Peak** | Takes the largest value while shrinking. Bright and rough | Material with a strong attack |
+| **Cycle average** | Finds the cycles in the material, stacks them and averages | Sustained sounds such as voice and strings |
+| **Harmonics** | Measures the strength of the overtones and rebuilds the wave from sines. No aliasing noise | Pitched sounds |
+
+- On material with no cycle to find (drums and so on), Cycle average works the same as Compress (mean)
+- The five from Compress (mean) down build the waveform when the key is pressed. Moving P.OFFSET and so on
+  while a note plays takes effect from the next note
+- While tone mode is on, the loop settings (**LOOP** included) and **1 sec mode** are unavailable
 
 #### 1 sec mode
 

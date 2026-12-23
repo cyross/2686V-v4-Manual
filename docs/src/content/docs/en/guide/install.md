@@ -23,7 +23,7 @@ A working folder is created under your Documents folder:
 (Documents)\2686V\
 ```
 
-**All twelve plugins share this folder.** Presets, settings and any parameter
+**All thirteen plugins share this folder.** Presets, settings and any parameter
 files you export are kept underneath it. See
 [Formats and locations](/2686V-v4-Manual/en/files/format/) for what goes where.
 
@@ -43,7 +43,7 @@ settings) asks:
 Either way, it can be switched later with **"Simple view"** on the SETTINGS
 tab. Simple view only hides some sections; the sound does not change.
 
-The default settings file (`init.settings.json`) is shared by all twelve
+The default settings file (`init.settings.json`) is shared by all thirteen
 plugins, so answering in one means the others will not ask. If the window is
 closed before answering, no file is written and the question comes back the
 next time it opens.

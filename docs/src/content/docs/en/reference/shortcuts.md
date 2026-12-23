@@ -30,7 +30,8 @@ On a Mac, **Command** stands in for **Ctrl**. The plugin sorts that out for you.
 | **Ctrl** + **1**–**8** | move TARGET to that operator |
 
 The numeric keypad works too. The number of operators varies by channel, so
-pressing the number of an operator that isn't there does nothing.
+pressing the number of an operator that isn't there does nothing. On OP24 the
+numbers reach OP1 to OP8 only.
 
 For the notation, see [MML input](/2686V-v4-Manual/en/reference/mml/).
 
@@ -69,6 +70,32 @@ Drag with nothing held and you draw freely, with no stepping.
 WT2's values are already stepped by nature, so it has no modifier snapping. You
 choose the number of steps on screen.
 :::
+
+## 3D waveform view
+
+These work while the [3D waveform view](/2686V-v4-Manual/en/guide/screen/#3d-waveform-view) window is selected (from 4.5.0).
+
+| Key | What it does |
+| --- | --- |
+| **Space** | pause and resume |
+| **Ctrl** + **↑** / **↓** | raise / lower the V zoom by 0.1 |
+| **Ctrl** + **→** / **←** | raise / lower the V zoom by 1.0 |
+| **Ctrl** + **Q** | put the V zoom back to x1 |
+
+## Build process preview
+
+These work while the [build process preview](/2686V-v4-Manual/en/guide/screen/#build-process-preview) window is selected
+(from 4.5.0). They do nothing while you are typing a number.
+
+| Key | What it does |
+| --- | --- |
+| **Space** | play and pause |
+| **R** | switch the loop on or off |
+| **0** | go back to the top |
+| **→** / **←** | step forward / back one frame |
+| **Shift** + **→** / **←** | step forward / back ten frames |
+| **Ctrl** + **→** / **←** | raise / lower the view zoom by 1.0 |
+| **Ctrl** + **Q** | put the view zoom back to x1 |
 
 ## In dialogs
 

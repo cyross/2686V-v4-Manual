@@ -35,23 +35,17 @@ There are four tabs: **FX / SETTINGS / COLORS / ABOUT**. There are no sound-chip
 tabs because nothing generates sound, and no PRESET tab because there is no
 patch to store.
 
-The FX tab lays everything out in a single horizontal row. Leftmost is
-**Effector** (the global bypass, the output LEVEL, the reset, and the processing order); the
-effect and modulation panels follow to its right. Scroll right to reach them
-all.
+The FX tab lays everything out in a single horizontal row, from the left as follows (from 4.5.0).
+Scroll right to reach it all.
 
-Related effects are stacked in one column, which brings the effects down to
-four columns.
-
-| Column | Stacked effects |
+| Frame | What's in it |
 | --- | --- |
-| 1 | Filter / 3-band EQ |
-| 2 | Tremolo / Vibrato / Noise reduction |
-| 3 | Bit crusher / PCM bit crusher |
-| 4 | Delay / Reverb / SFC echo |
+| **Main** | The global bypass, the output LEVEL, the reset, the processing order and Key assign |
+| **Effects** | Every effect. Each has a section, listed **in the order they run** |
+| Modulation panels | [Modulating the output](#modulating-the-output), in several columns |
 
-The grouping is by kind and **has nothing to do with the processing order**,
-which is still set in the Effector list.
+The effect sections all start folded; click a heading to open one. The order is set in the list in
+Main, and the sections rearrange on the spot when you change it.
 
 ## The effects (10 of them)
 
@@ -98,7 +92,7 @@ return. Touch no keys and nothing is applied — the audio passes straight
 through.
 
 By default any key drives everything (**Single key**). Set **Key assign** in the
-Effects frame to **Customize** and you can pick **a key per target** — AMP ENV on
+Main frame to **Customize** and you can pick **a key per target** — AMP ENV on
 C3, PITCH ENV on D3, and so on. See
 [Key assign](/2686V-v4-Manual/en/fx/mod/#key-assign--which-key-drives-the-modulation) for details.
 
@@ -131,7 +125,7 @@ C3, PITCH ENV on D3, and so on. See
 
 ### Switching them on and off
 
-The leftmost **Effector** panel carries four switches. Like every other effect
+The leftmost **Main** panel carries four switches. Like every other effect
 here they are **bypasses** — tick one to take it out of the path.
 
 - Bypass envelopes
@@ -141,7 +135,7 @@ here they are **bypasses** — tick one to take it out of the path.
 
 Each individual feature has its own switch inside its own panel.
 
-The Effects frame also holds **Key assign**, which decides which key drives
+The Main frame also holds **Key assign**, which decides which key drives
 which modulation.
 
 ## How the pitch is moved

@@ -1,11 +1,11 @@
 ---
 title: Choosing a plugin
-description: How the twelve plugins differ
+description: How the thirteen plugins differ
 sidebar:
   order: 1
 ---
 
-The series has twelve plugins. **Eleven are instruments** that make sound; the
+The series has thirteen plugins. **Twelve are instruments** that make sound; the
 remaining one, **2686VFX, is an effect** that processes sound you feed it.
 
 Among the instruments, the plugins differ **only in which tabs they carry.**
@@ -18,7 +18,7 @@ put at the right ([Reading the screen](/2686V-v4-Manual/en/guide/screen/)).
 | --- | --- | --- |
 | Everything | When in doubt | 2686V / 2686VLight |
 | Period layouts | Writing in the sound of a particular board | 26V / 86V |
-| FM in depth | Trying routings no real chip could do | OPZX7S |
+| FM in depth | Trying routings no real chip could do | OPZX7S / OP24V |
 | One part at a time | Covering a single part of a track | OPNV / OPLV / OPMV / WTV / PCMV / PULSEV |
 | Processing only | No instrument needed, just the effects | 2686VFX |
 
@@ -27,25 +27,26 @@ The narrower plugins exist for exactly that: reach for one per part.
 
 ## Everything, and the period layouts
 
-| Tab | <img src="/2686V-v4-Manual/logos/2686V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686V | <img src="/2686V-v4-Manual/logos/2686VLight.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VLight | <img src="/2686V-v4-Manual/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />26V | <img src="/2686V-v4-Manual/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />86V | <img src="/2686V-v4-Manual/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPZX7S |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| OPNA | ✔ | ✔ | — | ✔ | — |
-| OPN | ✔ | ✔ | ✔ | — | — |
-| OPL | ✔ | ✔ | — | — | — |
-| OPL3 | ✔ | ✔ | — | — | — |
-| OPM | ✔ | ✔ | — | — | — |
-| OPZX7 | ✔ | ✔ | — | — | ✔ |
-| SSG | ✔ | ✔ | ✔ | ✔ | — |
-| WT | ✔ | ✔ | — | — | — |
-| WT2 | ✔ | ✔ | — | — | — |
-| WT+ | ✔ | ✔ | — | — | — |
-| RHYTHM | ✔ | ✔ | — | ✔ (6 pads) | — |
-| ADPCM | ✔ | ✔ | — | ✔ (PCM) | — |
-| ADPCM+ | ✔ | ✔ | — | — | — |
-| BEEP | ✔ | ✔ | — | — | — |
-| FX (pane) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| CURVE | ✔ | — | — | — | ✔ |
-| PRESET / SETTINGS / COLORS / ABOUT | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Tab | <img src="/2686V-v4-Manual/logos/2686V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686V | <img src="/2686V-v4-Manual/logos/2686VLight.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VLight | <img src="/2686V-v4-Manual/logos/26V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />26V | <img src="/2686V-v4-Manual/logos/86V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />86V | <img src="/2686V-v4-Manual/logos/OPZX7S.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OPZX7S | <img src="/2686V-v4-Manual/logos/OP24V.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />OP24V |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| OPNA | ✔ | ✔ | — | ✔ | — | — |
+| OPN | ✔ | ✔ | ✔ | — | — | — |
+| OPL | ✔ | ✔ | — | — | — | — |
+| OPL3 | ✔ | ✔ | — | — | — | — |
+| OPM | ✔ | ✔ | — | — | — | — |
+| OPZX7 | ✔ | ✔ | — | — | ✔ | — |
+| OP24 | — | — | — | — | — | ✔ |
+| SSG | ✔ | ✔ | ✔ | ✔ | — | — |
+| WT | ✔ | ✔ | — | — | — | — |
+| WT2 | ✔ | ✔ | — | — | — | — |
+| WT+ | ✔ | ✔ | — | — | — | — |
+| RHYTHM | ✔ | ✔ | — | ✔ (6 pads) | — | — |
+| ADPCM | ✔ | ✔ | — | ✔ (PCM) | — | — |
+| ADPCM+ | ✔ | ✔ | — | — | — | — |
+| BEEP | ✔ | ✔ | — | — | — | — |
+| FX (pane) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| CURVE | ✔ | — | — | — | ✔ | ✔ |
+| PRESET / SETTINGS / COLORS / ABOUT | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 ### Which one to pick
 
@@ -58,6 +59,8 @@ The narrower plugins exist for exactly that: reach for one per part.
   rhythm section has **6 pads instead of 8**. When you want to work within the
   original hardware's limits, nothing extra gets in the way
 - **OPZX7S** — when you want to focus on OPZX7. **Curve editing is standard**
+- **[OP24V](/2686V-v4-Manual/en/plugins/op24v/)** — our own FM, OPZX7 widened to 24 operators. When you want to wire
+  everything in the matrix. It is heavier for it
 
 ## One part at a time
 
@@ -99,7 +102,7 @@ curve editing.**
 audio you feed into it.** It is the FX tab from the instruments, lifted out so
 you can use it on its own.
 
-| | The eleven instruments | <img src="/2686V-v4-Manual/logos/2686VFX.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VFX | |
+| | The twelve instruments | <img src="/2686V-v4-Manual/logos/2686VFX.png" alt="" width="28" height="28" style="vertical-align:middle;" /><br />2686VFX | |
 | --- | :---: | :---: | :---: |
 | Kind | Instrument (synth) | Effect | |
 | Audio input | none | stereo | |
@@ -111,7 +114,7 @@ you can use it on its own.
 See [2686VFX (the effect)](/2686V-v4-Manual/en/plugins/fx-plugin/) for details.
 
 :::note
-Preset extensions differ per plugin, so another plugin's presets don't appear in
+Preset extensions differ per plugin (only OP24V shares OPZX7S's), so another plugin's presets don't appear in
 the list. **FX order and FX parameter files are shared**, though, and move
 freely between the instruments and 2686VFX. See
 [File formats and locations](/2686V-v4-Manual/en/files/format/).

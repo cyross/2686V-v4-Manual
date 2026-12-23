@@ -12,22 +12,23 @@ A list of what is included, and which plugin carries it.
 
 ## Channels (sound chips)
 
-| Channel | What it is | 2686V | 2686VLight | 26V | 86V | OPZX7S |
-| --- | --- | :---: | :---: | :---: | :---: | :---: |
-| OPNA | FM, with hardware LFO and the SSG hardware envelope | ✔ | ✔ | — | ✔ | — |
-| OPN | FM, with the N88-BASIC software LFO | ✔ | ✔ | ✔ | — | — |
-| OPL | FM, with a hardware LFO per operator | ✔ | ✔ | — | — | — |
-| OPL3 | FM, with original algorithms (2OPx2) added | ✔ | ✔ | — | — | — |
-| OPM | FM, with the OPP key scale added | ✔ | ✔ | — | — | — |
-| OPZX7 | an original modern FM chip, up to 8 operators | ✔ | ✔ | — | — | ✔ |
-| SSG | square, triangle and noise | ✔ | ✔ | ✔ | ✔ | — |
-| WT | wave memory, set as real numbers | ✔ | ✔ | — | — | — |
-| WT2 | wave memory, set in steps | ✔ | ✔ | — | — | — |
-| WT+ | switching between wave memories (up to 32) | ✔ | ✔ | — | — | — |
-| RHYTHM | drum machine, 8 pads (6 on 86V) | ✔ | ✔ | — | ✔ | — |
-| ADPCM | a sampler for one audio file (called PCM on 86V) | ✔ | ✔ | — | ✔ | — |
-| ADPCM+ | switched playback of audio files (up to 32) | ✔ | ✔ | — | — | — |
-| BEEP | the beeper | ✔ | ✔ | — | — | — |
+| Channel | What it is | 2686V | 2686VLight | 26V | 86V | OPZX7S | OP24V |
+| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| OPNA | FM, with hardware LFO and the SSG hardware envelope | ✔ | ✔ | — | ✔ | — | — |
+| OPN | FM, with the N88-BASIC software LFO | ✔ | ✔ | ✔ | — | — | — |
+| OPL | FM, with a hardware LFO per operator | ✔ | ✔ | — | — | — | — |
+| OPL3 | FM, with original algorithms (2OPx2) added | ✔ | ✔ | — | — | — | — |
+| OPM | FM, with the OPP key scale added | ✔ | ✔ | — | — | — | — |
+| OPZX7 | an original modern FM chip, up to 8 operators | ✔ | ✔ | — | — | ✔ | — |
+| OP24 | an original FM chip, 24 operators wired in a matrix | — | — | — | — | — | ✔ |
+| SSG | square, triangle and noise | ✔ | ✔ | ✔ | ✔ | — | — |
+| WT | wave memory, set as real numbers | ✔ | ✔ | — | — | — | — |
+| WT2 | wave memory, set in steps | ✔ | ✔ | — | — | — | — |
+| WT+ | switching between wave memories (up to 32) | ✔ | ✔ | — | — | — | — |
+| RHYTHM | drum machine, 8 pads (6 on 86V) | ✔ | ✔ | — | ✔ | — | — |
+| ADPCM | a sampler for one audio file (called PCM on 86V) | ✔ | ✔ | — | ✔ | — | — |
+| ADPCM+ | switched playback of audio files (up to 32) | ✔ | ✔ | — | — | — | — |
+| BEEP | the beeper | ✔ | ✔ | — | — | — | — |
 
 :::note
 2686VFX has no channels, because it makes no sound.
@@ -39,7 +40,7 @@ Available on every channel, operator and rhythm pad.
 
 | Name | Target | What it does |
 | --- | --- | --- |
-| AMP ENV | level | ADSR, with the original KOR / XOF / bypass options |
+| AMP ENV | level | ADSR, with the original KOR / XOF / bypass / AL options |
 | SSG HW AMP ENV | level | the hardware envelope, plus original waveforms and a settable range |
 | SSG SW ENV256 | level | up to 256 steps |
 | PITCH ENV | pitch | 3-tap, ±4800 cents |
@@ -47,6 +48,9 @@ Available on every channel, operator and rhythm pad.
 | SSG HW PITCH ENV | pitch | the SSG HW AMP ENV shapes pointed at pitch, ±4800 cents |
 | WT PITCH MOD | pitch | modulation from wave memory: FDS / WS / PCE |
 | WT AMP MOD | level | the same modulation shapes pointed at level, swinging between MIN and MAX |
+
+The SSG envelopes, TAP AMP / PITCH SEQUENCER and UNISON/HARMONY support
+[patterns](/2686V-v4-Manual/en/chips/common/#patterns), holding up to 32 sets of settings.
 
 ## Other sound-shaping
 
@@ -57,11 +61,11 @@ Available on every channel, operator and rhythm pad.
 | Unison / harmony | up to 8 voices, with detune, spread and the pseudo fast arpeggio |
 | Sound effect mode | provided per channel |
 | MML input | per operator |
-| Curve editing | pick from 30-plus ways a value can change (2686V / OPZX7S only) |
+| Curve editing | pick from 30-plus ways a value can change (every instrument except 2686VLight / 26V / 86V) |
 
 ## Effects (FX)
 
-| Effect | The eleven instruments | 2686VFX |
+| Effect | The twelve instruments | 2686VFX |
 | --- | :---: | :---: |
 | Filter | ✔ | ✔ |
 | 3-band EQ | ✔ | ✔ |
@@ -99,6 +103,7 @@ to the output itself, driven from a MIDI keyboard. See
 | Pitch bend | from a MIDI keyboard |
 | Modulation | from a MIDI keyboard |
 | Headroom | the reserved gain can be changed |
+| Reducing the load | splits voices across CPU threads; OPZX7 and OP24 can also limit features or use a GPU. [Switched in SETTINGS](/2686V-v4-Manual/en/guide/screen/#reducing-the-load) |
 | When MUL/DET and FIX apply | at key-on (default) or while notes play, chosen in SETTINGS |
 | Automation | covers every parameter |
 
@@ -111,8 +116,11 @@ to the output itself, driven from a MIDI keyboard. See
 | COLORS | change each colour; pick from the palettes of the era |
 | Presets | save and load, with favourites, history, filtered search and a format filter |
 | Parameter I/O | per channel, operator, pad or envelope |
+| MIDI settings | save and load; the defaults are used at launch |
 | File format | `JSON` and `YAML`, switchable in the settings |
 | Waveform preview | see loaded audio, wave memory and envelopes on screen |
+| [3D waveform view](/2686V-v4-Manual/en/guide/screen/#3d-waveform-view) | shows the slots of wave memory, and how frequencies and waveforms change, in depth |
+| [Build process preview](/2686V-v4-Manual/en/guide/screen/#build-process-preview) | shows how the waveform is built, stage by stage |
 
 :::note
 2686VFX has no PRESET tab. To keep a set of settings, use your DAW's own plugin

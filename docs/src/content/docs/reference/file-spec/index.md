@@ -54,6 +54,9 @@ sidebar:
 | [`.lfoN88.json`](/2686V-v4-Manual/reference/file-spec/lfon88/) | N88 LFO |
 | [`.lfoOpm.json`](/2686V-v4-Manual/reference/file-spec/lfoopm/) | OPM LFO |
 | [`.lfoOpl.json`](/2686V-v4-Manual/reference/file-spec/lfoopl/) | OPL LFO |
+| [`.midiParam.json`](/2686V-v4-Manual/reference/file-spec/midiparam/) | MIDI の設定（4.5.0 から） |
+| [`.algmatrix.json`](/2686V-v4-Manual/reference/file-spec/algmatrix/) | アルゴリズムマトリックス（4.5.0 から） |
+| [`.ssgDuty.json` など](/2686V-v4-Manual/reference/file-spec/ssgwave/) | オペレータの PSG/SSG の波形（4.5.0 から） |
 
 ## チャンネルのファイル
 
@@ -64,7 +67,7 @@ sidebar:
 | [`.param.opl.json`](/2686V-v4-Manual/reference/file-spec/param-opl/) | OPL チャンネル |
 | [`.param.opl3.json`](/2686V-v4-Manual/reference/file-spec/param-opl3/) | OPL3 チャンネル |
 | [`.param.opm.json`](/2686V-v4-Manual/reference/file-spec/param-opm/) | OPM チャンネル |
-| [`.param.opzx7s.json`](/2686V-v4-Manual/reference/file-spec/param-opzx7s/) | OPZX7 チャンネル |
+| [`.param.opzx7s.json`](/2686V-v4-Manual/reference/file-spec/param-opzx7s/) | OPZX7 チャンネル（OP24V の OP24 も同じ拡張子） |
 | [`.param.ssg.json`](/2686V-v4-Manual/reference/file-spec/param-ssg/) | SSG チャンネル |
 | [`.param.wt.json`](/2686V-v4-Manual/reference/file-spec/param-wt/) | 波形メモリ チャンネル |
 | [`.param.wt2.json`](/2686V-v4-Manual/reference/file-spec/param-wt2/) | 波形メモリ 2 チャンネル |

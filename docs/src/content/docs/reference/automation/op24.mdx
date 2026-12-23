@@ -1,0 +1,17 @@
+---
+title: OP24
+description: OP24 のオートメーション一覧
+sidebar:
+  order: 7
+---
+
+import ParameterTable from '../../../../components/ParameterTable.astro';
+
+**OP24V** が DAW へ出すパラメータのうち、OP24 の音源のものです。ID は OPZX7 と同じ作りで、
+先頭が `OPZX7_` ではなく `OP24_` になります。オペレータは `OP0`〜`OP23` の 24 個です。
+
+FX と全体の設定は、ほかの音源のプラグインと同じです
+（[FX](/2686V-v4-Manual/reference/automation/fx/)・[全体](/2686V-v4-Manual/reference/automation/global/)）。
+ただし、MonoPhonic（`MONO_MODE`）の初期値だけは OP24V では False です。
+
+<ParameterTable group="OP24" lang="ja" plugin="OP24V" />

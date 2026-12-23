@@ -43,11 +43,36 @@ On 86V, to match the 86, this channel is named **PCM** and its quality defaults 
 | **LOOP** | Repeat the whole file | [`ADPCM_LOOP`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-loop) |
 | **P.OFFSET** | Where playback starts (ms) | [`ADPCM_PCM_OFFSET`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-offset) |
 | **P.RATIO** | How fast it plays | [`ADPCM_PCM_RATIO`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-ratio) |
+| **Tone mode** | Play the cut-out range as one cycle of a tone (see below) | [`ADPCM_PCM_TONE`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-tone) |
+| **Fit** | How tone mode fits long material into one cycle. 7 ways | [`ADPCM_PCM_TONE_FIT`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-tone-fit) |
 | **1 sec mode** | Fit the cut-out range into a one-second sound before playing it (see below) | [`ADPCM_PCM_ONE_SEC`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-one-sec) |
 | **If longer** | How a range longer than one second is fitted: Decimate / Slice | [`ADPCM_PCM_ONE_SEC_LONG`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-one-sec-long) |
 | **If shorter** | How a range shorter than one second is fitted: Stretch / Repeat / Silence | [`ADPCM_PCM_ONE_SEC_SHORT`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-pcm-one-sec-short) |
 | **Loop Point Enable** | Set the range that repeats | [`ADPCM_LOOPPOINT_EN`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-looppoint-en) |
 | **LP.START / LP.END** | That range, as a position from 0.0 to 1.0 of the whole | [`ADPCM_LOOPPOINT_ST`](/2686V-v4-Manual/en/reference/automation/adpcm/#adpcm-looppoint-st) |
+
+#### Tone mode
+
+With **Tone mode** on, the range cut out by P.OFFSET / P.RATIO is taken as **one tone (one cycle)** and
+repeated at the pitch of the key (**original**, from 4.5.0): 440 times a second for a 440 Hz key. Off by
+default.
+
+**Fit** decides how material too long for one cycle is made to fit.
+
+| Fit | What it does | Good for |
+| --- | --- | --- |
+| **Decimate** (default) | Shrinks the whole range into one cycle | Short waveforms |
+| **Slice** | Keeps the material's speed and uses only as much from the start as fits in one cycle | Material whose opening texture you want |
+| **Compress (mean)** | Takes the mean while shrinking. Rounder | Noisy material |
+| **Compress (median)** | Takes the median while shrinking. Keeps more of the core than the mean | Material with spiky noise |
+| **Peak** | Takes the largest value while shrinking. Bright and rough | Material with a strong attack |
+| **Cycle average** | Finds the cycles in the material, stacks them and averages | Sustained sounds such as voice and strings |
+| **Harmonics** | Measures the strength of the overtones and rebuilds the wave from sines. No aliasing noise | Pitched sounds |
+
+- On material with no cycle to find (drums and so on), Cycle average works the same as Compress (mean)
+- The five from Compress (mean) down build the waveform when the key is pressed. Moving P.OFFSET and so on
+  while a note plays takes effect from the next note
+- While tone mode is on, the loop settings (**LOOP** included) and **1 sec mode** are unavailable
 
 #### 1 sec mode
 

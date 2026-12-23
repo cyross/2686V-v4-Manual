@@ -42,6 +42,11 @@ sidebar:
 | `speed` | 小数 | 0.0001 〜 100 | 1 |
 | `pcmOffset` | 小数 | 0 〜 2000 | 0 |
 | `pcmRatio` | 小数 | 0.05 〜 1 | 1 |
+| `pcmTone` | 真偽 | false / true | false |
+| `pcmToneFit` | 整数 | 0 〜 6（選択肢の番号） | 0 |
+| `pcmOneSec` | 真偽 | false / true | false |
+| `pcmOneSecLong` | 整数 | 0 〜 1（選択肢の番号） | 0 |
+| `pcmOneSecShort` | 整数 | 0 〜 2（選択肢の番号） | 0 |
 | `loopPointEnable` | 真偽 | false / true | false |
 | `loopPointStart` | 小数 | 0 〜 0.999999 | 0 |
 | `loopPointEnd` | 小数 | 1e-06 〜 1 | 1 |

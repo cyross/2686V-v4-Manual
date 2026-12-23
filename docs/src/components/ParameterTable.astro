@@ -6,11 +6,12 @@
 //
 // オペレータやパッドのように番号だけが違うものは 1 行へまとめる。
 // そのまま並べると、リズムだけで 1,381 行になって読めない。
-import { rowsOf, parametersOf, type Group } from '../lib/parameters';
+import { rowsOf, parametersOf, type Group, type Plugin } from '../lib/parameters';
 
 interface Props {
 	group: Group;
 	lang?: 'ja' | 'en';
+	plugin?: Plugin;
 }
 
 const { group, lang = 'ja', plugin = '2686V' } = Astro.props;
@@ -22,7 +23,7 @@ const rows = rowsOf(group, lang, plugin);
 // 英数字以外をハイフンへ寄せて目表記にする。
 const anchorOf = (id: string) =>
 	id.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-const actual = parametersOf(group).length;
+const actual = parametersOf(group, plugin).length;
 
 const head = lang === 'ja'
 	? { name: 'オートメーション名', id: 'ID', type: '型', range: '範囲', def: '初期値', note: '備考' }

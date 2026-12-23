@@ -33,7 +33,7 @@ They run left to right. Which ones you get depends on the plugin (see
 ### Sound chip tabs
 
 OPNA / OPN / OPL / OPL3 / OPM / OPZX7S / SSG / WT / WT2 / WT+ / RHYTHM /
-ADPCM / ADPCM+ / BEEP
+ADPCM / ADPCM+ / BEEP (OP24 on OP24V)
 
 **Only the chip on the open tab sounds.** To layer them, use separate DAW
 tracks.
@@ -45,7 +45,7 @@ distinguishable at a glance.
 
 | Tab | What's there |
 | --- | --- |
-| **ADV** | curve editing — how a value changes over time (2686V / OPNV / OPLV / OPM / OPZX7S / PULSEV / WTV / PCMV) |
+| **ADV** | curve editing — how a value changes over time (2686V / OPNV / OPLV / OPMV / OPZX7S / OP24V / PULSEV / WTV / PCMV) |
 | **PRESET** | saving and loading presets, favourites, history, filtering by format and channel |
 | **SETTINGS** | behaviour, folder locations, file format |
 | **COLORS** | changing the interface colours |
@@ -140,6 +140,53 @@ enabled while either side is on.
 
 Switching the TARGET or loading a preset updates this to match the switches of
 the new target.
+
+### SHOW / HIDE — showing parts of a section
+
+In long sections, the blocks inside are shown and hidden with "**SHOW xxx**" and "**HIDE xxx**"
+buttons (from 4.5.0). While a block is hidden the button is a bright "SHOW"; while it is shown,
+a dark blue "HIDE". **All of them start hidden.** What is shown is not saved, and the sound does
+not change.
+
+| Section | Blocks |
+| --- | --- |
+| AMP ENV (OPZX7 and OP24 operators too) | AL |
+| SSG HW AMP ENV, SSG HW PITCH ENV | HOLD, KEEP, PATTERNS |
+| SSG SW AMP ENV[256], SSG SW PITCH ENV[256], PARAM ENV[256] | SWITCHES, LOOP, RATE, LEVEL, RR, ENDL, PATTERNS (PARAM ENV[256] has no PATTERNS) |
+| WT AMP MOD, WT PITCH MOD | SLOT, HOLD, KEEP |
+| TAP AMP / PITCH / PARAM SEQUENCER | LOOP, PATTERNS (TAP PARAM SEQUENCER has only LOOP) |
+| LFO (OPZX7, OP24) | PM, AM, with HOLD and KEEP inside each |
+| UNISON/HARMONY | ARPEGGIO, PARA-PARAM, PATTERNS |
+| UTILITY | OP IM/EX (PAD IM/EX on RHYTHM), CH IM/EX |
+
+### Clicking a list to pick the TARGET
+
+Click a list of waves, rates, levels and so on, and **what you clicked becomes the TARGET** (from
+4.5.0).
+
+| List | What changes |
+| --- | --- |
+| WAVE MEMORY on WT+, the slots on ADPCM+, the waves of WT AMP MOD and WT PITCH MOD | TARGET (what loading and clearing act on; the SLOT being played does not change) |
+| The rates / levels of a step envelope | R.TARGET / L.TARGET |
+| The sets of TAP PARAM SEQUENCER | S.TARGET |
+
+### Hiding groups and opening sections together
+
+**Right-click** a heading, or a place with nothing in it, for a list that tidies things up in one
+go (from 4.5.0).
+
+| Where you right-click | What appears |
+| --- | --- |
+| A group's heading | "**Hide group**", and a checklist of that group's sections |
+| A place in a group with no section | A checklist of that group's sections |
+| A place in the row of groups with no group | A checklist of the groups |
+
+- In the section checklist, ticking opens a section and unticking folds it. "Open all sections"
+  and "Close all sections" are there too
+- In the group checklist, ticking shows a group and unticking hides it. "Show all groups" and
+  "Hide all groups" are there too
+- Clicking an entry does not close the checklist. **Esc**, or a click outside, closes it
+- Which groups are hidden is saved per tab in the settings file. Hiding one **does not change the sound**
 
 ### Major categories — [[AMP ENV]] / [[PITCH ENV]]
 
@@ -245,7 +292,7 @@ inside is switched off.
 
 ### N88-BASIC(86)-style display
 
-Turn on "Show some FM parameters as in 98 N88-BASIC(86)" in SETTINGS to
+Turn on "Show some FM parameters as in N88-BASIC(86)" in SETTINGS to
 show the FM register knobs **AR / DR / SR / RR / SL / TL** **reversed**, the way
 N88-BASIC(86) numbers them (it starts off).
 
@@ -331,6 +378,59 @@ change it with "V zoom" under the waveform preview heading (double-click for 1x)
 turning the mouse wheel over a scope also changes it. The zoom is saved in the settings file
 (`scopeZoom`).
 
+### 3D waveform view
+
+A separate window that shows the sound being played, or the waves in memory, in depth (from
+4.5.0). "**Open 3D waveform view**" under the oscilloscopes opens and closes it, as does
+[3DV](#the-3dv-and-stages-buttons) at the bottom left.
+
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/wave3d_waterfall.png" alt="The 3D waveform view's waterfall" style="width:600px;" />
+	<figcaption>Waterfall. The sound right now is at the front</figcaption>
+</figure>
+
+"**View**" chooses one of three pictures.
+
+| View | Across | Up | Into the distance |
+| --- | --- | --- | --- |
+| **Wavetable** | one cycle | amplitude | slots (1 at the front) |
+| **Waterfall** | frequency (20 Hz to 20 kHz) | level (-90 to 0 dB) | time (now at the front; about 1.6 seconds) |
+| **3D scope** | one cycle | amplitude | time (now at the front) |
+
+- **Wavetable** is a map of how the tone moves as the slot changes. The slot being played is drawn
+  in a different colour. "**Use**" chooses between WT+ (32 slots), the PITCH MOD and AMP MOD of
+  WT / WT2 (8 slots) and ADPCM+ (32 slots). What the plugin does not have cannot be chosen
+- **Waterfall** and **3D scope** show the sound after the FX. The 3D scope finds the pitch, cuts
+  out one cycle, and shows the pitch at the top right
+
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/wave3d_scope.png" alt="The 3D waveform view's 3D scope" style="width:600px;" />
+	<figcaption>3D scope</figcaption>
+</figure>
+
+| Control | What it does |
+| --- | --- |
+| Pause | Stops the picture so you can look at it |
+| Peak values | Writes values at the peaks and dips of the front line (on Wavetable, of the slot being played). Up to eight; on by default |
+| V zoom | x0.1 to x16. Change it with the knob, the buttons to its right, or the wheel over the picture. Double-click for x1 |
+
+It can be operated with keys too ([keyboard shortcuts](/2686V-v4-Manual/en/reference/shortcuts/#3d-waveform-view)).
+The window's wallpaper is set under "3D waveform preview" in SETTINGS, and its colours with the
+COLORS items starting with `Wave3D.`.
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
+### The 3DV and Stages buttons
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/preview_buttons.png" alt="The MIDI lamp and the 3DV and Stages buttons" />
+	<figcaption>"3DV" and "Stages", right of the MIDI lamp</figcaption>
+</figure>
+
+They sit to the right of the MIDI lamp at the bottom left (from 4.5.0). "3DV" opens and closes the
+3D waveform view, and "Stages" the build process preview. They are there in the smaller views too.
+They appear only while a sound chip tab is open.
+
 ### Build process preview
 
 A separate window that builds the waveform from the current channel's settings and lays out,
@@ -343,7 +443,7 @@ play, and no sound is played. "Delete" removes what was built. While it builds, 
 covered by a loading screen (bouncing bars and "Building the waveform…", from 4.4.1).
 
 The window is not kept on top (from 4.4.1; it always was before). To keep it on top, turn on
-"**Keep the build process preview window always on top**" in SETTINGS (off by default; applies
+"**Keep the build process preview on top**" in SETTINGS (off by default; applies
 straight away to an open window).
 
 #### Building automatically
@@ -360,7 +460,7 @@ real-time).
   (such as step tables), and this window's note pattern, processing and mixed pads. Nothing is
   built while a control is held with the mouse
 
-The "**Auto-generate the build process preview**" row in SETTINGS turns it on or off (on by
+The "**Auto-generate**" row under "Build process preview" in SETTINGS turns it on or off (on by
 default) and sets the wait time (0.1 to 5.0 seconds, 1.0 by default). With it off, press
 Generate again after changing a value.
 
@@ -379,11 +479,45 @@ Eight frames sit in each of three rows.
 - (1) is FM only. Unused stages keep their frame and show "OFF"
 - From (3) on, L / M / R are drawn on top of each other
 - For RHYTHM, row 3 is the mix of only the pads ticked under "Pads to mix"
+- On OPZX7S, operators that do not reach the output through the algorithm are not built, and their
+  frames say "Not used by the algorithm" (from 4.5.0)
+- OP24 has 24 operators. From OP9 on, scroll sideways with the scroll bar to the right of row 1's
+  heading, or **Shift** + wheel over the frames
 
 The vertical zoom (**view zoom**) and the view cycles (1, 2, 5 or 10 cycles) are shared by every
 frame. The view starts on a cycle boundary, so the waveform does not drift sideways. Change the
 view zoom with the "View zoom" box to the right of the cycle buttons, or with the mouse wheel over
 the frames (one choice at a time).
+
+##### Draw — how the frames are drawn
+
+"**Draw**", to the right of FPS, chooses how the frames are drawn (from 4.5.0). It applies to
+every frame, and starts at 2D (amplitude).
+
+| Draw | Across | Up | Good for |
+| --- | --- | --- | --- |
+| **2D (amplitude)** | time | amplitude | The shape of the wave (as before) |
+| **2D (frequency)** | frequency | level | The spread of overtones right now |
+| **Waterfall** | frequency | level | How the overtones change (earlier is further back) |
+| **3D scope (amplitude)** | time | amplitude | How the wave changes (earlier is further back) |
+| **3D scope (frequency)** | frequency | level | How the strength of each multiple of the fundamental changes (earlier is further back) |
+
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/stage_waterfall.png" alt="The build process preview drawn as a waterfall" style="width:600px;" />
+	<figcaption>Waterfall</figcaption>
+</figure>
+
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/stage_scope_freq.png" alt="The build process preview drawn as a 3D scope (frequency)" style="width:600px;" />
+	<figcaption>3D scope (frequency)</figcaption>
+</figure>
+
+- The three with depth put the playback position at the front and about 0.8 seconds behind it
+- 2D (frequency) and 3D scope (frequency) run across from 0 Hz to a multiple of the fundamental.
+  View cycles of 1, 2, 5 and 10 give 8, 16, 32 and 64 times (up to 8 kHz)
+- The view zoom only affects the two amplitude drawings
+- **Point at a line to see the value there**: frequency, level and the multiple of the fundamental
+  on the frequency drawings, and amplitude on the amplitude ones
 
 ##### View zoom choices
 
@@ -406,7 +540,13 @@ Horizontal dividers run below the first row ("Generate" and so on) and below the
 | ▶ / ❚❚ | Pause and resume |
 | Loop | When on, playback returns to the top at the end (on by default). When off, it stops at the end and ▶ plays it again from the top |
 | Seek bar | Chooses the position. Click or drag to move there; the mouse wheel steps one frame at a time (and pauses). The middle shows "current frame / frames". **Right-click** to type a frame number (Enter pauses on that frame, Esc cancels) |
-| FPS | Frames per second (15, 30, 60 or 120; 30 by default). One frame is 1/FPS seconds, so the number of frames is length × FPS |
+| FPS | Frames per second (15, 30, 60, 120 or 240; 30 by default; 240 is from 4.5.0). One frame is 1/FPS seconds, so the number of frames is length × FPS |
+
+Playback starts as soon as the build is done. To have it wait at the top instead, turn off "**Play
+as soon as it is built**" in SETTINGS (from 4.5.0).
+
+Playback, stepping and the view zoom can be operated with keys too
+([keyboard shortcuts](/2686V-v4-Manual/en/reference/shortcuts/#build-process-preview), from 4.5.0).
 
 #### The note pattern
 
@@ -434,6 +574,8 @@ current channel has are listed.
 - They are off only when building in this window. The patch does not change, and nothing is saved
 - With an envelope off, the sound stays at full level while held and stops on release. With OP EG
   off, TL no longer applies either, just as when BYPASS is pressed
+- While the headroom in SETTINGS is in use, **HEADROOM** is listed too (from 4.5.0). Switch it off
+  to build without the headroom gain
 
 #### Window size
 
@@ -446,8 +588,9 @@ frames can be shrunk down to **half their initial width and height**.
 
 #### How the settings are kept
 
-The note pattern, key, view cycles, FPS, loop and Include last release, and the SETTINGS
-auto-generate and always-on-top options, are saved in the settings file, not in the patch. The window's colours can be changed with the COLORS items starting with
+The note pattern, key, view cycles, Draw, FPS, loop and Include last release, and everything under
+"Build process preview" in SETTINGS, are saved in the settings file, not in the patch. The window's
+wallpaper can be chosen in SETTINGS (from 4.5.0). The window's colours can be changed with the COLORS items starting with
 `GenWave.`, and the window follows at once.
 
 ## The file picker
@@ -491,18 +634,23 @@ built and shown (from 4.4.1). It is shared by every folder and saved to the sett
 | Build | Key | The key to press (C3 at first) |
 | Show | Cycles | How many cycles each box shows (1, 2, 5 or 10) |
 | Show | View zoom | Vertical zoom (x0.1 to x32, see [View zoom choices](#view-zoom-choices)). Applies to every row; each row's own box still works |
-| Show | FPS | Frames per second (15, 30, 60 or 120; 30 at first) |
+| Show | FPS | Frames per second (15, 30, 60, 120 or 240; 30 at first; 240 is from 4.5.0) |
+| Show | Row height | "Narrow-", "Narrow", "Medium", "Wide" or "Wide+" (49, 67, 85, 121 or 175 px; "Medium" at first), or the number on the right (49 to 400 px). Only the height of the waveform changes (from 4.5.0) |
+| Show | Draw | [How the waveform is drawn](#draw--how-the-frames-are-drawn). It applies to parameter file rows; the pictures of wave and audio files stay 2D (from 4.5.0) |
 
 - The time signature is 4/4 (the DAW's with DAW sync). Keys are released after 30 seconds at
   most, and a preview is never longer than 60 seconds. By default it is 120 BPM, one bar of four
   quarter notes
 - Every file is built the same way, so files can be compared. Up to 4.4.0 it was always the
   fixed "one A2 note for 10 seconds"
-- **Previews are kept separately for each way of building them.** Changing it switches to the
-  previews built that way ("Not built" if there are none). Previews kept up to 4.4.0 are not
-  used, so build them again
-- With "**When the file browser opens a folder, build all previews if any are missing**" on in
-  SETTINGS, opening a folder with any preview missing builds all of them (from 4.4.1; off by default)
+- **Only the previews built the current way are kept, one per file** (from 4.5.0). Change the way
+  they are built and build again, and the earlier ones are gone; going back means building them
+  again too
+- With "**Auto-generate all previews**" on in SETTINGS, opening a folder with any preview missing builds all of them (from 4.4.1; off by default)
+
+When saving, the name field holds **only the name**. The extension is shown to the right of the
+field and is added when the file is written (from 4.5.0). Double-clicking an existing file puts its
+name in the field.
 
 Rows are chosen with a **double click** — folders included: one click selects,
 two enters. The first row goes up to the parent folder.
@@ -541,7 +689,7 @@ The level of the output (after the FX) is shown between the wallpaper and the on
   player and the minimum view show them inside their own frames at the same proportion
 - **It only changes the display.** The sound stays the same
 
-They are set on the "level meter" row in SETTINGS and saved in the settings file.
+They are set on the "**Show level meters**" row under "Display" in SETTINGS and saved in the settings file.
 
 | Setting | Choices |
 | --- | --- |
@@ -564,11 +712,112 @@ Each style has its own colours, which can be changed in COLORS (`LevelMeter.Led.
 `LevelMeter.Retro01.Dot` and so on). The L / R columns can be coloured separately from the spectrum
 (`LevelMeter.Lr.Led.Low` and so on; by default they match the spectrum).
 
+## SETTINGS
+
+The settings for how the plugin behaves are gathered on the SETTINGS tab. From 4.5.0 they are
+grouped into **major categories** and scroll vertically. All of them start folded; click a heading
+to open one.
+
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/settings.png" alt="The SETTINGS tab" style="width:690px;" />
+	<figcaption>The SETTINGS tab</figcaption>
+</figure>
+
+The first row has "Output file format", "**<>**" to open every category and "**><**" to fold them
+all.
+
+| Category | What's in it |
+| --- | --- |
+| **Wallpaper (main)** | The [wallpaper](#wallpaper) file and how it fits |
+| **Folders** | The folder each kind of file starts in ([formats and locations](/2686V-v4-Manual/en/files/format/)) |
+| **Display** | [Simple view](#simple-view), tooltips, the virtual MIDI keyboard, [level meters](#level-meters) and toggle alignment (left by default) |
+| **Headroom** | The gain that leaves room in the output |
+| **FM parameters** | Applying MUL/DET and FIX in real time, [rendering voices on several CPU threads](#render-voices-on-several-cpu-threads), [the N88-BASIC(86) display](#n88-basic86-style-display) and [hardware rates and DT](#hardware-rates-and-dt) |
+| **Load reduction** | [Load reduction mode](#load-reduction-mode-and-features-onoff), Features on/off and [Use GPU](#use-gpu) (only plugins with OPZX7 or OP24) |
+| **Frame rates** | [Where the sound is playing on the graphs](#where-the-sound-is-playing-on-the-graphs) |
+| **File browser** | Auto-generate all previews |
+| **Build process preview** | Auto-generate, wait, keep on top, play as soon as it is built, and the window's wallpaper |
+| **3D waveform preview** | The 3D waveform view's wallpaper |
+
+2686VFX has three of them: Wallpaper (main), Display and Frame rates.
+
+### Hardware rates and DT
+
+Turn on "**Match FM rates and DT to the hardware**" and the following three take the hardware's
+values (from 4.5.0; off by default). It applies from the next key you press.
+
+| What | With it on |
+| --- | --- |
+| RR 0 and 1 | Their length follows the same formula as the other values: 14.75 and 7.373 seconds on chips whose RR runs 0–15, 14.75 and 10.43 seconds on those whose RR runs 0–31 |
+| The fastest rates (effective rate 60 and up) | Shorter still, rather than being cut off at 0.001 seconds |
+| DT on OPNA and OPN, and DT1 on OPM | 1–3 raise the pitch and 5–7 lower it (the other way round with it off). The amount also becomes one in Hz that depends on the pitch |
+
+- On OPL, OPL3, OPZX7 and OP24 only the rates change
+- It is saved in the settings file. **It does not go into presets or DAW projects**
+
+### Reducing the load
+
+Settings for when the sound breaks up (from 4.5.0). **All of them are off by default**, and while
+they are off everything sounds as before. They do not go into presets or DAW projects; they stay in
+each PC's settings file.
+
+#### Render voices on several CPU threads
+
+Splits the voices being played (unison voices included) across several CPU threads. It helps with
+patches that one CPU core cannot keep up with, such as FM with 8 unison voices.
+
+- It is under "FM parameters". "**Threads**" on the right runs from 2 to the number of logical
+  processors in the PC (32 at most; 4 by default)
+- The sound does not change
+- Every plugin with a sound source has it. On OP24V, it is "**CPU threads**" under "Load reduction"
+  (1 and up; 1 by default)
+
+#### Load reduction mode and Features on/off
+
+These are under "Load reduction" on the plugins with OPZX7 or OP24 (2686V, 2686VLight, OPZX7S and
+OP24V). They only apply while OPZX7 or OP24 is being played.
+
+Features switched off under "**Features on/off**" are not played, whatever the patch says.
+
+| Feature | What it covers |
+| --- | --- |
+| Envelopes other than AMP ENV | PITCH ENV, SSG SW ENV, SSG HW ENV, PARAM ENV[256], ALG ENV and so on |
+| Sequencers | TAP AMP / PITCH / PARAM SEQUENCER |
+| Modulators | WT PITCH MOD, WT AMP MOD |
+| LFO | The channel's and the operators' LFOs |
+| Unison | When off, one voice is played |
+
+Turn on "**Load reduction mode**" and everything but Unison is switched off, and these limits apply
+as well.
+
+| Limit | Choices | Default |
+| --- | --- | --- |
+| Unison | 1, 2, 4, 8 | 2 |
+| Poly | 2, 4, 6, 8, 10 | 6 |
+| Rate | 55.5k, 48k, 44.1k, 32k, 22.05kHz | 44.1k |
+
+:::caution
+These two **change the sound**. We recommend turning them off when you render.
+:::
+
+#### Use GPU
+
+Plays OPZX7 and OP24 voices on an NVIDIA RTX (20 series and later) to take load off the CPU. It
+works on Windows and Linux. On a PC that cannot use it the switch is disabled, and the reason is
+shown beside it.
+
+- The output is delayed by one block. The delay is reported to the DAW, which lines playback up.
+  Switching it on or off stops any notes being played
+- The GPU plays voices that use nothing beyond AMP ENV, PITCH ENV, the algorithm, feedback, unison
+  and pitch bend. Voices that use an LFO, other envelopes, sequencers, PCM, WT, PSG/SSG waves, the
+  arpeggio, mono or a curve that is not linear are played on the CPU as before
+- The difference in sound is too small to hear, but it is not exactly identical to the CPU's
+
 ## Wallpaper
 
-You can set an image file in the "Wallpaper" section of the SETTINGS tab to change the plugin background.
+You can set an image file under "Wallpaper file:" in "Wallpaper (main)" on the SETTINGS tab to change the plugin background.
 
-You can also change the display mode of the image using the "Wallpaper display scale" combo box.
+You can also change the display mode of the image using the "Fit:" combo box.
 
 For example, I will use the following image created with Adobe Firefly.
 
