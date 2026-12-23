@@ -16,6 +16,7 @@ FM 音源の**オペレータ 1 つぶん**を出し入れするファイルで�
 | OPL3 | `.param.opl3.op.json` | `opl3Op` | [OPL3 チャンネル](/2686V-v4-Manual/reference/file-spec/param-opl3/#ops-の並び) |
 | OPM | `.param.opm.op.json` | `opmOp` | [OPM チャンネル](/2686V-v4-Manual/reference/file-spec/param-opm/#ops-の並び) |
 | OPZX7 | `.param.opzx7s.op.json` | `opzx7Op` | [OPZX7 チャンネル](/2686V-v4-Manual/reference/file-spec/param-opzx7s/#ops-の並び) |
+| OP24 | `.param.op24.op.json` | `op24Op` | OPZX7 と同じ（4.5.0 から） |
 | リズムのパッド | `.param.rhythm.pad.json` | `rhythmPad` | [リズム チャンネル](/2686V-v4-Manual/reference/file-spec/param-rhythm/#pads-の並び) |
 
 ## かたち

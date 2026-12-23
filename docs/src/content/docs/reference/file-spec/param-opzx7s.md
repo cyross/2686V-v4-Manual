@@ -15,6 +15,10 @@ sidebar:
 | **書き出し・読み込み** | UTILITY の [EX] / [IM]。FM 音源のタブの [EX]OPZX7S Params も同じ形で書き出します |
 | **音源の説明** | [opzx7](/2686V-v4-Manual/chips/opzx7/) |
 
+OP24V の [OP24 チャンネル](/2686V-v4-Manual/chips/op24/)も同じかたちです（4.5.0 から）。拡張子は
+`.param.op24.json` / `.param.op24.yaml`、表記は `op24` で、`ops` は 24 個並びます。決まったアルゴリズムと
+ALG ENV の項目はありません。
+
 ## かたち
 
 ```json

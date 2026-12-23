@@ -61,12 +61,10 @@ sidebar:
 
 | 種類 | 拡張子 |
 | --- | --- |
-| プリセット | `.opzx7s.json` |
-| パラメータファイル | ほかのプラグインと共通（チャンネルは `.param.opzx7s.json`、LFO は `.lfoOp24.json`） |
+| プリセット | `.op24v.json` |
+| パラメータファイル | ほかのプラグインと共通（OP24 だけのものは、チャンネルが `.param.op24.json`、オペレータが `.param.op24.op.json`、LFO が `.lfoOp24.json`） |
 
-:::caution[拡張子は OPZX7S と同じです]
-プリセットとチャンネルのファイルは、OPZX7S と同じ拡張子です。プリセットの置き場は `OP24VPresets` と
-`OPZX7Presets` に分かれているので、**1 つのフォルダへ混ぜないでください。**
-:::
+OPZX7S のプリセット・チャンネル・オペレータのファイルは、OP24V では読めません（逆も同じです）。つながりと
+FB の量だけは、[ALG/FB のファイル](/2686V-v4-Manual/reference/file-spec/algmatrix/)で行き来できます。
 
 置き場所は [ファイルの形式と置き場所](/2686V-v4-Manual/files/format/) を参照してください。

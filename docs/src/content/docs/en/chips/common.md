@@ -1086,7 +1086,7 @@ chips of its own, but it can read files saved by the other plugins.**
 After [IM]FM Params loads a file, a dialog says so. Closing it opens the save
 picker, so **the result can be kept straight away as an OPZX7S CH Params file.**
 The name comes from the original file (`piano.param.opm.json` becomes
-`piano.param.opzx7s.json`). Cancel if you do not want to keep it.
+`piano.param.opzx7s.json`, or `piano.param.op24.json` on OP24V). Cancel if you do not want to keep it.
 
 #### How it converts
 

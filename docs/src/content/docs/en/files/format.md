@@ -55,7 +55,7 @@ Everything is kept in the shared folder under your Documents folder:
 | `CustomizeColorSettings` | Colour schemes |
 | `Resources` | Wallpapers and other assets |
 
-The preset folder is the one place each plugin keeps to itself. Apart from OP24V and OPZX7S, the extensions
+The preset folder is the one place each plugin keeps to itself. The extensions
 differ too, so one folder can hold them all without a mix-up, but on first
 launch each plugin creates its own:
 
@@ -91,7 +91,7 @@ whichever exists is used, and the newer one wins if both are present.
 
 ## Extensions
 
-Each plugin uses its own preset extension, except that OP24V shares OPZX7S's.
+Each plugin uses its own preset extension.
 
 | Plugin | Extension |
 | --- | --- |
@@ -100,7 +100,7 @@ Each plugin uses its own preset extension, except that OP24V shares OPZX7S's.
 | 26V | `.26v.json` |
 | 86V | `.86v.json` |
 | OPZX7S | `.opzx7s.json` |
-| OP24V | `.opzx7s.json` (the same as OPZX7S; the folder is separate) |
+| OP24V | `.op24v.json` |
 | OPNV | `.opnv.json` |
 | OPLV | `.oplv.json` |
 | OPMV | `.opmv.json` |

@@ -15,6 +15,10 @@ Holds the settings for one whole channel.
 | **Export / import** | UTILITY's [EX] / [IM]. [EX]OPZX7S Params on the FM tabs writes the same format |
 | **The chip's page** | [opzx7](/2686V-v4-Manual/en/chips/opzx7/) |
 
+OP24V's [OP24 channel](/2686V-v4-Manual/en/chips/op24/) has the same shape (from 4.5.0). Its extension is
+`.param.op24.json` / `.param.op24.yaml` and its format `op24`, and `ops` holds 24 entries. It has no items for
+the built-in algorithms or ALG ENV.
+
 ## Shape
 
 ```json

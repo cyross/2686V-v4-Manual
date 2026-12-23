@@ -16,6 +16,7 @@ of the `ops` list in a channel file.
 | OPL3 | `.param.opl3.op.json` | `opl3Op` | [OPL3 channel](/2686V-v4-Manual/en/reference/file-spec/param-opl3/#ops- list) |
 | OPM | `.param.opm.op.json` | `opmOp` | [OPM channel](/2686V-v4-Manual/en/reference/file-spec/param-opm/#ops- list) |
 | OPZX7 | `.param.opzx7s.op.json` | `opzx7Op` | [OPZX7 channel](/2686V-v4-Manual/en/reference/file-spec/param-opzx7s/#ops- list) |
+| OP24 | `.param.op24.op.json` | `op24Op` | The same as OPZX7 (from 4.5.0) |
 | Rhythm pads | `.param.rhythm.pad.json` | `rhythmPad` | [Rhythm channel](/2686V-v4-Manual/en/reference/file-spec/param-rhythm/#pads- list) |
 
 ## Shape

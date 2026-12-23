@@ -60,13 +60,11 @@ With this many operators it is heavier than the other plugins. If the sound brea
 
 | What | Extension |
 | --- | --- |
-| Preset | `.opzx7s.json` |
-| Parameter files | shared with the other plugins (`.param.opzx7s.json` for the channel, `.lfoOp24.json` for the LFO) |
+| Preset | `.op24v.json` |
+| Parameter files | shared with the other plugins (those only OP24 uses: `.param.op24.json` for the channel, `.param.op24.op.json` for an operator, `.lfoOp24.json` for the LFO) |
 
-:::caution[The extensions are the same as OPZX7S's]
-Preset and channel files have the same extensions as OPZX7S's. Presets are kept apart in `OP24VPresets` and
-`OPZX7Presets`, so **do not mix them in one folder.**
-:::
+OP24V cannot read OPZX7S's preset, channel or operator files, nor the other way round. The routing and FB amounts
+alone can be exchanged with [ALG/FB files](/2686V-v4-Manual/en/reference/file-spec/algmatrix/).
 
 For where the files live, see
 [File formats and locations](/2686V-v4-Manual/en/files/format/).

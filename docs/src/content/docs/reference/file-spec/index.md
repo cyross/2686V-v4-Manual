@@ -67,7 +67,8 @@ sidebar:
 | [`.param.opl.json`](/2686V-v4-Manual/reference/file-spec/param-opl/) | OPL チャンネル |
 | [`.param.opl3.json`](/2686V-v4-Manual/reference/file-spec/param-opl3/) | OPL3 チャンネル |
 | [`.param.opm.json`](/2686V-v4-Manual/reference/file-spec/param-opm/) | OPM チャンネル |
-| [`.param.opzx7s.json`](/2686V-v4-Manual/reference/file-spec/param-opzx7s/) | OPZX7 チャンネル（OP24V の OP24 も同じ拡張子） |
+| [`.param.opzx7s.json`](/2686V-v4-Manual/reference/file-spec/param-opzx7s/) | OPZX7 チャンネル |
+| [`.param.op24.json`](/2686V-v4-Manual/reference/file-spec/param-opzx7s/) | OP24 チャンネル（かたちは OPZX7 と同じ。4.5.0 から） |
 | [`.param.ssg.json`](/2686V-v4-Manual/reference/file-spec/param-ssg/) | SSG チャンネル |
 | [`.param.wt.json`](/2686V-v4-Manual/reference/file-spec/param-wt/) | 波形メモリ チャンネル |
 | [`.param.wt2.json`](/2686V-v4-Manual/reference/file-spec/param-wt2/) | 波形メモリ 2 チャンネル |

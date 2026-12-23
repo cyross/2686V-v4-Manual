@@ -15,10 +15,10 @@ channel is selected, the effects, the curves, and where the audio files are.
 | 26V | `.26v.json` |
 | 86V | `.86v.json` |
 | OPZX7S | `.opzx7s.json` |
-| OP24V | `.opzx7s.json` |
+| OP24V | `.op24v.json` |
 
-The `format` is always `preset` and the version is `1`. Apart from OPZX7S
-and OP24V, the extensions differ, so one `Presets` folder can hold them all and each plugin still lists only its
+The `format` is always `preset` and the version is `1`. The extensions differ,
+so one `Presets` folder can hold them all and each plugin still lists only its
 own.
 
 ## Shape

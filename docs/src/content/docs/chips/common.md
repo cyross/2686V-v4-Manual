@@ -1076,7 +1076,7 @@ FM 音源を持っていませんが、ほかのプラグインで保存した�
 [IM]FM Params で読み込むと、読み込んだことを知らせるダイアログが出ます。
 閉じると保存先を選ぶ画面が開き、**そのまま OPZX7S の CH Params として残せます。**
 名前は元のファイルから付けます（`piano.param.opm.json` なら
-`piano.param.opzx7s.json`）。残さないときは取り消してください。
+`piano.param.opzx7s.json`。OP24V では `piano.param.op24.json`）。残さないときは取り消してください。
 
 #### 直し方
 

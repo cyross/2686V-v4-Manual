@@ -70,7 +70,8 @@ are laid out the same either way.
 | [`.param.opl.json`](/2686V-v4-Manual/en/reference/file-spec/param-opl/) | OPL channel |
 | [`.param.opl3.json`](/2686V-v4-Manual/en/reference/file-spec/param-opl3/) | OPL3 channel |
 | [`.param.opm.json`](/2686V-v4-Manual/en/reference/file-spec/param-opm/) | OPM channel |
-| [`.param.opzx7s.json`](/2686V-v4-Manual/en/reference/file-spec/param-opzx7s/) | OPZX7 channel (OP24V's OP24 uses the same extension) |
+| [`.param.opzx7s.json`](/2686V-v4-Manual/en/reference/file-spec/param-opzx7s/) | OPZX7 channel |
+| [`.param.op24.json`](/2686V-v4-Manual/en/reference/file-spec/param-opzx7s/) | OP24 channel (the same shape as OPZX7, from 4.5.0) |
 | [`.param.ssg.json`](/2686V-v4-Manual/en/reference/file-spec/param-ssg/) | SSG channel |
 | [`.param.wt.json`](/2686V-v4-Manual/en/reference/file-spec/param-wt/) | Wavetable channel |
 | [`.param.wt2.json`](/2686V-v4-Manual/en/reference/file-spec/param-wt2/) | Wavetable 2 channel |

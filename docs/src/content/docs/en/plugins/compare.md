@@ -114,7 +114,7 @@ you can use it on its own.
 See [2686VFX (the effect)](/2686V-v4-Manual/en/plugins/fx-plugin/) for details.
 
 :::note
-Preset extensions differ per plugin (only OP24V shares OPZX7S's), so another plugin's presets don't appear in
+Preset extensions differ per plugin, so another plugin's presets don't appear in
 the list. **FX order and FX parameter files are shared**, though, and move
 freely between the instruments and 2686VFX. See
 [File formats and locations](/2686V-v4-Manual/en/files/format/).
