@@ -16,12 +16,12 @@ sidebar:
 ## プラグイン表示
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/PULSEV.png" alt="PULSEV プラグイン全景" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/PULSEV.png" alt="PULSEV プラグイン全景" width="1780" height="920" />
 	<figcaption>プラグイン全景</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/PULSEV.png" alt="PULSEV ABOUTタブ" width="377" height="491" />
+	<img src="/2686V-v4-Manual/ui/about/PULSEV.png" alt="PULSEV ABOUTタブ" width="492" height="660" />
 	<figcaption>ABOUTタブ</figcaption>
 </figure>
 

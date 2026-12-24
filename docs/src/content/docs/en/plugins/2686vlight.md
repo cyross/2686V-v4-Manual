@@ -15,12 +15,12 @@ sidebar:
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/2686VLight.png" alt="2686VLight, the whole window" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/2686VLight.png" alt="2686VLight, the whole window" width="1780" height="920" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/2686VLight.png" alt="2686VLight ABOUT tab" width="386" height="500" />
+	<img src="/2686V-v4-Manual/ui/about/2686VLight.png" alt="2686VLight ABOUT tab" width="492" height="660" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 

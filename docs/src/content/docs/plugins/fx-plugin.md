@@ -18,12 +18,12 @@ sidebar:
 ## プラグイン表示
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/2686VFX.png" alt="2686VFX プラグイン全景" width="1625" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/2686VFX.png" alt="2686VFX プラグイン全景" width="1780" height="920" />
 	<figcaption>プラグイン全景</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/2686VFX.png" alt="2686VFX ABOUTタブ" width="382" height="501" />
+	<img src="/2686V-v4-Manual/ui/about/2686VFX.png" alt="2686VFX ABOUTタブ" width="492" height="660" />
 	<figcaption>ABOUTタブ</figcaption>
 </figure>
 

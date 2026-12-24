@@ -15,12 +15,12 @@ Narrowed down to **the OPZX7 chip alone** — up to eight operators, free routin
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/OPZX7S.png" alt="OPZX7S, the whole window" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/OPZX7S.png" alt="OPZX7S, the whole window" width="1780" height="920" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/OPZX7S.png" alt="OPZX7S ABOUT tab" width="379" height="494" />
+	<img src="/2686V-v4-Manual/ui/about/OPZX7S.png" alt="OPZX7S ABOUT tab" width="492" height="660" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 

@@ -16,12 +16,12 @@ part with the X68K or arcade character.
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/OPMV.png" alt="OPMV, the whole window" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/OPMV.png" alt="OPMV, the whole window" width="1780" height="920" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/OPMV.png" alt="OPMV ABOUT tab" width="374" height="491" />
+	<img src="/2686V-v4-Manual/ui/about/OPMV.png" alt="OPMV ABOUT tab" width="492" height="660" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 

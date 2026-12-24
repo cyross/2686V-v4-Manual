@@ -20,12 +20,12 @@ Put it on an instrument track, a drum loop, or a guitar.
 ## What the plugin looks like
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/2686VFX.png" alt="2686VFX, the whole window" width="1625" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/2686VFX.png" alt="2686VFX, the whole window" width="1780" height="920" />
 	<figcaption>The whole window</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/2686VFX.png" alt="2686VFX ABOUT tab" width="382" height="501" />
+	<img src="/2686V-v4-Manual/ui/about/2686VFX.png" alt="2686VFX ABOUT tab" width="492" height="660" />
 	<figcaption>ABOUT tab</figcaption>
 </figure>
 

@@ -17,12 +17,12 @@ YMF262 (OPL3) が入っています。2 オペレータの素直な音と、4 �
 ## プラグイン表示
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/OPLV.png" alt="OPLV プラグイン全景" width="1426" height="738" />
+	<img src="/2686V-v4-Manual/ui/plugin/OPLV.png" alt="OPLV プラグイン全景" width="1780" height="920" />
 	<figcaption>プラグイン全景</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/OPLV.png" alt="OPLV ABOUTタブ" width="387" height="504" />
+	<img src="/2686V-v4-Manual/ui/about/OPLV.png" alt="OPLV ABOUTタブ" width="492" height="660" />
 	<figcaption>ABOUTタブ</figcaption>
 </figure>
 
