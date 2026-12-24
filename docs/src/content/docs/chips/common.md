@@ -58,7 +58,7 @@ QUALITY と QUALITY(PCM) の先頭には **DAC** の行があります（3.6.3 �
 機種を選んで **適応** を押すと、その機種の出力に合わせて BIT RATE・SMP.RATE・
 INTERP をまとめて切り替えます。選んだ機種そのものは保存しません。残るのは
 切り替えた値だけです。機種ごとの値は
-[v3.6.3 の変更点](/2686V-v4-Manual/guide/changes-363/#quality-に「dac」を足しました) にあります。
+[v3.6.3 の変更点](/2686V-v4-Manual/guide/changes-363/#quality-にdacを足しました) にあります。
 
 選べるものの一覧は
 [QUALITY 一覧](/2686V-v4-Manual/reference/lists-quality/) にあります。
