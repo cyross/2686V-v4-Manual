@@ -36,6 +36,7 @@ The reader checks `format` at the root and will not open a file that does not ma
 
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
+| `CHANNEL_LABEL` | string | The [channel label](/2686V-v4-Manual/en/guide/screen/#channel-labels), up to 64 characters (from 4.5.0) | (none) |
 | `slot` | integer | 0 – 31 | 0 |
 
 Which PCM sounds. The slot shown on screen (TGT) does not affect the sound, so it is not stored.

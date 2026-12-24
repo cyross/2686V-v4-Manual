@@ -49,6 +49,10 @@ The routing grid (modulation and output) and the feedback grid are shown one at 
 time; switch between them with **ROUTING / FEEDBACK** at the top (since 3.6.3). Which
 one is showing is not saved.
 
+Hover over a cell to see the operators it connects, such as "1: Lead -> 2: Bass" (from 4.5.0). The names
+are [labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart); an operator without one shows only its number. The OUT row shows
+"1: Lead -> OUT". Hovering over an operator in the diagram shows its number and label too.
+
 The buttons below the grid switch many boxes at once (from 4.5.0).
 
 | Button | What it does |

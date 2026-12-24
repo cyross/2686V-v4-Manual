@@ -33,6 +33,7 @@ the default.
 
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
+| `CHANNEL_LABEL` | string | The [channel label](/2686V-v4-Manual/en/guide/screen/#channel-labels), up to 64 characters (from 4.5.0) | (none) |
 | `wave` | integer | 0 – 1 (choice number) | 0 |
 | `tone` | decimal | 0 – 1 | 1 |
 | `noise` | decimal | 0 – 1 | 1 |

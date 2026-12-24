@@ -109,6 +109,18 @@ list, in the entry whose `type` is `NAME_LABEL`.
 
 Ones that still have their first name are not written.
 
+[Channel labels](/2686V-v4-Manual/en/guide/screen/#channel-labels) go in a separate entry whose `type` is `CHANNEL_LABEL`. The key is the name of the channel.
+
+```json
+{
+  "type": "CHANNEL_LABEL",
+  "attributes": {
+    "OPNA": "Brass",
+    "RHYTHM": "Live Kit"
+  }
+}
+```
+
 :::note[Presets from before 3.0.0]
 They used to be XML. Reading them is still supported, so anything you built up
 still works. Writing only produces the new form. See

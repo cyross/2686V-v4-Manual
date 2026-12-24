@@ -32,6 +32,7 @@ sidebar:
 
 | 鍵 | 型 | 範囲 | 初期値 |
 | --- | --- | --- | ---: |
+| `CHANNEL_LABEL` | 文字 | [チャンネルのラベル](/2686V-v4-Manual/guide/screen/#チャンネルのラベル)。64 文字まで（4.5.0 から） | （なし） |
 | `antiAlias` | 真偽 | false / true | false |
 | `timerClock` | 整数 | 0 〜 3（選択肢の番号） | 0 |
 

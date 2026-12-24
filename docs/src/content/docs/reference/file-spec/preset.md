@@ -108,6 +108,18 @@ sidebar:
 
 最初の名前のままのものは書かれません。
 
+[チャンネルのラベル](/2686V-v4-Manual/guide/screen/#チャンネルのラベル)は、`type` が `CHANNEL_LABEL` のものに分けて入ります。鍵はチャンネルの名前です。
+
+```json
+{
+  "type": "CHANNEL_LABEL",
+  "attributes": {
+    "OPNA": "Brass",
+    "RHYTHM": "Live Kit"
+  }
+}
+```
+
 :::note[3.0.0 より前のプリセット]
 以前は XML でした。読み込みだけは残してあるので、作り溜めたものはそのまま
 使えます。書き出しは新しい形だけです。

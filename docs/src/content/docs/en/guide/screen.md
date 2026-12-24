@@ -181,16 +181,36 @@ Operators, pads and wave slots can each be given a name of your own, a label (fr
 | RHYTHM pads | To the right of TARGET | BD, SD, RIM, TOM, CYMBAL, HI-HAT, PERC1, PERC2 |
 | WT+ and ADPCM+ slots | Below SLOT and TARGET | (none) |
 | The waves of WT AMP MOD and WT PITCH MOD | Below SLOT and TARGET | (none) |
+| Channels | Below the preset name ([Channel labels](#channel-labels)) | (none) |
 
-The field changes the label of **whatever TARGET points at**.
+Where there is a TARGET, the field changes the label of **whatever TARGET points at**.
 
-- **Enter** confirms it. Pressing **Esc**, or clicking somewhere else, brings the old label back
+- **Enter**, or a **click outside the field**, confirms it. **Esc** brings the old label back
+- Leaving the field in any other way, such as switching to another window, brings the old label back too
 - A label can be up to 64 characters long, or empty
 - Label changes are not covered by Undo
 
 Graph frames and lists of waves show the label as "**number: label**" ("1: BD", for example). With no
 label, operators and pads show "1:" and waves show just the number. A label that does not fit is
 shortened; hover over it to see all of it.
+
+Hover over an operator in the algorithm diagram to see its "number: label". The cells of
+[the algorithm matrix](/2686V-v4-Manual/en/chips/opzx7/#the-algorithm-matrix) show the labels at both ends of the connection.
+
+#### Channel labels
+
+The yellow field below the preset name gives the channel itself a name. It is separate from the
+preset name, and is there to say what the channel is set up as.
+
+Loading a channel parameter file switches to the label in the file. Older files have no label, so
+the file name (the part before `.param`) is used instead.
+
+- If the current label is empty, the new one simply goes in
+- If the current label is different, you are asked "Change A to B?". The file is loaded even if you
+  choose "No"
+
+The label is also shown in the "Channel label" column of [the file picker](#the-file-picker). The color behind the
+field is `ChannelLabel.Bg` in COLORS.
 
 #### When a file is loaded
 
@@ -203,13 +223,15 @@ If another number in the same set already has the label, you are asked "Change A
 "No" keeps the old label. If the question came up because you loaded a file, the file is loaded
 either way.
 
-You are not asked when many are read at once, as with a preset or a channel file.
+You are not asked when many are read at once, as with a preset or a channel file (channel labels
+aside).
 
 #### Saving and copying
 
 - Labels are saved in presets and DAW projects, and in the parameter files of channels, operators,
   pads, WT PITCH MOD and WT AMP MOD
-- Loading an older preset that has no labels names pads and waves after their files
+- Loading an older preset that has no labels names pads and waves after their files, and leaves
+  channel labels empty
 - When you copy with [EDIT](/2686V-v4-Manual/en/chips/common/#edit) and the like, the labels of pads
   and waves go along with the audio or wave. Operator labels are not copied
 
@@ -649,6 +671,7 @@ all open the same list, covering most of the window.
 | Kind | Narrows to OPNA / OPM / wave (WT) and so on |
 | File format | Narrows to JSON / YAML / plain |
 | Heading | Each click cycles unsorted, ascending, descending |
+| Channel label | The column showing the [label](#channel-labels) in each channel parameter file (from 4.5.0) |
 | Folder… | Jump straight to a distant folder |
 | New folder / Delete folder | Create or remove a folder here |
 | Default folder | Go back to the folder set in SETTINGS |

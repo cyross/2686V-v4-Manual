@@ -29,6 +29,12 @@ The reader checks `format` at the root and will not open a file that does not
 match. **Anything you leave out keeps its current value** — it is not reset to
 the default.
 
+## The channel's own knobs
+
+| Key | Type | Range | Default |
+| --- | --- | --- | ---: |
+| `CHANNEL_LABEL` | string | The [channel label](/2686V-v4-Manual/en/guide/screen/#channel-labels), up to 64 characters (from 4.5.0) | (none) |
+
 ## The nested blocks in a channel
 
 | Key | What it holds |

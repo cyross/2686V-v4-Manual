@@ -66,6 +66,7 @@ Applies to: all plugins with a sound source (not 2686VFX)
 - 240 is added to FPS
 - File and folder names are shown in larger text
 - When saving, the name field holds only the name, and the extension is shown to its right
+- A "Channel label" column shows the label in each channel parameter file
 - Only the previews built the current way are kept, one per file
 
 See [The file picker](/2686V-v4-Manual/en/guide/screen/#the-file-picker).
@@ -106,7 +107,9 @@ Applies to: all plugins with a sound source (not 2686VFX)
 
 Operators, RHYTHM pads, WT+ / ADPCM+ slots and the waves of WT AMP / PITCH MOD can each be given a
 name of your own. Frames and lists of waves show it as "number: label". Loading a file into a pad or
-a wave slot names it after the file.
+a wave slot names it after the file. In the algorithm diagram and matrix, hover to see them.
+
+**Channels themselves** can have a label too, in the field below the preset name.
 
 See [Labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart).
 
