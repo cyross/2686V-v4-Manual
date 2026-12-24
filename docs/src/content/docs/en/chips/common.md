@@ -743,6 +743,8 @@ could apply.
 
 You can also load a `.wt` or `.wt2` file and wobble with a shape of your own.
 
+Loaded waves can have a [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) (from 4.5.0; the same goes for WT AMP MOD).
+
 When SHAPE is **FDS Table**, the **FDS PITCH TABLE** below lets you draw the
 32 register values directly. It is kept separately from the FDS AMP TABLE on
 the level side.
@@ -946,7 +948,7 @@ At the top of the global EDIT (below MIDI) on RHYTHM.
 - Pick the source pad with **FROM** and any number of destinations with the
   numbered **TO** toggles (the source's own number cannot be picked)
 - Every parameter of the pad is copied
-- With **WITH FILE** on, the audio (wave) and its file name are copied too;
+- With **WITH FILE** on, the audio (wave), its file name and its label are copied too;
   with it off, the destinations keep their audio
 
 This replaces the Copy Pad Params (FROM / TO sliders) that sat in UTILITY up to
@@ -1033,7 +1035,7 @@ frames stay in view while you choose.
 
 - **Duplicate Targets**: pick the source target with **FROM** and any number of
   destinations with **TO**. With **Copy parameters too** on, every parameter of
-  the source is copied; with it off, only the wave (audio) and its file name
+  the source is copied; with it off, only the wave (audio), its file name and its label
 - **Clear Targets**: returns the targets picked under **TARGET** to their initial
   state, wave and parameters alike
 - **Check all** / **Uncheck all** (on a yellowish background) select everything at once

@@ -28,7 +28,7 @@ You can load **up to 32** waves. Both `.wt` and `.wt2` are accepted.
 | **WT** / **W2** | Load a `.wt` / `.wt2` into that slot | — |
 | **Clear** | Empty that slot | — |
 
-Loaded waves are drawn on screen, so you can see at a glance what is in which slot.
+Loaded waves are drawn on screen, so you can see at a glance what is in which slot. Each slot can have a [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) too (from 4.5.0).
 
 | Knob | What it does | Automation |
 | --- | --- | --- |

@@ -48,6 +48,8 @@ The pad names follow the hardware's drum line-up.
 | 7 | **PERC1** | Percussion (**ours**) |
 | 8 | **PERC2** | Percussion (**ours**) |
 
+From 4.5.0 the names are [labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) that you can change. Loading audio changes the label to the file name.
+
 :::tip[What the eight pads are for]
 RHYTHM has eight pads on 2686V and 2686VLight, which also makes it **a stand-in for the eight-voice SSGPCM (PSGPCM) that PPZ8 and its kin provided.**
 Lining up sounds that are not drums is a handy way to recreate that kind of switched playback too.

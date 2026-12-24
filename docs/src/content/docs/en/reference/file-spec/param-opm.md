@@ -67,6 +67,7 @@ Four operators are listed. Each one carries the following.
 
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
+| `NAME_LABEL` | string | The [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart), up to 64 characters (from 4.5.0) | (none) |
 | `mul` | integer | 1 – 17 (choice number + 1) | 2 |
 | `mulRatio` | decimal | 0.01 – 100 | 1 |
 | `dt1` | integer | 0 – 7 | 0 |

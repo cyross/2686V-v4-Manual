@@ -70,7 +70,7 @@ which one it points at.
 | Small frames on the right | one envelope display per operator (or pad), four to a row. **Clicking one moves TARGET there** |
 | Outline | only the frame TARGET points at is drawn with a heavy border |
 | TARGET | the operator (or pad) the settings below point at. It is remembered when the window closes |
-| Name | to the right of TARGET, the name of what it points at ("オペレーター1", "Pad 1 (BD)" and so on) |
+| Label | the field to the right of TARGET [names](#labels--names-to-tell-things-apart) what it points at (from 4.5.0). The frames show it as "1: BD" |
 | AMP / PIT / SSG / S256 / P256 / PRM | **which envelope the envelope displays show** — switched for all frames at once, not per frame. **PRM** is PARAM ENV[256] (from 4.3.0, FM chips and RHYTHM) |
 | <> / >< | **open all** / **fold all** the setting columns below (from 4.3.0). A folded column is 30 px wide |
 | Setting columns | one section per column, side by side; the scrollbar underneath reaches the rest. **Click a column's name to fold it to 30 px**, and click again to unfold it (from 4.3.0). Folded columns are saved in the preset |
@@ -169,6 +169,51 @@ Click a list of waves, rates, levels and so on, and **what you clicked becomes t
 | WAVE MEMORY on WT+, the slots on ADPCM+, the waves of WT AMP MOD and WT PITCH MOD | TARGET (what loading and clearing act on; the SLOT being played does not change) |
 | The rates / levels of a step envelope | R.TARGET / L.TARGET |
 | The sets of TAP PARAM SEQUENCER | S.TARGET |
+
+### Labels — names to tell things apart
+
+Operators, pads and wave slots can each be given a name of your own, a label (from 4.5.0).
+**Labels are only there to tell things apart, and do not change the sound.** They cannot be automated.
+
+| What can have one | Where to type it | Name at first |
+| --- | --- | --- |
+| Operators on the FM chips | To the right of TARGET | (none) |
+| RHYTHM pads | To the right of TARGET | BD, SD, RIM, TOM, CYMBAL, HI-HAT, PERC1, PERC2 |
+| WT+ and ADPCM+ slots | Below SLOT and TARGET | (none) |
+| The waves of WT AMP MOD and WT PITCH MOD | Below SLOT and TARGET | (none) |
+
+The field changes the label of **whatever TARGET points at**.
+
+- **Enter** confirms it. Pressing **Esc**, or clicking somewhere else, brings the old label back
+- A label can be up to 64 characters long, or empty
+- Label changes are not covered by Undo
+
+Graph frames and lists of waves show the label as "**number: label**" ("1: BD", for example). With no
+label, operators and pads show "1:" and waves show just the number. A label that does not fit is
+shortened; hover over it to see all of it.
+
+#### When a file is loaded
+
+Loading audio or a wave into a pad or a wave slot **makes the file name (without its extension) the
+label.** Clearing what was loaded brings back the name it had at first.
+
+#### When the label is already in use
+
+If another number in the same set already has the label, you are asked "Change A to B?". Choosing
+"No" keeps the old label. If the question came up because you loaded a file, the file is loaded
+either way.
+
+You are not asked when many are read at once, as with a preset or a channel file.
+
+#### Saving and copying
+
+- Labels are saved in presets and DAW projects, and in the parameter files of channels, operators,
+  pads, WT PITCH MOD and WT AMP MOD
+- Loading an older preset that has no labels names pads and waves after their files
+- When you copy with [EDIT](/2686V-v4-Manual/en/chips/common/#edit) and the like, the labels of pads
+  and waves go along with the audio or wave. Operator labels are not copied
+
+Applies to: all plugins with a sound source (not 2686VFX)
 
 ### Hiding groups and opening sections together
 

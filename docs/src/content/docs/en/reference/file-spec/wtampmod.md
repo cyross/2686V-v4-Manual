@@ -51,6 +51,7 @@ its current value** — it is not reset to the default.
 | `max` | float | 0.0 to 1.0 | 1.0 |
 | `waveSmooth` | bool | — | — |
 | `waves` | list of strings | Where each loaded modulation wave is, one per slot (since 3.6.3) | — |
+| `NAME_LABEL` | list of strings | The [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) of each wave, one per slot (from 4.5.0) | — |
 | `table` | array of 32 ints | 0 to 7 | — |
 
 :::note[Writing one by hand]

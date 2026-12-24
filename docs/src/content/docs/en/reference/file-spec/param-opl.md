@@ -55,6 +55,7 @@ Two operators are listed. Each one carries the following.
 
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
+| `NAME_LABEL` | string | The [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart), up to 64 characters (from 4.5.0) | (none) |
 | `mul` | integer | 1 – 16 (choice number + 1) | 2 |
 | `ar` | integer | 0 – 15 | 15 |
 | `dr` | integer | 0 – 15 | 15 |

@@ -59,6 +59,7 @@ Thirty-two keys named `slot` plus a number. From 3.3.0, playback speed and the h
 | `waveEnd` | float | 0 – 1 | 1 |
 | `keepEnd` | boolean | false / true | false |
 | `waveFile` | string | Where the wave file is (since 3.6.3) | — |
+| `NAME_LABEL` | string | The [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart), up to 64 characters (from 4.5.0) | (none) |
 
 The wave itself is not stored here. Where it was loaded from is remembered by the preset.
 

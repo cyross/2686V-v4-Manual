@@ -82,6 +82,33 @@ Names, types and ranges are in the
 the channels you actually use. Names of channels a plugin does not have are
 skipped, so a preset made on 2686V can be loaded on 26V.
 
+## Labels
+
+[Labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) (from 4.5.0) cannot be automated, so they are not in `params`. They are in the `nodes`
+list, in the entry whose `type` is `NAME_LABEL`.
+
+```json
+"nodes": [
+  {
+    "type": "NAME_LABEL",
+    "attributes": {
+      "OPNA_OP0": "Lead",
+      "RHYTHM_PAD0": "Kick"
+    }
+  }
+]
+```
+
+| Key | What it names |
+| --- | --- |
+| `OPNA_OP0` and so on | Operators (numbered from 0) |
+| `RHYTHM_PAD0` – | RHYTHM pads |
+| `WTPLUS_SLOT0` – | WT+ slots |
+| `ADPCMP_SLOT0` – | ADPCM+ slots |
+| `…_WAVE0` – | The waves of WT PITCH MOD and WT AMP MOD |
+
+Ones that still have their first name are not written.
+
 :::note[Presets from before 3.0.0]
 They used to be XML. Reading them is still supported, so anything you built up
 still works. Writing only produces the new form. See

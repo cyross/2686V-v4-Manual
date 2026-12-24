@@ -59,6 +59,7 @@ sidebar:
 | `waveEnd` | 小数 | 0 〜 1 | 1 |
 | `keepEnd` | 真偽 | false / true | false |
 | `waveFile` | 文字 | 波形ファイルの場所（3.6.3 から） | — |
+| `NAME_LABEL` | 文字 | [ラベル](/2686V-v4-Manual/guide/screen/#ラベル--見分けるための名前)。64 文字まで（4.5.0 から） | （なし） |
 
 波形そのものは入りません。読み込んだ場所はプリセット側が覚えます。
 

@@ -102,6 +102,16 @@ TAP AMP / PITCH SEQUENCER and UNISON/HARMONY. See [Patterns](/2686V-v4-Manual/en
 
 Applies to: all plugins with a sound source (not 2686VFX)
 
+## "Labels" to tell things apart
+
+Operators, RHYTHM pads, WT+ / ADPCM+ slots and the waves of WT AMP / PITCH MOD can each be given a
+name of your own. Frames and lists of waves show it as "number: label". Loading a file into a pad or
+a wave slot names it after the file.
+
+See [Labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart).
+
+Applies to: all plugins with a sound source (not 2686VFX)
+
 ## "AL" in AMP ENV
 
 Sets the level the attack climbs to. It only applies with **USE AL** on. See

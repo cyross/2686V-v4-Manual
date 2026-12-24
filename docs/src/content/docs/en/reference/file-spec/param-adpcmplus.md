@@ -47,6 +47,7 @@ Thirty-two keys named `slot` plus a number. Each has the same shape.
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
 | `filePath` | string | — | — |
+| `NAME_LABEL` | string | The [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart), up to 64 characters (from 4.5.0) | (none) |
 | `tone` | float | 0 – 1 | 1 |
 | `noise` | float | 0 – 1 | 1 |
 | `noiseFreq` | float | 0 – 30000 | 12000 |

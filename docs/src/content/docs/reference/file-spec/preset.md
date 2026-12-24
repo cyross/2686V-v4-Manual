@@ -81,6 +81,33 @@ sidebar:
 書かれていても読み飛ばされるので、2686V で作ったプリセットを 26V で
 読むこともできます。
 
+## ラベル
+
+[ラベル](/2686V-v4-Manual/guide/screen/#ラベル--見分けるための名前)（4.5.0 から）はオートメーションの対象ではないので、`params` ではなく `nodes` の並びに、
+`type` が `NAME_LABEL` のものとして入ります。
+
+```json
+"nodes": [
+  {
+    "type": "NAME_LABEL",
+    "attributes": {
+      "OPNA_OP0": "Lead",
+      "RHYTHM_PAD0": "Kick"
+    }
+  }
+]
+```
+
+| 鍵 | 付いているもの |
+| --- | --- |
+| `OPNA_OP0` など | オペレーター（番号は 0 から） |
+| `RHYTHM_PAD0` 〜 | RHYTHM のパッド |
+| `WTPLUS_SLOT0` 〜 | WT+ のスロット |
+| `ADPCMP_SLOT0` 〜 | ADPCM+ のスロット |
+| `…_WAVE0` 〜 | WT PITCH MOD・WT AMP MOD の波形 |
+
+最初の名前のままのものは書かれません。
+
 :::note[3.0.0 より前のプリセット]
 以前は XML でした。読み込みだけは残してあるので、作り溜めたものはそのまま
 使えます。書き出しは新しい形だけです。

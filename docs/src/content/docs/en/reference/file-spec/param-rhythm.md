@@ -42,6 +42,7 @@ Eight pads are listed. Each one carries the following.
 
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
+| `NAME_LABEL` | string | The [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart), up to 64 characters (from 4.5.0) | BD and so on |
 | `filePath` | ? | — | — |
 | `vol` | decimal | 0 – 10 | 1 |
 | `pan` | decimal | 0 – 1 | 0.5 |

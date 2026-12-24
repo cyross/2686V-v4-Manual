@@ -119,6 +119,7 @@ to the output itself, driven from a MIDI keyboard. See
 | MIDI settings | save and load; the defaults are used at launch |
 | File format | `JSON` and `YAML`, switchable in the settings |
 | Waveform preview | see loaded audio, wave memory and envelopes on screen |
+| [Labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) | names of your own for operators, pads and wave slots |
 | [3D waveform view](/2686V-v4-Manual/en/guide/screen/#3d-waveform-view) | shows the slots of wave memory, and how frequencies and waveforms change, in depth |
 | [Build process preview](/2686V-v4-Manual/en/guide/screen/#build-process-preview) | shows how the waveform is built, stage by stage |
 

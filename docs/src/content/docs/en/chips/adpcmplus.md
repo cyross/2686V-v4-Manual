@@ -61,6 +61,8 @@ The two knobs at the top of the group have clearly different jobs.
 SLOT and TARGET are outside the collapsible sections. They govern everything below them, so if they folded out of sight you could no longer pick a slot.
 :::
 
+The field below SLOT and TARGET gives the TARGET PCM a [label](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart) (from 4.5.0).
+
 ### FORM — the audio file
 
 **Load** reads a file into the slot TARGET is pointing at. **X** empties that slot.
