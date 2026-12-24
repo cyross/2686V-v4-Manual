@@ -424,7 +424,7 @@ DAW で TL ENV をオートメーションしていたときは割り当て直�
 ### ALG ENV
 
 **独自**の区分です。FM 音源（OPNA / OPN / OPL / OPL3 / OPM / OPZX7S）のチャンネルにだけあり、
-ALGORITHM/FEEDBACK の FEEDBACK の下に並びます（4.0.0 から）。**ALG（アルゴリズム）**を
+ALGORITHM/FEEDBACK の FEEDBACK の下に並びます（4.0.0 から）。**ALG**（アルゴリズム）を
 段ごとに切り替えて、オペレーターの繋ぎ方を時間で変えられます。
 
 作りは [SSG SW AMP ENV\[256\]](#ssg-sw-amp-env256) と同じ 256 段のエンベロープで、
