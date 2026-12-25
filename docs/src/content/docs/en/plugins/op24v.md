@@ -13,6 +13,11 @@ sidebar:
 Narrowed down to **the OP24 chip alone** (from 4.5.0). It is an FM chip of our own based on OPZX7, with
 **24 operators**. You wire all of them yourself in a 24 × 24 algorithm matrix.
 
+:::caution
+OP24V is extremely demanding to run, so we recommend using it together with an NVIDIA GPU if possible
+([The machine it runs on](#the-machine-it-runs-on)).
+:::
+
 ## What the plugin looks like
 
 <figure class="shot">
