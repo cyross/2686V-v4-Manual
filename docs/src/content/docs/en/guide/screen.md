@@ -840,6 +840,13 @@ patches that one CPU core cannot keep up with, such as FM with 8 unison voices.
 - Every plugin with a sound source has it. On OP24V, it is "**CPU threads**" under "Load reduction"
   (1 and up; 1 by default)
 
+:::caution
+It helps when the PC's CPU has room to spare. When other software is already using nearly all of the
+CPU, splitting the voices can make the sound **break up more, not less**. The smaller the audio buffer
+(128 samples, for example), the more likely this is. If the sound breaks up, use a larger buffer, lower
+the number of threads, or turn this setting off.
+:::
+
 #### Load reduction mode and Features on/off
 
 These are under "Load reduction" on the plugins with OPZX7 or OP24 (2686V, 2686VLight, OPZX7S and

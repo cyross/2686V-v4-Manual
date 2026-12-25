@@ -70,8 +70,12 @@ default.
 | **Harmonics** | Measures the strength of the overtones and rebuilds the wave from sines. No aliasing noise | Pitched sounds |
 
 - On material with no cycle to find (drums and so on), Cycle average works the same as Compress (mean)
-- The five from Compress (mean) down build the waveform when the key is pressed. Moving P.OFFSET and so on
+- The five from Compress (mean) down have their waveform built ahead of time. Moving P.OFFSET and so on
   while a note plays takes effect from the next note
+- In the cases below the waveform is built when the key is pressed, so **the sound may break up**.
+  Longer material makes this more likely
+  - Right after changing the material or the settings
+  - While PARAM ENV, automation or the like is moving P.OFFSET or P.RATIO
 - While tone mode is on, the loop settings (**LOOP** included) and **1 sec mode** are unavailable
 
 #### 1 sec mode
