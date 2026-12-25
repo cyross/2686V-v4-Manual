@@ -50,4 +50,8 @@ what you see after loading matches what you saw when you wrote the file. Names
 it does not know are skipped, so a file written by a version with fewer colours
 still loads.
 
+`init_colors.ccolor.json` ([Colours loaded at startup](/2686V-v4-Manual/en/reference/colors/#colours-loaded-at-startup), from 4.5.0)
+has the same shape. When it is made automatically it holds **every colour**, not just the ones you changed.
+At startup, colours it does not mention stay at their defaults.
+
 For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

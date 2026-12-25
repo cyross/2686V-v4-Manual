@@ -105,4 +105,13 @@ Only 2686VFX has `keyAssign`; an instrument passes it by. Files written before
 3.6.0 have no such block, and then the current assignment is kept as it is.
 :::
 
+## Label
+
+`values` also holds the [label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file) and the name of the last file loaded or saved (from 4.5.0).
+
+| Key | Type | What it holds |
+| --- | --- | --- |
+| `EFFECT_LABEL` | string | The effects label, up to 64 characters |
+| `EFFECT_FILENAME` | string | The file name, extension included |
+
 For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).

@@ -82,13 +82,19 @@ Effects run from the top down. **Distorting and then adding space** sounds
 nothing like **adding space and then distorting**.
 
 You can reorder them under **Main**. Exporting the order gives you a
-`.fxo.json` file.
+`.fxo.json` file. Loading can also pick `.2fx`, `.2fx.json` and `.2fx.yaml` (from 4.5.0). If the file
+does not hold an order, you are told so and nothing changes.
 
 :::note[Stored by name]
 The order file stores effects **by name**, not by position. Move a file between
 plugins that carry different numbers of effects and nothing shifts into the
 wrong slot — names the plugin does not know are simply skipped.
 :::
+
+## Labels
+
+The effect settings and the processing order can each have a [label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file) (from 4.5.0). It also remembers
+the last file loaded or saved, shown when you hover over the field.
 
 ## Files
 

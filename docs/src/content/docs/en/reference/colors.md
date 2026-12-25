@@ -93,6 +93,16 @@ In 4.4.0, colours that used to be written directly into components and could not
 COLORS items too (`Header.*`, `Scope.*`, `FmEnvGraph.*`, `CurveGraph.*`, `AlgRouting.*`, `TabBar.*`
 and so on).
 
+## Colours loaded at startup
+
+`init_colors.ccolor.json`, directly under the `2686V` folder, is read at every start (from 4.5.0).
+Put a colour scheme you like there under this name, and every plugin starts with it.
+
+- If it is missing, it is made from the current colours. This file holds **every colour**
+- If the default settings file (`init.settings.json`) has colours in it, **those take priority**
+- While this file exists, the colours in it stand in for the defaults. To start with the original
+  colours again, delete the file
+
 ## How the setting is kept
 
 Colours you change are saved to a file and are still there next time. They are

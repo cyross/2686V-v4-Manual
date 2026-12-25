@@ -82,10 +82,11 @@ These files sit directly in the shared folder:
 | --- | --- |
 | `init.settings.json` | Default settings, read at launch |
 | `2686V.library.json` | Favourites and history (one per plugin) |
+| `init_colors.ccolor.json` | [Colours](/2686V-v4-Manual/en/reference/colors/#colours-loaded-at-startup) read at launch. Made at launch if missing. Always JSON (from 4.5.0) |
 | `midi_std.params.json` | [The default MIDI settings](/2686V-v4-Manual/en/chips/common/#saving-and-loading-the-midi-settings), read at launch. Made by "Save as Default" (from 4.5.0) |
 
 :::tip
-The first two become `.yaml` when YAML is selected. At launch both names are looked for;
+`init.settings.json` and `2686V.library.json` become `.yaml` when YAML is selected. At launch both names are looked for;
 whichever exists is used, and the newer one wins if both are present.
 :::
 
@@ -118,7 +119,7 @@ Unlike presets, **FX files can be read by any plugin.**
 
 | Kind | Extension |
 | --- | --- |
-| FX order | `.fxo.json` |
+| FX order | `.fxo.json` (`.2fx`, `.2fx.json` and `.2fx.yaml` can be loaded too, from 4.5.0) |
 | FX parameters | `.2fx.json` |
 
 The order file stores effects by **name**. Storing them by number would mean

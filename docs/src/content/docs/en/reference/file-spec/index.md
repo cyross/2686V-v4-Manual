@@ -94,3 +94,23 @@ are laid out the same either way.
 | [`.wt` / `.wt2`](/2686V-v4-Manual/en/reference/file-spec/wave/) | Wavetable (text) |
 
 For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).
+
+## Section labels
+
+A section's file also holds [its label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file) and the name of the last file loaded or saved (from 4.5.0),
+under `values` with these keys.
+
+| Key | Type | What it holds |
+| --- | --- | --- |
+| `CATEGORY_(section)_LABEL` | string | The section's label, up to 64 characters |
+| `CATEGORY_(section)_FILENAME` | string | The file name, extension included |
+
+The section's name is its heading in capitals, with anything other than letters and digits replaced by `_`.
+
+| Heading | Key |
+| --- | --- |
+| AMP ENV | `CATEGORY_AMP_ENV_LABEL` |
+| SSG SW AMP ENV[256] | `CATEGORY_SSG_SW_AMP_ENV_256_LABEL` |
+
+Channel and operator files hold the same keys for the sections that have a label. When a file has none,
+a section's file uses its file name as the label, and a channel or operator file leaves it empty.

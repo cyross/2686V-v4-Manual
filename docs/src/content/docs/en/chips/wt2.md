@@ -33,6 +33,9 @@ Every real wavetable chip held its values at a fixed bit depth: 16 notches at 4 
 
 ## FORM — setting up the wave
 
+The field at the top of the group gives the wave memory a [label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file) (from 4.5.0). Loading a `.wt2` file
+can switch it to the file's name.
+
 ### SIZE — how many samples
 
 How many points make up one cycle.

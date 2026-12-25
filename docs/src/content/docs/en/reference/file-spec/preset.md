@@ -106,6 +106,12 @@ list, in the entry whose `type` is `NAME_LABEL`.
 | `WTPLUS_SLOT0` – | WT+ slots |
 | `ADPCMP_SLOT0` – | ADPCM+ slots |
 | `…_WAVE0` – | The waves of WT PITCH MOD and WT AMP MOD |
+| `WT_WT_CUSTOM_LABEL`, `WT2_WT_CUSTOM_LABEL` | Wave memory |
+| `FX_EFFECT_LABEL`, `FX_FX_ORDER_LABEL` | Effects and the FX order |
+| `OPNA_CATEGORY_AMP_ENV_LABEL` and so on | A channel's sections ([how the keys are named](/2686V-v4-Manual/en/reference/file-spec/#section-labels)) |
+| `OPNA_OP0_CATEGORY_AMP_ENV_LABEL` and so on | The sections of an operator or pad |
+
+The last four also store the file name, under the same key with `_FILENAME` in place of `_LABEL`.
 
 Ones that still have their first name are not written.
 

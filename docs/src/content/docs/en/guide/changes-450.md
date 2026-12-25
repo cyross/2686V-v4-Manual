@@ -47,15 +47,18 @@ Applies to: all plugins with a sound source (not 2686VFX)
 - SETTINGS lets you choose the window's wallpaper, and whether it plays as soon as it is built
 - On OPZX7S, operators that do not reach the output through the algorithm are not built, and
   their frames say so
+- **Several windows can be open at once.** Each has its own "Draw" setting, so amplitude and frequency
+  can be compared side by side. "**Close all previews**" closes them together
 
 See [Build process preview](/2686V-v4-Manual/en/guide/screen/#build-process-preview).
 
 Applies to: all plugins with a sound source (not 2686VFX)
 
-## The "3DV" and "Stages" buttons
+## The "3DV", "Stages" and "Close" buttons
 
-Buttons that open and close the 3D waveform view and the build process preview sit to the right
-of the MIDI lamp at the bottom left. They are there in the smaller views too.
+Three buttons sit to the right of the MIDI lamp at the bottom left: "3DV" opens and closes the 3D
+waveform view, "Stages" opens a build process preview, and "Close" closes every open one. They are
+there in the smaller views too.
 
 Applies to: all plugins with a sound source (not 2686VFX)
 
@@ -111,9 +114,14 @@ a wave slot names it after the file. In the algorithm diagram and matrix, hover 
 
 **Channels themselves** can have a label too, in the field below the preset name.
 
+**Wave memory (WT and WT2), effects, the FX order and sections** can be labelled as well. These also
+remember the last file loaded or saved, and show "label(file name)" when you hover. Loading a file asks
+whether to switch to the file's label (or its file name if it has none).
+
 See [Labels](/2686V-v4-Manual/en/guide/screen/#labels--names-to-tell-things-apart).
 
-Applies to: all plugins with a sound source (not 2686VFX)
+Applies to: all plugins with a sound source. The labels for effects, the FX order and sections are in
+2686VFX too
 
 ## "AL" in AMP ENV
 
@@ -179,6 +187,28 @@ file is kept).
 
 Applies to: all plugins
 
+## Pastel colours
+
+The default colours of buttons, tabs and section names are now soft pastels. The hues are unchanged,
+and the text is off-black throughout. **Colour settings you have saved still work as they are.**
+
+Applies to: all plugins
+
+## Colours loaded at startup
+
+`init_colors.ccolor.json`, directly under the `2686V` folder, is now read at every start. If it is
+missing, it is made from the current colours. See
+[Colours loaded at startup](/2686V-v4-Manual/en/reference/colors/#colours-loaded-at-startup).
+
+Applies to: all plugins
+
+## Toggles as ON/OFF switches
+
+Toggles are now ON/OFF switches with a knob instead of check boxes. The knob is on the **left for ON
+and on the right for OFF**. See [ON/OFF switches](/2686V-v4-Manual/en/guide/screen/#onoff-switches).
+
+Applies to: all plugins
+
 ## A tidier screen
 
 - Groups (frames) can be **hidden** by right-clicking their heading
@@ -196,7 +226,7 @@ Applies to: hiding groups and the checklists, all plugins; the rest, all but 268
 
 The separate frames for each effect are now one group. The effects' sections are listed **in the
 order they run**, and rearrange on the spot when you change the order. "Effector" is now called
-"**Main**". See [About FX](/2686V-v4-Manual/en/fx/).
+"**Main**". Loading an order can also pick `.2fx`, `.2fx.json` and `.2fx.yaml` besides `.fxo`. See [About FX](/2686V-v4-Manual/en/fx/).
 
 Applies to: all plugins
 

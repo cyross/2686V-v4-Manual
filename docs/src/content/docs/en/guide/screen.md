@@ -107,7 +107,8 @@ can be folded too since 4.0.0, and starts open.
 While it is open, a backdrop sits behind its contents, so you can see where the
 category ends.
 
-**The heading's colour tells you what kind of feature it is.**
+**The heading's colour tells you what kind of feature it is.** From 4.5.0 they are all soft pastels
+(the hues are unchanged).
 
 | Colour | Meaning |
 | --- | --- |
@@ -127,6 +128,23 @@ single cyan to stay readable, so 3.1.0 splits them by role.
 The order follows the same grouping: **hardware-derived sections come first**,
 then level, then pitch, then the LFO.
 
+### ON/OFF switches
+
+Anything you turn on or off is an **ON/OFF switch** with a knob (from 4.5.0; it was a check box before).
+Click it to flip it.
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/on_off.png" alt="A row of ON/OFF switches" />
+	<figcaption>Only AMP is ON; the rest are OFF</figcaption>
+</figure>
+
+| Knob | State |
+| --- | --- |
+| **Left** | ON |
+| **Right** | OFF |
+
+The colours are `ToggleButton.Track` and `ToggleButton.Knob` in COLORS. Applies to: all plugins
+
 ### Sections that are switched off
 
 Many sections start with a **Bypass** or **Enable** switch. While a section is
@@ -145,7 +163,7 @@ the new target.
 
 In long sections, the blocks inside are shown and hidden with "**SHOW xxx**" and "**HIDE xxx**"
 buttons (from 4.5.0). While a block is hidden the button is a bright "SHOW"; while it is shown,
-a dark blue "HIDE". **All of them start hidden.** What is shown is not saved, and the sound does
+a pale, slightly purple blue "HIDE". **All of them start hidden.** What is shown is not saved, and the sound does
 not change.
 
 | Section | Blocks |
@@ -182,6 +200,7 @@ Operators, pads and wave slots can each be given a name of your own, a label (fr
 | WT+ and ADPCM+ slots | Below SLOT and TARGET | (none) |
 | The waves of WT AMP MOD and WT PITCH MOD | Below SLOT and TARGET | (none) |
 | Channels | Below the preset name ([Channel labels](#channel-labels)) | (none) |
+| Wave memory, effects, the FX order, sections | At the top of each ([Labels that remember a file](#labels-that-remember-a-file)) | (none) |
 
 Where there is a TARGET, the field changes the label of **whatever TARGET points at**.
 
@@ -212,6 +231,35 @@ the file name (the part before `.param`) is used instead.
 The label is also shown in the "Channel label" column of [the file picker](#the-file-picker). The color behind the
 field is `ChannelLabel.Bg` in COLORS.
 
+#### Labels that remember a file
+
+Wave memory, effects, the FX order and sections can have a label too. It keeps on screen what you
+loaded, or what a setting was made for.
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/file_labels.png" alt="The effects label and FX order label in 2686VFX" />
+	<figcaption>The Main group in 2686VFX, with the labels for effects and the FX order</figcaption>
+</figure>
+
+| What can have one | Where the field is |
+| --- | --- |
+| Wave memory (WT and WT2) | At the top of the wave memory group |
+| Effects | At the top of the Effects group (the Main group in 2686VFX) |
+| The FX order | At the top of the Main section (in the Main group of 2686VFX, below the effects field) |
+| Sections | At the top of every section that can be loaded and saved from its heading's right-click menu. It shows while the section is open |
+
+- Sections of FM operators and RHYTHM pads keep a separate label **for each operator or pad**
+- Loading or saving a file also remembers the file's name. Hover over the field to see
+  "**label(file name)**"
+- Loading a file switches to the label in the file. If it has none, the file name (without its kind and
+  extension) is used. If the current label is empty, the new one simply goes in; if it is different, you
+  are asked whether to change it. The file is loaded even if you choose "No"
+- Loading a preset or a channel file takes the labels in it without asking. If it has none, they
+  become empty
+
+The colours behind the fields are `WaveMemoryLabel.Bg`, `EffectLabel.Bg`, `FxOrderLabel.Bg` and
+`CategoryLabel.Bg` in COLORS. All but the wave memory label are in 2686VFX as well.
+
 #### When a file is loaded
 
 Loading audio or a wave into a pad or a wave slot **makes the file name (without its extension) the
@@ -229,13 +277,13 @@ aside).
 #### Saving and copying
 
 - Labels are saved in presets and DAW projects, and in the parameter files of channels, operators,
-  pads, WT PITCH MOD and WT AMP MOD
+  pads, sections, effects and the FX order
 - Loading an older preset that has no labels names pads and waves after their files, and leaves
   channel labels empty
 - When you copy with [EDIT](/2686V-v4-Manual/en/chips/common/#edit) and the like, the labels of pads
   and waves go along with the audio or wave. Operator labels are not copied
 
-Applies to: all plugins with a sound source (not 2686VFX)
+Applies to: all plugins with a sound source. 2686VFX has only the labels for effects, the FX order and sections
 
 ### Hiding groups and opening sections together
 
@@ -490,20 +538,25 @@ Applies to: all plugins with a sound source (not 2686VFX)
 ### The 3DV and Stages buttons
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/parts/preview_buttons.png" alt="The MIDI lamp and the 3DV and Stages buttons" />
-	<figcaption>"3DV" and "Stages", right of the MIDI lamp</figcaption>
+	<img src="/2686V-v4-Manual/ui/parts/preview_buttons.png" alt="The MIDI lamp and the 3DV, Stages and Close buttons" />
+	<figcaption>"3DV", "Stages" and "Close", right of the MIDI lamp</figcaption>
 </figure>
 
-They sit to the right of the MIDI lamp at the bottom left (from 4.5.0). "3DV" opens and closes the
-3D waveform view, and "Stages" the build process preview. They are there in the smaller views too.
-They appear only while a sound chip tab is open.
+They sit to the right of the MIDI lamp at the bottom left (from 4.5.0). They are there in the
+smaller views too. They appear only while a sound chip tab is open.
+
+| Button | What it does |
+| --- | --- |
+| **3DV** | Opens and closes the 3D waveform view |
+| **Stages** | Opens a build process preview window. Every press opens another |
+| **Close** | Closes every open build process preview window |
 
 ### Build process preview
 
 A separate window that builds the waveform from the current channel's settings and lays out,
 stage by stage, **how the waveform is built inside the sound source** (from 4.4.0; the earlier
 generated waveform preview has moved into this window). The "**Preview build process**" button
-under the oscilloscopes opens and closes it. **Ctrl** + **M** opens it and builds straight away.
+under the oscilloscopes opens it. **Ctrl** + **M** opens it and builds straight away.
 
 It is built only when **Generate** is pressed (or automatically, see below), never while you
 play, and no sound is played. "Delete" removes what was built. While it builds, the window is
@@ -512,6 +565,17 @@ covered by a loading screen (bouncing bars and "Building the waveform…", from 
 The window is not kept on top (from 4.4.1; it always was before). To keep it on top, turn on
 "**Keep the build process preview on top**" in SETTINGS (off by default; applies
 straight away to an open window).
+
+#### Opening several windows
+
+Every press of "Preview build process" or "Stages" opens another window (from 4.5.0). Each window has
+**its own** [Draw](#draw--how-the-frames-are-drawn) setting, so you can compare amplitude and frequency side by side.
+
+- From the second window on, it shows the same waveform as the one already open, slightly offset
+- Draw, the playback position and the view zoom belong to each window. Tempo, key, view cycles, Process
+  and the rest stay the same in every window, whichever one you change them in
+- Close windows one at a time with their close button, or all at once with "**Close all previews**" or
+  "**Close**" at the bottom left
 
 #### Building automatically
 
@@ -559,7 +623,7 @@ the frames (one choice at a time).
 ##### Draw — how the frames are drawn
 
 "**Draw**", to the right of FPS, chooses how the frames are drawn (from 4.5.0). It applies to
-every frame, and starts at 2D (amplitude).
+every frame in that window. It starts at 2D (amplitude), and after that at whatever you chose last.
 
 | Draw | Across | Up | Good for |
 | --- | --- | --- | --- |

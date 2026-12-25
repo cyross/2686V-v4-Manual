@@ -34,6 +34,8 @@ the default.
 | Key | Type | Range | Default |
 | --- | --- | --- | ---: |
 | `CHANNEL_LABEL` | string | The [channel label](/2686V-v4-Manual/en/guide/screen/#channel-labels), up to 64 characters (from 4.5.0) | (none) |
+| `WT_CUSTOM_LABEL` | string | The wave memory [label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file), up to 64 characters (from 4.5.0) | (none) |
+| `WT_CUSTOM_FILENAME` | string | The name of the last wave file loaded or saved (from 4.5.0) | (none) |
 | `size` | integer | 0 – 3 (choice number) | 0 |
 | `steps` | integer | 0 – 10 (choice number) | 0 |
 | `wave` | integer | 0 – 8 (choice number) | 8 |

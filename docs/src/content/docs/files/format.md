@@ -82,10 +82,11 @@ SETTINGS タブの **「出力ファイル形式」** で JSON と YAML を選�
 | --- | --- |
 | `init.settings.json` | 起動時に読む標準設定 |
 | `2686V.library.json` | お気に入りと履歴 (プラグインごと) |
+| `init_colors.ccolor.json` | 起動時に読む[色](/2686V-v4-Manual/reference/colors/#起動時に読み込む色)。無ければ起動時に作られる。いつも JSON（4.5.0 から） |
 | `midi_std.params.json` | 起動時に読む [MIDI の標準設定](/2686V-v4-Manual/chips/common/#midi-の設定の保存読み込み)。「標準設定保存」で作られる（4.5.0 から） |
 
 :::tip
-上の 2 つは、YAML を選んでいるときは `.yaml` になります。起動時には両方を探して、
+`init.settings.json` と `2686V.library.json` は、YAML を選んでいるときは `.yaml` になります。起動時には両方を探して、
 あるほうを読みます。両方あるときは新しいほうを読みます。
 :::
 
@@ -118,7 +119,7 @@ SETTINGS タブの **「出力ファイル形式」** で JSON と YAML を選�
 
 | 種類 | 拡張子 |
 | --- | --- |
-| FX の順番 | `.fxo.json` |
+| FX の順番 | `.fxo.json`（読み込みは `.2fx`・`.2fx.json`・`.2fx.yaml` も。4.5.0 から） |
 | FX のパラメータ | `.2fx.json` |
 
 順番のファイルは効果を**名前**で持っています。番号で持つと、効果が増えたときに

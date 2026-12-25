@@ -35,6 +35,9 @@ Every real chip held its values in steps, so **WT2 is the one to reach for when 
 
 ## FORM — setting up the wave
 
+The field at the top of the group gives the wave memory a [label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file) (from 4.5.0). Loading a `.wt` file
+can switch it to the file's name.
+
 ### SIZE — how many samples
 
 How many points make up one cycle.

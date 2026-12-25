@@ -105,6 +105,12 @@ sidebar:
 | `WTPLUS_SLOT0` 〜 | WT+ のスロット |
 | `ADPCMP_SLOT0` 〜 | ADPCM+ のスロット |
 | `…_WAVE0` 〜 | WT PITCH MOD・WT AMP MOD の波形 |
+| `WT_WT_CUSTOM_LABEL`・`WT2_WT_CUSTOM_LABEL` | 波形メモリ |
+| `FX_EFFECT_LABEL`・`FX_FX_ORDER_LABEL` | エフェクト・FX の順番 |
+| `OPNA_CATEGORY_AMP_ENV_LABEL` など | チャンネルの区分（[鍵の名前](/2686V-v4-Manual/reference/file-spec/#区分のラベル)） |
+| `OPNA_OP0_CATEGORY_AMP_ENV_LABEL` など | オペレーター・パッドの区分 |
+
+下の 4 つには、末尾の `_LABEL` を `_FILENAME` に替えた鍵で、ファイルの名前も入ります。
 
 最初の名前のままのものは書かれません。
 

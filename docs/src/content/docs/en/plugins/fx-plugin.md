@@ -126,7 +126,7 @@ C3, PITCH ENV on D3, and so on. See
 ### Switching them on and off
 
 The leftmost **Main** panel carries four switches. Like every other effect
-here they are **bypasses** — tick one to take it out of the path.
+here they are **bypasses** — switch one ON to take it out of the path.
 
 - Bypass envelopes
 - Bypass LFO
@@ -196,6 +196,8 @@ never causes a mix-up.
   and noise reduction aren't listed, so they are appended at the end
 - An order file written by 2686VFX, read in an instrument — the PCM bit crusher
   and noise reduction don't exist there, so they are skipped
+
+Effects, the FX order and the modulation sections can each have a [label](/2686V-v4-Manual/en/guide/screen/#labels-that-remember-a-file) (from 4.5.0).
 
 :::tip
 2686VFX has no PRESET tab. **Import and export take its place:** write the
