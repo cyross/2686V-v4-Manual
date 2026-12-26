@@ -609,6 +609,8 @@ Every press of "Preview build process" or "Stages" opens another window (from 4.
 **its own** [Draw](#draw--how-the-frames-are-drawn) setting, so you can compare amplitude and frequency side by side.
 
 - From the second window on, it shows the same waveform as the one already open, slightly offset
+- Each title ends with a number in the order the windows were opened, such as "**Build process preview [1]**".
+  Closing one window does not change the other numbers, and the count goes back to [1] once all are closed
 - Draw, the playback position and the view zoom belong to each window. Tempo, key, view cycles, Process
   and the rest stay the same in every window, whichever one you change them in
 - Close windows one at a time with their close button, or all at once with "**Close all previews**" or

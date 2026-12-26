@@ -48,7 +48,8 @@ Applies to: all plugins with a sound source (not 2686VFX)
 - On OPZX7S, operators that do not reach the output through the algorithm are not built, and
   their frames say so
 - **Several windows can be open at once.** Each has its own "Draw" setting, so amplitude and frequency
-  can be compared side by side. "**Close all previews**" closes them together
+  can be compared side by side. Titles end with a number in the order they were opened ("[1]", "[2]"
+  and so on). "**Close all previews**" closes them together
 
 See [Build process preview](/2686V-v4-Manual/en/guide/screen/#build-process-preview).
 
