@@ -52,7 +52,7 @@ SETTINGS タブの **「出力ファイル形式」** で JSON と YAML を選�
 | `WtModParams` | WT PITCH MOD / WT AMP MOD |
 | `AlgMatrixParams` | アルゴリズムマトリックス（4.5.0 から） |
 | `MidiParams` | MIDI の設定（4.5.0 から） |
-| `CustomizeColorSettings` | 配色 |
+| `CustomizeColorSettings` | 配色。起動時に[色のひな形](/2686V-v4-Manual/reference/colors/#色のひな形)が作られる（4.5.0 から） |
 | `Resources` | 壁紙などの素材 |
 
 プリセットの置き場だけはプラグインごとに分かれています。拡張子も違うので、

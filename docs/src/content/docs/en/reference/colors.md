@@ -18,6 +18,19 @@ four ways to pick one.
 Whichever you use, the result is the same single colour. **One button puts the
 defaults back.**
 
+<figure class="shot">
+	<img src="/2686V-v4-Manual/ui/parts/colour_dialog.png" alt="The Change colour dialog" />
+	<figcaption>Double-click a row to open "Change colour"</figcaption>
+</figure>
+
+## Opacity
+
+The **alpha** slider at the bottom sets how opaque the colour is (from 4.5.0). Values are hexadecimal:
+`FF` is opaque and `00` is transparent. The lower the value, the more the colour behind shows through.
+
+In the eight digits shown at the top, the first two are alpha and the rest are red, green and blue.
+Colours written in a file with six digits and no alpha are read as opaque (`FF`).
+
 ## Colour names
 
 The list of names comes from two places.
@@ -84,6 +97,28 @@ when you want to borrow just a few colours from someone else's scheme.
 - Checked colours missing from the file are reset to their defaults
 - The checks are kept until the window is closed. They are not saved
 
+## Colour templates
+
+At startup, **21 templates** are made in the colour settings folder (`CustomizeColorSettings` in the
+`2686V` folder by default) (from 4.5.0). Pick one with "Load" and the whole screen changes colour.
+
+| File (`.ccolor.json`) | Scheme |
+| --- | --- |
+| `default_colors` | The defaults. Use it to go back |
+| `vivid` | The default hues, more vivid |
+| `win95_sys` / `win11_sys` / `mac_sys` | Colours used by those operating systems |
+| `web` | The standard web colours |
+| `red` / `blue` / `green` / `yellow` / `pink` / `purple` | Built around that colour |
+| `vivid_red` / `vivid_blue` / `vivid_green` / `vivid_yellow` / `vivid_pink` / `vivid_purple` | Vivid versions of those six |
+| `high_contrast` | Stronger light and dark |
+| `monochrome` | Greys only |
+| `mono` | Greys only, with even stronger light and dark |
+
+- A file is made **only when it is missing**. If you delete one, it is made again at the next start
+- **Files you have edited are never overwritten.** Untouched ones are remade when a new version of the
+  plugin changes the colours
+- Uncheck a colour's Load box before loading to keep that colour as it is
+
 ## When changes show up
 
 Colours copied into components (button backgrounds, text and so on) take effect when the window is
@@ -99,6 +134,8 @@ and so on).
 Put a colour scheme you like there under this name, and every plugin starts with it.
 
 - If it is missing, it is made from the current colours. This file holds **every colour**
+- If it was made automatically and you have not edited it, it is remade when a new version changes the colours
+- You can also copy one of the [colour templates](#colour-templates) and rename it to this
 - If the default settings file (`init.settings.json`) has colours in it, **those take priority**
 - While this file exists, the colours in it stand in for the defaults. To start with the original
   colours again, delete the file

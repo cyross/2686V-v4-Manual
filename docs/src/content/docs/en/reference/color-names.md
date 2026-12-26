@@ -16,7 +16,7 @@ whatever you may have changed them to in the COLORS tab.
 | Swatch | Name | Default | Where it is used |
 | :---: | --- | --- | --- |
 | <span style="display:inline-block;width:44px;height:18px;border-radius:3px;border:1px solid var(--sl-color-gray-4);background:#F5F5F5;vertical-align:middle;"></span> | `OffWhite` | `#F5F5F5` | The lighter of the two base colours |
-| <span style="display:inline-block;width:44px;height:18px;border-radius:3px;border:1px solid var(--sl-color-gray-4);background:#39423F;vertical-align:middle;"></span> | `OffBlack` | `#39423F` | The darker of the two base colours |
+| <span style="display:inline-block;width:44px;height:18px;border-radius:3px;border:1px solid var(--sl-color-gray-4);background:#010405;vertical-align:middle;"></span> | `OffBlack` | `#010405` | The darker of the two base colours |
 | <span style="display:inline-block;width:44px;height:18px;border-radius:3px;border:1px solid var(--sl-color-gray-4);background:rgba(128,128,128,0.30);vertical-align:middle;"></span> | `BorderGray` | `#808080 (30% opacity)` | Borders |
 | <span style="display:inline-block;width:44px;height:18px;border-radius:3px;border:1px solid var(--sl-color-gray-4);background:rgba(128,128,128,0.50);vertical-align:middle;"></span> | `ShadowGray` | `#808080 (50% opacity)` | Shadows |
 | <span style="display:inline-block;width:44px;height:18px;border-radius:3px;border:1px solid var(--sl-color-gray-4);background:#CCCCFF;vertical-align:middle;"></span> | `SliderBarBlue` | `#CCCCFF` | The bar of a slider |

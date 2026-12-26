@@ -139,7 +139,7 @@ TARGET は **Ctrl + ← / →** でひとつずつ、**Ctrl + 数字**でその�
 
 <figure class="shot shot--sm">
 	<img src="/2686V-v4-Manual/ui/parts/on_off.png" alt="ON/OFF ボタンの並び" />
-	<figcaption>AMP だけが ON、ほかは OFF</figcaption>
+	<figcaption>上が OFF、下が ON</figcaption>
 </figure>
 
 | つまみの位置 | 状態 |
@@ -147,7 +147,43 @@ TARGET は **Ctrl + ← / →** でひとつずつ、**Ctrl + 数字**でその�
 | **左** | ON（入） |
 | **右** | OFF（切） |
 
-色は COLORS の `ToggleButton.Track`（溝）と `ToggleButton.Knob`（つまみ）で変えられます。
+色は COLORS の `ToggleButton.Track`（溝）・`ToggleButton.Knob`（つまみ）・`ToggleButton.Edge`（縁）で
+変えられます。対象: 全プラグイン
+
+グラフの切り替え（AMP・PIT など）と、アルゴリズムマトリックスの ROUTING / FEEDBACK のように
+**1 つを選ぶボタン**は、四角いボタンです。選んでいるものは全面が点きます。点いている色は
+`ToggleButton.Knob`、消えている色は `ToggleButton.Track` と同じです。
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/lamp_buttons.png" alt="四角い切り替えボタンの並び" />
+	<figcaption>AMP を選んでいるところ</figcaption>
+</figure>
+
+### コンボボックス・メニュー・ボタン
+
+コンボボックス（選択肢の欄）・ポップアップメニュー・標準のボタンは、どの画面でも同じ形と色です
+（4.5.0 から）。
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/popup_menu.png" alt="ポップアップメニュー" />
+	<figcaption>ポップアップメニュー。明るい行がマウスの乗っている項目、薄い字は選べない項目</figcaption>
+</figure>
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/text_buttons.png" alt="つながった標準のボタン" />
+	<figcaption>隣り合う標準のボタンは、つながって黒い線で仕切られる</figcaption>
+</figure>
+
+地に色の付いたボタンは、つながらずに 1 つずつ並びます。
+
+色は COLORS の次の項目で変えられます。
+
+| 部品 | 項目 |
+| --- | --- |
+| コンボボックス | `ComboBox.` で始まる項目（`Bg`＝地・`Border`＝縁・`Arrow`＝三角、`Popup` の付くものは開いた一覧） |
+| ポップアップメニュー | `PopupMenu.` で始まる項目（`SelectedBg`＝選択行の地・`TextDisabled`＝選べない項目の字・`Separator`＝区切り線など） |
+| 標準のボタン | `TextButton.` で始まる項目（`BgDown`＝押したときの地・`Border`＝縁・`Separator`＝隣との仕切りなど） |
+
 対象: 全プラグイン
 
 ### 札が切れている区分

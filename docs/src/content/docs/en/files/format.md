@@ -52,7 +52,7 @@ Everything is kept in the shared folder under your Documents folder:
 | `WtModParams` | WT PITCH MOD and WT AMP MOD |
 | `AlgMatrixParams` | The algorithm matrix (from 4.5.0) |
 | `MidiParams` | MIDI settings (from 4.5.0) |
-| `CustomizeColorSettings` | Colour schemes |
+| `CustomizeColorSettings` | Colour schemes. The [colour templates](/2686V-v4-Manual/en/reference/colors/#colour-templates) are made here at launch (from 4.5.0) |
 | `Resources` | Wallpapers and other assets |
 
 The preset folder is the one place each plugin keeps to itself. The extensions

@@ -190,7 +190,17 @@ Applies to: all plugins
 ## Pastel colours
 
 The default colours of buttons, tabs and section names are now soft pastels. The hues are unchanged,
-and the text is off-black throughout. **Colour settings you have saved still work as they are.**
+and the text is off-black throughout. Off-black is now a deeper `#010405`.
+**Colour settings you have saved still work as they are.**
+
+Applies to: all plugins
+
+## Colour templates and opacity
+
+- At startup, **21 colour templates** are made in `CustomizeColorSettings` in the `2686V` folder. Pick
+  one with "Load" in COLORS and the whole screen changes colour. See
+  [Colour templates](/2686V-v4-Manual/en/reference/colors/#colour-templates)
+- The colour editor gains an **Alpha (opacity)** slider. See [Opacity](/2686V-v4-Manual/en/reference/colors/#opacity)
 
 Applies to: all plugins
 
@@ -205,9 +215,22 @@ Applies to: all plugins
 ## Toggles as ON/OFF switches
 
 Toggles are now ON/OFF switches with a knob instead of check boxes. The knob is on the **left for ON
-and on the right for OFF**. See [ON/OFF switches](/2686V-v4-Manual/en/guide/screen/#onoff-switches).
+and on the right for OFF**. Buttons such as the graph buttons (AMP, PIT and so on) are now square buttons
+that light up as a whole. See [ON/OFF switches](/2686V-v4-Manual/en/guide/screen/#onoff-switches).
 
 Applies to: all plugins
+
+## One look for the controls
+
+- **Sliders** — the zoom, key and colour sliders and the like now match the parameter sliders
+- **Combo boxes, popup menus and buttons** — the shadow and the black outline are gone, and they share
+  one shape and set of colours on every screen. Buttons placed side by side are joined and divided by
+  a black line. You can change the colours too. See
+  [Combo boxes, menus and buttons](/2686V-v4-Manual/en/guide/screen/#combo-boxes-menus-and-buttons)
+- **The buttons at the top right** — a little smaller, and packed to the right
+- **TARGET** — the gap before the name of an operator or pad is closed up
+
+Applies to: all plugins (TARGET: tabs with operators or pads)
 
 ## A tidier screen
 

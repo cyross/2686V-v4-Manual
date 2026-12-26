@@ -135,7 +135,7 @@ Click it to flip it.
 
 <figure class="shot shot--sm">
 	<img src="/2686V-v4-Manual/ui/parts/on_off.png" alt="A row of ON/OFF switches" />
-	<figcaption>Only AMP is ON; the rest are OFF</figcaption>
+	<figcaption>OFF above, ON below</figcaption>
 </figure>
 
 | Knob | State |
@@ -143,7 +143,44 @@ Click it to flip it.
 | **Left** | ON |
 | **Right** | OFF |
 
-The colours are `ToggleButton.Track` and `ToggleButton.Knob` in COLORS. Applies to: all plugins
+The colours are `ToggleButton.Track`, `ToggleButton.Knob` and `ToggleButton.Edge` (the rim) in COLORS.
+Applies to: all plugins
+
+Buttons that **pick one of several**, such as the graph buttons (AMP, PIT and so on) and ROUTING /
+FEEDBACK in the algorithm matrix, are square. The one picked lights up as a whole, in the
+colour of `ToggleButton.Knob`; the others use `ToggleButton.Track`.
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/lamp_buttons.png" alt="A row of square buttons" />
+	<figcaption>AMP is picked</figcaption>
+</figure>
+
+### Combo boxes, menus and buttons
+
+Combo boxes (drop-down lists), popup menus and standard buttons have the same shape and colours on every
+screen (from 4.5.0).
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/popup_menu.png" alt="A popup menu" />
+	<figcaption>A popup menu. The bright row is under the mouse; dimmed items cannot be picked</figcaption>
+</figure>
+
+<figure class="shot shot--sm">
+	<img src="/2686V-v4-Manual/ui/parts/text_buttons.png" alt="Joined standard buttons" />
+	<figcaption>Standard buttons side by side are joined and divided by a black line</figcaption>
+</figure>
+
+Buttons with a coloured background are not joined; they stand one by one.
+
+You can change the colours with these items in COLORS.
+
+| Control | Items |
+| --- | --- |
+| Combo box | items starting with `ComboBox.` (`Bg`: background, `Border`: outline, `Arrow`: triangle; those with `Popup` are for the open list) |
+| Popup menu | items starting with `PopupMenu.` (`SelectedBg`: selected row, `TextDisabled`: text of items you cannot pick, `Separator`: dividing line, and so on) |
+| Standard button | items starting with `TextButton.` (`BgDown`: background while pressed, `Border`: outline, `Separator`: divider between buttons, and so on) |
+
+Applies to: all plugins
 
 ### Sections that are switched off
 

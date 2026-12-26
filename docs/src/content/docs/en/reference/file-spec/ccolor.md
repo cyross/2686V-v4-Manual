@@ -34,7 +34,7 @@ Unlike the other parameter files, it is not wrapped in `values` — it carries
 ## How a colour is written
 
 **Eight hexadecimal digits, `aarrggbb`.** The first two are the opacity; `ff`
-is fully opaque.
+is fully opaque. Six digits, `rrggbb`, are read as opaque (`ff`) (from 4.5.0).
 
 The colour names are listed under
 [colour names](/2686V-v4-Manual/en/reference/color-names/).
@@ -53,5 +53,10 @@ still loads.
 `init_colors.ccolor.json` ([Colours loaded at startup](/2686V-v4-Manual/en/reference/colors/#colours-loaded-at-startup), from 4.5.0)
 has the same shape. When it is made automatically it holds **every colour**, not just the ones you changed.
 At startup, colours it does not mention stay at their defaults.
+
+The [colour templates](/2686V-v4-Manual/en/reference/colors/#colour-templates) (from 4.5.0) hold every colour too.
+
+Files made automatically carry a `generated` item. It marks whether the contents have been edited by hand:
+a new version remakes the file only while the mark matches the contents.
 
 For where the files live, see [File formats and locations](/2686V-v4-Manual/en/files/format/).
