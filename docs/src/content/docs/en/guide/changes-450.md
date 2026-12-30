@@ -131,6 +131,19 @@ Sets the level the attack climbs to. It only applies with **USE AL** on. See
 
 Applies to: the AMP ENV of channels and RHYTHM pads, and of OPZX7 and OP24 operators
 
+## "OP STEREO", which places operators left to right and near to far
+
+Each operator can have its own left-right (**PAN**) and near-far (**DEPTH**) position.
+
+- It only works while **OP STEREO** in PANPOT is on
+- It applies only where a carrier is output; modulation stays mono
+- **STEREO PAN** / **STEREO DEPTH** were added to the TARGET of PARAM ENV and TAP PARAM SEQUENCER
+- (1) and (2) in the build process preview also draw L / M / R on top of each other while OP STEREO is on
+
+See [STEREO](/2686V-v4-Manual/en/chips/opzx7/#stereo).
+
+Applies to: 2686V, 2686VLight, OPZX7S and OP24V
+
 ## The algorithm matrix dialog
 
 - The matrix is now wired in a dialog opened with "**Edit**", with buttons that switch many boxes at once

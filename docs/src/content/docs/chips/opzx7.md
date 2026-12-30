@@ -327,6 +327,34 @@ OPS のやり方だけ**折れ点を持ちます**。ある音の高さを境に
 | **MASK** | このオペレータを鳴らさない | [`OPZX7_OP[0-7]_MASK`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-mask) |
 | **Enable** | 定位を使う | [`OPZX7_PANPOT_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-panpot-en) |
 | **PANPOT** | 定位。0 が左、15 が中央、31 が右 | [`OPZX7_PANPOT`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-panpot) |
+| **OP STEREO** | オペレータごとの位置（[STEREO](#stereo)）を使う（**独自**・4.5.0 から） | [`OPZX7_STEREO_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-stereo-en) |
+
+### STEREO
+
+オペレータを、左右と前後に置きます（**独自**・4.5.0 から）。PANPOT の **OP STEREO** を入れたときだけ
+効きます。初期値は切で、切のあいだはこれまでと同じ音です。
+
+| つまみ | 内容 | 範囲 | 初期値 | オートメーション |
+| --- | --- | --- | --- | --- |
+| **PAN** | 左右の位置。-1 が左端、0 が中央、1 が右端 | -1 〜 1 | 0 | [`OPZX7_OP[0-7]_ST_PAN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-st-pan) |
+| **DEPTH** | 前後の位置。0 が手前、1 がいちばん奥。奥ほど音が小さく、こもった音になる | 0 〜 1 | 0 | [`OPZX7_OP[0-7]_ST_DEPTH`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-st-depth) |
+
+- 効くのは**キャリアが音を出すところだけ**です。変調とフィードバックは、これまでどおりモノラルのままです。
+  キャリアとモジュレータを兼ねるオペレータでも、ほかのオペレータへの変調は変わりません
+- つまみは、TARGET のオペレータがキャリアのときだけ動かせます。**ALG ENV** を使っているあいだは、
+  いまの ALG でキャリアでないオペレータも動かせます
+- PAN は、振った側の音量をそのままにして、反対側だけを下げます。チャンネル全体の **PANPOT** と
+  ユニゾンの広がりは、このあとに掛かります
+- DEPTH は音量と高域だけを変えます。残響は付かないので、奥行きをさらに出すときは FX の
+  [REVERB](/2686V-v4-Manual/fx/reverb/) と組み合わせてください
+- [PARAM ENV](/2686V-v4-Manual/chips/common/#param-env256) と
+  [TAP PARAM SEQUENCER](/2686V-v4-Manual/chips/common/#tap-param-sequencer) の TARGET で **STEREO PAN** /
+  **STEREO DEPTH** を選ぶと、鳴っているあいだに動かせます
+
+:::tip[離したあとの位置]
+PARAM ENV の LR（離したあとに向かう値）は、はじめは中央・手前です。離したあとも位置を
+保ちたいときは、LR も同じ値にしてください。
+:::
 
 ## オペレータごとのエンベロープ
 

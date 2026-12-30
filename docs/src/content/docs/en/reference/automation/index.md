@@ -5,7 +5,7 @@ sidebar:
   order: 0
 ---
 
-Every parameter you can drive from your DAW's automation — **15,516** in total,
+Every parameter you can drive from your DAW's automation — **15,533** in total,
 split into one page per channel.
 
 The list is written out from what the plugin actually registers, so it cannot

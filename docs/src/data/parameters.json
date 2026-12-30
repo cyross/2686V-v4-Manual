@@ -1,7 +1,7 @@
 {
   "plugin": "ParamDump",
   "version": "4.5.0",
-  "count": 15516,
+  "count": 15533,
   "parameters": [
     {
       "id": "MODE",
@@ -45741,6 +45741,14 @@
       "default": 15
     },
     {
+      "id": "OPZX7_STEREO_EN",
+      "name": "OPZX7S OP Stereo Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
+    },
+    {
       "id": "OPZX7_UNI_VOICES",
       "name": "OPZX7S Unison Voices",
       "type": "Int",
@@ -48580,7 +48588,7 @@
       "name": "OPZX7S Op1 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -50320,6 +50328,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP0_ST_PAN",
+      "name": "OPZX7S Op1 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP0_ST_DEPTH",
+      "name": "OPZX7S Op1 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP0_HOLD_EN",
       "name": "OPZX7S Op1 SSG Hold Enable",
       "type": "Bool",
@@ -51560,7 +51586,7 @@
       "name": "OPZX7S Op2 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -53300,6 +53326,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP1_ST_PAN",
+      "name": "OPZX7S Op2 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP1_ST_DEPTH",
+      "name": "OPZX7S Op2 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP1_HOLD_EN",
       "name": "OPZX7S Op2 SSG Hold Enable",
       "type": "Bool",
@@ -54540,7 +54584,7 @@
       "name": "OPZX7S Op3 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -56280,6 +56324,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP2_ST_PAN",
+      "name": "OPZX7S Op3 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP2_ST_DEPTH",
+      "name": "OPZX7S Op3 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP2_HOLD_EN",
       "name": "OPZX7S Op3 SSG Hold Enable",
       "type": "Bool",
@@ -57520,7 +57582,7 @@
       "name": "OPZX7S Op4 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -59260,6 +59322,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP3_ST_PAN",
+      "name": "OPZX7S Op4 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP3_ST_DEPTH",
+      "name": "OPZX7S Op4 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP3_HOLD_EN",
       "name": "OPZX7S Op4 SSG Hold Enable",
       "type": "Bool",
@@ -60500,7 +60580,7 @@
       "name": "OPZX7S Op5 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -62240,6 +62320,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP4_ST_PAN",
+      "name": "OPZX7S Op5 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP4_ST_DEPTH",
+      "name": "OPZX7S Op5 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP4_HOLD_EN",
       "name": "OPZX7S Op5 SSG Hold Enable",
       "type": "Bool",
@@ -63480,7 +63578,7 @@
       "name": "OPZX7S Op6 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -65220,6 +65318,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP5_ST_PAN",
+      "name": "OPZX7S Op6 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP5_ST_DEPTH",
+      "name": "OPZX7S Op6 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP5_HOLD_EN",
       "name": "OPZX7S Op6 SSG Hold Enable",
       "type": "Bool",
@@ -66460,7 +66576,7 @@
       "name": "OPZX7S Op7 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -68200,6 +68316,24 @@
       "default": false
     },
     {
+      "id": "OPZX7_OP6_ST_PAN",
+      "name": "OPZX7S Op7 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP6_ST_DEPTH",
+      "name": "OPZX7S Op7 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OPZX7_OP6_HOLD_EN",
       "name": "OPZX7S Op7 SSG Hold Enable",
       "type": "Bool",
@@ -69440,7 +69574,7 @@
       "name": "OPZX7S Op8 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -71178,6 +71312,24 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OPZX7_OP7_ST_PAN",
+      "name": "OPZX7S Op8 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OPZX7_OP7_ST_DEPTH",
+      "name": "OPZX7S Op8 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
     },
     {
       "id": "OPZX7_OP7_HOLD_EN",

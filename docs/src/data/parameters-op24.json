@@ -1,7 +1,7 @@
 {
   "plugin": "ParamDumpOp24",
   "version": "4.5.0",
-  "count": 9053,
+  "count": 9102,
   "parameters": [
     {
       "id": "MODE",
@@ -605,6 +605,14 @@
       "min": 0,
       "max": 31,
       "default": 15
+    },
+    {
+      "id": "OP24_STEREO_EN",
+      "name": "OP24S OP Stereo Enable",
+      "type": "Bool",
+      "min": false,
+      "max": true,
+      "default": false
     },
     {
       "id": "OP24_UNI_VOICES",
@@ -3333,7 +3341,7 @@
       "name": "OP24S Op1 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -5073,6 +5081,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP0_ST_PAN",
+      "name": "OP24S Op1 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP0_ST_DEPTH",
+      "name": "OP24S Op1 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP0_HOLD_EN",
       "name": "OP24S Op1 SSG Hold Enable",
       "type": "Bool",
@@ -6313,7 +6339,7 @@
       "name": "OP24S Op2 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -8053,6 +8079,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP1_ST_PAN",
+      "name": "OP24S Op2 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP1_ST_DEPTH",
+      "name": "OP24S Op2 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP1_HOLD_EN",
       "name": "OP24S Op2 SSG Hold Enable",
       "type": "Bool",
@@ -9293,7 +9337,7 @@
       "name": "OP24S Op3 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -11033,6 +11077,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP2_ST_PAN",
+      "name": "OP24S Op3 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP2_ST_DEPTH",
+      "name": "OP24S Op3 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP2_HOLD_EN",
       "name": "OP24S Op3 SSG Hold Enable",
       "type": "Bool",
@@ -12273,7 +12335,7 @@
       "name": "OP24S Op4 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -14013,6 +14075,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP3_ST_PAN",
+      "name": "OP24S Op4 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP3_ST_DEPTH",
+      "name": "OP24S Op4 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP3_HOLD_EN",
       "name": "OP24S Op4 SSG Hold Enable",
       "type": "Bool",
@@ -15253,7 +15333,7 @@
       "name": "OP24S Op5 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -16993,6 +17073,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP4_ST_PAN",
+      "name": "OP24S Op5 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP4_ST_DEPTH",
+      "name": "OP24S Op5 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP4_HOLD_EN",
       "name": "OP24S Op5 SSG Hold Enable",
       "type": "Bool",
@@ -18233,7 +18331,7 @@
       "name": "OP24S Op6 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -19973,6 +20071,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP5_ST_PAN",
+      "name": "OP24S Op6 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP5_ST_DEPTH",
+      "name": "OP24S Op6 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP5_HOLD_EN",
       "name": "OP24S Op6 SSG Hold Enable",
       "type": "Bool",
@@ -21213,7 +21329,7 @@
       "name": "OP24S Op7 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -22953,6 +23069,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP6_ST_PAN",
+      "name": "OP24S Op7 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP6_ST_DEPTH",
+      "name": "OP24S Op7 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP6_HOLD_EN",
       "name": "OP24S Op7 SSG Hold Enable",
       "type": "Bool",
@@ -24193,7 +24327,7 @@
       "name": "OP24S Op8 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -25933,6 +26067,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP7_ST_PAN",
+      "name": "OP24S Op8 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP7_ST_DEPTH",
+      "name": "OP24S Op8 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP7_HOLD_EN",
       "name": "OP24S Op8 SSG Hold Enable",
       "type": "Bool",
@@ -27173,7 +27325,7 @@
       "name": "OP24S Op9 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -28913,6 +29065,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP8_ST_PAN",
+      "name": "OP24S Op9 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP8_ST_DEPTH",
+      "name": "OP24S Op9 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP8_HOLD_EN",
       "name": "OP24S Op9 SSG Hold Enable",
       "type": "Bool",
@@ -30153,7 +30323,7 @@
       "name": "OP24S Op10 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -31893,6 +32063,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP9_ST_PAN",
+      "name": "OP24S Op10 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP9_ST_DEPTH",
+      "name": "OP24S Op10 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP9_HOLD_EN",
       "name": "OP24S Op10 SSG Hold Enable",
       "type": "Bool",
@@ -33133,7 +33321,7 @@
       "name": "OP24S Op11 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -34873,6 +35061,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP10_ST_PAN",
+      "name": "OP24S Op11 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP10_ST_DEPTH",
+      "name": "OP24S Op11 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP10_HOLD_EN",
       "name": "OP24S Op11 SSG Hold Enable",
       "type": "Bool",
@@ -36113,7 +36319,7 @@
       "name": "OP24S Op12 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -37853,6 +38059,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP11_ST_PAN",
+      "name": "OP24S Op12 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP11_ST_DEPTH",
+      "name": "OP24S Op12 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP11_HOLD_EN",
       "name": "OP24S Op12 SSG Hold Enable",
       "type": "Bool",
@@ -39093,7 +39317,7 @@
       "name": "OP24S Op13 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -40833,6 +41057,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP12_ST_PAN",
+      "name": "OP24S Op13 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP12_ST_DEPTH",
+      "name": "OP24S Op13 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP12_HOLD_EN",
       "name": "OP24S Op13 SSG Hold Enable",
       "type": "Bool",
@@ -42073,7 +42315,7 @@
       "name": "OP24S Op14 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -43813,6 +44055,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP13_ST_PAN",
+      "name": "OP24S Op14 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP13_ST_DEPTH",
+      "name": "OP24S Op14 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP13_HOLD_EN",
       "name": "OP24S Op14 SSG Hold Enable",
       "type": "Bool",
@@ -45053,7 +45313,7 @@
       "name": "OP24S Op15 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -46793,6 +47053,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP14_ST_PAN",
+      "name": "OP24S Op15 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP14_ST_DEPTH",
+      "name": "OP24S Op15 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP14_HOLD_EN",
       "name": "OP24S Op15 SSG Hold Enable",
       "type": "Bool",
@@ -48033,7 +48311,7 @@
       "name": "OP24S Op16 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -49773,6 +50051,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP15_ST_PAN",
+      "name": "OP24S Op16 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP15_ST_DEPTH",
+      "name": "OP24S Op16 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP15_HOLD_EN",
       "name": "OP24S Op16 SSG Hold Enable",
       "type": "Bool",
@@ -51013,7 +51309,7 @@
       "name": "OP24S Op17 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -52753,6 +53049,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP16_ST_PAN",
+      "name": "OP24S Op17 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP16_ST_DEPTH",
+      "name": "OP24S Op17 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP16_HOLD_EN",
       "name": "OP24S Op17 SSG Hold Enable",
       "type": "Bool",
@@ -53993,7 +54307,7 @@
       "name": "OP24S Op18 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -55733,6 +56047,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP17_ST_PAN",
+      "name": "OP24S Op18 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP17_ST_DEPTH",
+      "name": "OP24S Op18 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP17_HOLD_EN",
       "name": "OP24S Op18 SSG Hold Enable",
       "type": "Bool",
@@ -56973,7 +57305,7 @@
       "name": "OP24S Op19 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -58713,6 +59045,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP18_ST_PAN",
+      "name": "OP24S Op19 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP18_ST_DEPTH",
+      "name": "OP24S Op19 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP18_HOLD_EN",
       "name": "OP24S Op19 SSG Hold Enable",
       "type": "Bool",
@@ -59953,7 +60303,7 @@
       "name": "OP24S Op20 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -61693,6 +62043,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP19_ST_PAN",
+      "name": "OP24S Op20 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP19_ST_DEPTH",
+      "name": "OP24S Op20 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP19_HOLD_EN",
       "name": "OP24S Op20 SSG Hold Enable",
       "type": "Bool",
@@ -62933,7 +63301,7 @@
       "name": "OP24S Op21 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -64673,6 +65041,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP20_ST_PAN",
+      "name": "OP24S Op21 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP20_ST_DEPTH",
+      "name": "OP24S Op21 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP20_HOLD_EN",
       "name": "OP24S Op21 SSG Hold Enable",
       "type": "Bool",
@@ -65913,7 +66299,7 @@
       "name": "OP24S Op22 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -67653,6 +68039,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP21_ST_PAN",
+      "name": "OP24S Op22 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP21_ST_DEPTH",
+      "name": "OP24S Op22 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP21_HOLD_EN",
       "name": "OP24S Op22 SSG Hold Enable",
       "type": "Bool",
@@ -68893,7 +69297,7 @@
       "name": "OP24S Op23 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -70633,6 +71037,24 @@
       "default": false
     },
     {
+      "id": "OP24_OP22_ST_PAN",
+      "name": "OP24S Op23 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP22_ST_DEPTH",
+      "name": "OP24S Op23 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
       "id": "OP24_OP22_HOLD_EN",
       "name": "OP24S Op23 SSG Hold Enable",
       "type": "Bool",
@@ -71873,7 +72295,7 @@
       "name": "OP24S Op24 ParamEnv Target",
       "type": "Int",
       "min": 0,
-      "max": 43,
+      "max": 45,
       "default": 0
     },
     {
@@ -73611,6 +74033,24 @@
       "min": false,
       "max": true,
       "default": false
+    },
+    {
+      "id": "OP24_OP23_ST_PAN",
+      "name": "OP24S Op24 Stereo Pan",
+      "type": "Float",
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
+    },
+    {
+      "id": "OP24_OP23_ST_DEPTH",
+      "name": "OP24S Op24 Stereo Depth",
+      "type": "Float",
+      "min": 0.0,
+      "max": 1.0,
+      "step": 0.000099999997474,
+      "default": 0.0
     },
     {
       "id": "OP24_OP23_HOLD_EN",

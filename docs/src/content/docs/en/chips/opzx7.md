@@ -309,6 +309,33 @@ Silencing an operator, position in the stereo field, and extra behaviour.
 | **MASK** | Do not sound this operator | [`OPZX7_OP[0-7]_MASK`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-mask) |
 | **Enable** | Use panning | [`OPZX7_PANPOT_EN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-panpot-en) |
 | **PANPOT** | Position. 0 is left, 15 centre, 31 right | [`OPZX7_PANPOT`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-panpot) |
+| **OP STEREO** | Use a position per operator ([STEREO](#stereo)) (**ours**, from 4.5.0) | [`OPZX7_STEREO_EN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-stereo-en) |
+
+### STEREO
+
+Places operators left to right and near to far (**ours**, from 4.5.0). It only works while **OP STEREO** in
+PANPOT is on. It is off by default, and while it is off the sound is the same as before.
+
+| Knob | What it does | Range | Default | Automation |
+| --- | --- | --- | --- | --- |
+| **PAN** | Left-right position. -1 is hard left, 0 centre, 1 hard right | -1 – 1 | 0 | [`OPZX7_OP[0-7]_ST_PAN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-st-pan) |
+| **DEPTH** | Near-far position. 0 is nearest, 1 farthest. The farther, the quieter and duller | 0 – 1 | 0 | [`OPZX7_OP[0-7]_ST_DEPTH`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-st-depth) |
+
+- It applies **only where a carrier is output**. Modulation and feedback stay mono, as before. Even for an operator
+  that is both a carrier and a modulator, its modulation of the others does not change
+- The knobs can only be moved while the TARGET operator is a carrier. While **ALG ENV** is in use, operators that
+  are not carriers in the current ALG can be moved too
+- PAN keeps the level of the side it moves towards and lowers only the other side. The channel's own **PANPOT** and
+  the unison spread are applied after this
+- DEPTH changes only the level and the high end. It adds no reverberation, so combine it with the
+  [REVERB](/2686V-v4-Manual/en/fx/reverb/) effect for more distance
+- Choosing **STEREO PAN** / **STEREO DEPTH** as the TARGET of [PARAM ENV](/2686V-v4-Manual/en/chips/common/#param-env256) or
+  [TAP PARAM SEQUENCER](/2686V-v4-Manual/en/chips/common/#tap-param-sequencer) moves them while the note sounds
+
+:::tip[The position after release]
+LR in PARAM ENV (the value it heads for after release) starts at the centre and nearest. To keep the position
+after the key is released, set LR to the same value.
+:::
 
 ## Envelopes per operator
 

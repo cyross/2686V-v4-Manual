@@ -50,6 +50,7 @@ the default.
 | `feedback8` | decimal | -8 – 8 | 0 |
 | `panpotEnable` | boolean | false / true | false |
 | `panpot` | integer | 0 – 31 | 15 |
+| `opStereo` (from 4.5.0) | boolean | false / true | false |
 
 ## The nested blocks in a channel
 
@@ -103,6 +104,8 @@ Eight operators are listed. Each one carries the following.
 | `xof` | boolean | false / true | false |
 | `kor` | boolean | false / true | false |
 | `mask` | boolean | false / true | false |
+| `stereoPan` (from 4.5.0) | decimal | -1 – 1 | 0 |
+| `stereoDepth` (from 4.5.0) | decimal | 0 – 1 | 0 |
 | `ws` | integer | 1 – 74 (choice number + 1) | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |

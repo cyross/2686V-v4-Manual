@@ -647,7 +647,9 @@ Eight frames sit in each of three rows.
 | Row 3 | (1) Raw (the operators simply added up) (2) after the processing inside the sound source (after SSG HW ENV, WT AMP MOD, AMP ENV, SSG SW ENV, BIT, interpolation and LEVEL) (3) after unison (4) after CHIP DAC (5) after FX (final) |
 
 - (1) is FM only. Unused stages keep their frame and show "OFF"
-- From (3) on, L / M / R are drawn on top of each other
+- From (3) on, L / M / R are drawn on top of each other. So are (1) and (2) while
+  [OP STEREO](/2686V-v4-Manual/en/chips/opzx7/#stereo) is on (from 4.5.0). The operators in rows 1 and 2 are shown before they
+  are placed
 - For RHYTHM, row 3 is the mix of only the pads ticked under "Pads to mix"
 - On OPZX7S, operators that do not reach the output through the algorithm are not built, and their
   frames say "Not used by the algorithm" (from 4.5.0)

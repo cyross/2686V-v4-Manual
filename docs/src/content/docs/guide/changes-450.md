@@ -131,6 +131,19 @@ UNISON/HARMONY です。くわしくは [パターン](/2686V-v4-Manual/chips/co
 
 対象: チャンネルと RHYTHM のパッドの AMP ENV、OPZX7・OP24 のオペレータの AMP ENV
 
+## オペレータを左右・前後に置く「OP STEREO」
+
+オペレータごとに、左右（**PAN**）と前後（**DEPTH**）の位置を決められます。
+
+- PANPOT の **OP STEREO** を入れたときだけ効きます
+- 効くのはキャリアが音を出すところだけで、変調はモノラルのままです
+- PARAM ENV と TAP PARAM SEQUENCER の TARGET に **STEREO PAN** / **STEREO DEPTH** を足しました
+- 生成過程プレビューの ① と ② も、OP STEREO を入れているあいだは L / M / R を重ねて描きます
+
+くわしくは [STEREO](/2686V-v4-Manual/chips/opzx7/#stereo) を参照してください。
+
+対象: 2686V・2686VLight・OPZX7S・OP24V
+
 ## アルゴリズムマトリックスのダイアログ
 
 - 「**編集**」で開くダイアログで組むようにしました。まとめて入切するボタンも付きます

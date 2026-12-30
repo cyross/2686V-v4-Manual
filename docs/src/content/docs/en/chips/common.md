@@ -640,7 +640,7 @@ Parameters you can choose (PARAM ENV's TARGET lists the same):
 | OPNA / OPN | ALG / FB / N88 LFO FREQ | TL / AR / DR / SR / SL / RR / KS / MUL / DT / FIX FREQ / N88 LFO AMS (OPNA also SSG-EG / SSG-EG FREQ / HW LFO FREQ / PMS / AMS) |
 | OPM | ALG / FB / HW LFO FREQ | TL / AR / D1R / D1L / D2R / RR / KS MODE / KS / KSR / KSL / MUL / MUL RATIO / DT1 / DT2 / FIX FREQ / SSG-EG FREQ |
 | OPL / OPL3 | ALG / FB | TL / AR / DR / SL / RR / KSL / MUL / EG / LFO AM and PM SPEED and DEPTH |
-| OPZX7S | ALG / FB OP1–8 / LFO PM FREQ / LFO AM FREQ | Register and real-valued ((F)) TL / AR / D1R / D1L / D2R / RR, the KS items, MUL / MUL RATIO / DT1–3 / WS / FIX FREQ / SSG-EG / SSG-EG FREQ / PCM SPEED, LFO PM FREQ, AM FREQ, PMS, AMS, PMD, AMD |
+| OPZX7S | ALG / FB OP1–8 / LFO PM FREQ / LFO AM FREQ | Register and real-valued ((F)) TL / AR / D1R / D1L / D2R / RR, the KS items, MUL / MUL RATIO / DT1–3 / WS / FIX FREQ / SSG-EG / SSG-EG FREQ / PCM SPEED, LFO PM FREQ, AM FREQ, PMS, AMS, PMD, AMD, STEREO PAN / STEREO DEPTH |
 | SSG | DUTY PRESET / DUTY / TRI PEAK / TRI FREQ / NOISE FREQ / TONE VALUE / NOISE VALUE / SPEED | — |
 | WT / WT2 | WAVE / SPEED | — |
 | WT+ | WAVE (wave memory slot) | — |
