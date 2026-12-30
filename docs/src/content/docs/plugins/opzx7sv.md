@@ -1,12 +1,12 @@
 ---
-title: OPZX7S
-description: OPZX7S の構成と使いどころ
+title: OPZX7SV
+description: OPZX7SV の構成と使いどころ
 sidebar:
   order: 6
 ---
 
 <figure class="shot shot--sm">
-  <img src="/2686V-v4-Manual/logos/OPZX7S.png" alt="OPZX7S ロゴ" width="128" height="128" />
+  <img src="/2686V-v4-Manual/logos/OPZX7SV.png" alt="OPZX7SV ロゴ" width="128" height="128" />
 	<figcaption>ロゴ</figcaption>
 </figure>
 
@@ -17,12 +17,12 @@ sidebar:
 ## プラグイン表示
 
 <figure class="shot">
-	<img src="/2686V-v4-Manual/ui/plugin/OPZX7S.png" alt="OPZX7S プラグイン全景" width="1780" height="920" />
+	<img src="/2686V-v4-Manual/ui/plugin/OPZX7SV.png" alt="OPZX7SV プラグイン全景" width="1780" height="920" />
 	<figcaption>プラグイン全景</figcaption>
 </figure>
 
 <figure class="shot shot--sm">
-	<img src="/2686V-v4-Manual/ui/about/OPZX7S.png" alt="OPZX7S ABOUTタブ" width="492" height="660" />
+	<img src="/2686V-v4-Manual/ui/about/OPZX7SV.png" alt="OPZX7SV ABOUTタブ" width="492" height="660" />
 	<figcaption>ABOUTタブ</figcaption>
 </figure>
 

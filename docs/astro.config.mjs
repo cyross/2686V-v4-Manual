@@ -131,7 +131,7 @@ export default defineConfig({
 						{ slug: 'plugins/2686vlight' },
 						{ slug: 'plugins/26v' },
 						{ slug: 'plugins/86v' },
-						{ slug: 'plugins/opzx7s' },
+						{ slug: 'plugins/opzx7sv' },
 						{ slug: 'plugins/op24v' },
 						{ slug: 'plugins/opnv' },
 						{ slug: 'plugins/oplv' },
