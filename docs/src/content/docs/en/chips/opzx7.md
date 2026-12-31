@@ -313,16 +313,19 @@ Silencing an operator, position in the stereo field, and extra behaviour.
 
 ### PANNER
 
-Places operators to the left or right of the listener, and in front or behind (**ours**, from 4.5.0). Positions are
-in **metres**. The section sits below **OPTIONAL** in the operator settings. It only works while **OP STEREO** in
+Places operators to the left or right of the listener, and in front or behind, and gives them a width (**ours**,
+from 4.5.0). Everything is in **metres**. The section sits below **OPTIONAL** in the operator settings. It only works while **OP STEREO** in
 PANPOT is on. It is off by default, and while it is off the sound is the same as before.
 
 | Knob | What it does | Range | Default | Automation |
 | --- | --- | --- | --- | --- |
 | **PAN** | Left-right position. Positive is right, negative left | -10 – 10 m | 0 | [`OPZX7_OP[0-7]_ST_PAN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-st-pan) |
 | **DEPTH** | Front-back position. Positive is in front, negative behind | -10 – 10 m | 0 | [`OPZX7_OP[0-7]_ST_DEPTH`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-st-depth) |
+| **USE WIDTH** | Use WIDTH | ON / OFF | OFF | [`OPZX7_OP[0-7]_ST_WIDTH_EN`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-st-width-en) |
+| **WIDTH** | How wide the source itself is | 0 – 10 m | 0 | [`OPZX7_OP[0-7]_ST_WIDTH`](/2686V-v4-Manual/en/reference/automation/opzx7/#opzx7-op-0-7-st-width) |
 
-With both at 0 the operator sounds from where the listener is, which is the same sound as with OP STEREO off.
+With PAN and DEPTH at 0 and USE WIDTH off, the operator sounds from where the listener is, which is the same sound
+as with OP STEREO off.
 
 #### How the position changes the sound
 
@@ -343,15 +346,34 @@ the distance PAN and DEPTH make together.
 - With the same PAN, the farther DEPTH takes it to the front or back, the closer it comes to the centre
 - Front and back have the same level, but the sound is **duller behind**
 
+#### The width of the source (WIDTH)
+
+With **USE WIDTH** on, the operator's sound can be spread to the left and right. The same width sounds narrower the
+farther away it is. The figures are a guide, with the widest possible spread as 100%.
+
+| WIDTH | PAN and DEPTH at 0 | 10 m in front |
+| --- | --- | --- |
+| 2 m | about 37% | about 10% |
+| 5 m | about 71% | about 24% |
+| 10 m | about 89% | about 44% |
+
+- A copy shifted by about 90 degrees is added to the left and taken from the right. When left and right are summed
+  to mono the copy cancels out, so the sound does not thin
+- The wider the setting, the slightly louder each side becomes (about 2.5 dB at the widest)
+- With PAN far to one side the other side is quiet, so the width is harder to hear
+- USE WIDTH changes the phase of the operator, so the way it blends with other carriers changes slightly. This is
+  so even with WIDTH at 0 m
+- On headphones, low notes may seem to lean to one side. Lower WIDTH if that bothers you
+
 #### Where it applies
 
 - It applies **only where a carrier is output**. Modulation and feedback stay mono, as before. Even for an operator
   that is both a carrier and a modulator, its modulation of the others does not change
-- The knobs can only be moved while the TARGET operator is a carrier. While **ALG ENV** is in use, operators that
+- The knobs can only be moved while the TARGET operator is a carrier (WIDTH also needs USE WIDTH on). While **ALG ENV** is in use, operators that
   are not carriers in the current ALG can be moved too
 - The channel's own **PANPOT** and the unison spread are applied after this
 - It adds no reverberation, so combine it with the [REVERB](/2686V-v4-Manual/en/fx/reverb/) effect for more distance
-- Choosing **STEREO PAN** / **STEREO DEPTH** as the TARGET of [PARAM ENV](/2686V-v4-Manual/en/chips/common/#param-env256) or
+- Choosing **STEREO PAN** / **STEREO DEPTH** / **STEREO WIDTH** as the TARGET of [PARAM ENV](/2686V-v4-Manual/en/chips/common/#param-env256) or
   [TAP PARAM SEQUENCER](/2686V-v4-Manual/en/chips/common/#tap-param-sequencer) moves them while the note sounds
 
 :::tip[The position after release]

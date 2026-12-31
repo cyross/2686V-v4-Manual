@@ -135,10 +135,11 @@ Applies to: the AMP ENV of channels and RHYTHM pads, and of OPZX7 and OP24 opera
 
 Each operator can have its own left-right (**PAN**) and front-back (**DEPTH**) position in metres, set in the new
 **PANNER** section of the operator settings. The farther away, the quieter and duller.
+With **USE WIDTH** on, the source can have a width (**WIDTH**) too.
 
 - It only works while **OP STEREO** in PANPOT is on
 - It applies only where a carrier is output; modulation stays mono
-- **STEREO PAN** / **STEREO DEPTH** were added to the TARGET of PARAM ENV and TAP PARAM SEQUENCER
+- **STEREO PAN** / **STEREO DEPTH** / **STEREO WIDTH** were added to the TARGET of PARAM ENV and TAP PARAM SEQUENCER
 - (1) and (2) in the build process preview also draw L / M / R on top of each other while OP STEREO is on
 
 See [PANNER](/2686V-v4-Manual/en/chips/opzx7/#panner).

@@ -106,6 +106,8 @@ Eight operators are listed. Each one carries the following.
 | `mask` | boolean | false / true | false |
 | `stereoPan` (from 4.5.0) | decimal | -10 – 10 (metres) | 0 |
 | `stereoDepth` (from 4.5.0) | decimal | -10 – 10 (metres) | 0 |
+| `stereoUseWidth` (from 4.5.0) | boolean | false / true | false |
+| `stereoWidth` (from 4.5.0) | decimal | 0 – 10 (metres) | 0 |
 | `ws` | integer | 1 – 74 (choice number + 1) | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |

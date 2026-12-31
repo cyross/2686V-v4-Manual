@@ -105,6 +105,8 @@ ALG ENV の項目はありません。
 | `mask` | 真偽 | false / true | false |
 | `stereoPan`（4.5.0 から） | 小数 | -10 〜 10（メートル） | 0 |
 | `stereoDepth`（4.5.0 から） | 小数 | -10 〜 10（メートル） | 0 |
+| `stereoUseWidth`（4.5.0 から） | 真偽 | false / true | false |
+| `stereoWidth`（4.5.0 から） | 小数 | 0 〜 10（メートル） | 0 |
 | `ws` | 整数 | 1 〜 74（選択肢の番号 + 1） | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |

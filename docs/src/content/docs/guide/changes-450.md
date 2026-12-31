@@ -135,10 +135,11 @@ UNISON/HARMONY です。くわしくは [パターン](/2686V-v4-Manual/chips/co
 
 オペレータごとに、左右（**PAN**）と前後（**DEPTH**）の位置をメートルで決められます。
 置くのは、オペレータの設定に足した **PANNER** の区分です。離れるほど小さく、こもった音になります。
+**USE WIDTH** を入れると、音源の横幅（**WIDTH**）も付けられます。
 
 - PANPOT の **OP STEREO** を入れたときだけ効きます
 - 効くのはキャリアが音を出すところだけで、変調はモノラルのままです
-- PARAM ENV と TAP PARAM SEQUENCER の TARGET に **STEREO PAN** / **STEREO DEPTH** を足しました
+- PARAM ENV と TAP PARAM SEQUENCER の TARGET に **STEREO PAN** / **STEREO DEPTH** / **STEREO WIDTH** を足しました
 - 生成過程プレビューの ① と ② も、OP STEREO を入れているあいだは L / M / R を重ねて描きます
 
 くわしくは [PANNER](/2686V-v4-Manual/chips/opzx7/#panner) を参照してください。
