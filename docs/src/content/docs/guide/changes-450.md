@@ -133,14 +133,15 @@ UNISON/HARMONY です。くわしくは [パターン](/2686V-v4-Manual/chips/co
 
 ## オペレータを左右・前後に置く「OP STEREO」
 
-オペレータごとに、左右（**PAN**）と前後（**DEPTH**）の位置を決められます。
+オペレータごとに、左右（**PAN**）と前後（**DEPTH**）の位置をメートルで決められます。
+置くのは、オペレータの設定に足した **PANNER** の区分です。離れるほど小さく、こもった音になります。
 
 - PANPOT の **OP STEREO** を入れたときだけ効きます
 - 効くのはキャリアが音を出すところだけで、変調はモノラルのままです
 - PARAM ENV と TAP PARAM SEQUENCER の TARGET に **STEREO PAN** / **STEREO DEPTH** を足しました
 - 生成過程プレビューの ① と ② も、OP STEREO を入れているあいだは L / M / R を重ねて描きます
 
-くわしくは [STEREO](/2686V-v4-Manual/chips/opzx7/#stereo) を参照してください。
+くわしくは [PANNER](/2686V-v4-Manual/chips/opzx7/#panner) を参照してください。
 
 対象: 2686V・2686VLight・OPZX7S・OP24V
 

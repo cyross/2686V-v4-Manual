@@ -648,7 +648,7 @@ Eight frames sit in each of three rows.
 
 - (1) is FM only. Unused stages keep their frame and show "OFF"
 - From (3) on, L / M / R are drawn on top of each other. So are (1) and (2) while
-  [OP STEREO](/2686V-v4-Manual/en/chips/opzx7/#stereo) is on (from 4.5.0). The operators in rows 1 and 2 are shown before they
+  [OP STEREO](/2686V-v4-Manual/en/chips/opzx7/#panner) is on (from 4.5.0). The operators in rows 1 and 2 are shown before they
   are placed
 - For RHYTHM, row 3 is the mix of only the pads ticked under "Pads to mix"
 - On OPZX7S, operators that do not reach the output through the algorithm are not built, and their

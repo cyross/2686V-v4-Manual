@@ -103,8 +103,8 @@ ALG ENV の項目はありません。
 | `xof` | 真偽 | false / true | false |
 | `kor` | 真偽 | false / true | false |
 | `mask` | 真偽 | false / true | false |
-| `stereoPan`（4.5.0 から） | 小数 | -1 〜 1 | 0 |
-| `stereoDepth`（4.5.0 から） | 小数 | 0 〜 1 | 0 |
+| `stereoPan`（4.5.0 から） | 小数 | -10 〜 10（メートル） | 0 |
+| `stereoDepth`（4.5.0 から） | 小数 | -10 〜 10（メートル） | 0 |
 | `ws` | 整数 | 1 〜 74（選択肢の番号 + 1） | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |

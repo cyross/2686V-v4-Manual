@@ -104,8 +104,8 @@ Eight operators are listed. Each one carries the following.
 | `xof` | boolean | false / true | false |
 | `kor` | boolean | false / true | false |
 | `mask` | boolean | false / true | false |
-| `stereoPan` (from 4.5.0) | decimal | -1 – 1 | 0 |
-| `stereoDepth` (from 4.5.0) | decimal | 0 – 1 | 0 |
+| `stereoPan` (from 4.5.0) | decimal | -10 – 10 (metres) | 0 |
+| `stereoDepth` (from 4.5.0) | decimal | -10 – 10 (metres) | 0 |
 | `ws` | integer | 1 – 74 (choice number + 1) | 1 |
 | `pcmFile` | ? | — | — |
 | `wtFile` | ? | — | — |

@@ -327,32 +327,54 @@ OPS のやり方だけ**折れ点を持ちます**。ある音の高さを境に
 | **MASK** | このオペレータを鳴らさない | [`OPZX7_OP[0-7]_MASK`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-mask) |
 | **Enable** | 定位を使う | [`OPZX7_PANPOT_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-panpot-en) |
 | **PANPOT** | 定位。0 が左、15 が中央、31 が右 | [`OPZX7_PANPOT`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-panpot) |
-| **OP STEREO** | オペレータごとの位置（[STEREO](#stereo)）を使う（**独自**・4.5.0 から） | [`OPZX7_STEREO_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-stereo-en) |
+| **OP STEREO** | オペレータごとの位置（[PANNER](#panner)）を使う（**独自**・4.5.0 から） | [`OPZX7_STEREO_EN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-stereo-en) |
 
-### STEREO
+### PANNER
 
-オペレータを、左右と前後に置きます（**独自**・4.5.0 から）。PANPOT の **OP STEREO** を入れたときだけ
-効きます。初期値は切で、切のあいだはこれまでと同じ音です。
+オペレータを、聴く人から見た左右と前後に置きます（**独自**・4.5.0 から）。位置は**メートル**で決めます。
+区分は、オペレータの設定の **OPTIONAL** の下にあります。PANPOT の **OP STEREO** を入れたときだけ効きます。
+初期値は切で、切のあいだはこれまでと同じ音です。
 
 | つまみ | 内容 | 範囲 | 初期値 | オートメーション |
 | --- | --- | --- | --- | --- |
-| **PAN** | 左右の位置。-1 が左端、0 が中央、1 が右端 | -1 〜 1 | 0 | [`OPZX7_OP[0-7]_ST_PAN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-st-pan) |
-| **DEPTH** | 前後の位置。0 が手前、1 がいちばん奥。奥ほど音が小さく、こもった音になる | 0 〜 1 | 0 | [`OPZX7_OP[0-7]_ST_DEPTH`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-st-depth) |
+| **PAN** | 左右の位置。正の値が右、負の値が左 | -10 〜 10 m | 0 | [`OPZX7_OP[0-7]_ST_PAN`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-st-pan) |
+| **DEPTH** | 前後の位置。正の値が前、負の値が後ろ | -10 〜 10 m | 0 | [`OPZX7_OP[0-7]_ST_DEPTH`](/2686V-v4-Manual/reference/automation/opzx7/#opzx7-op-0-7-st-depth) |
+
+どちらも 0 なら、聴く人と同じ位置で鳴っている音、つまり OP STEREO が切のときと同じ音です。
+
+#### 位置と音の変わり方
+
+聴く人から離れるほど、音が小さく、こもった音になります。音量と左右は、PAN と DEPTH を合わせた
+距離で決まります。
+
+| 位置 | 音量 | 左右 |
+| --- | --- | --- |
+| 前か後ろへ 1 m | 約 -0.6 dB | 中央 |
+| 前か後ろへ 5 m | 約 -7 dB | 中央 |
+| 前か後ろへ 10 m | 約 -12 dB | 中央 |
+| 右へ 1 m | 約 -0.6 dB | 少し右 |
+| 右へ 5 m | 約 -7 dB | 大きく右 |
+| 右へ 10 m | 約 -12 dB | ほぼ右端 |
+| 右へ 5 m・前へ 10 m | 約 -13 dB | 右寄り |
+
+- PAN だけを動かしても、離れたぶん音が小さくなります。音量を保ちたいときは TL で補ってください
+- 同じ PAN でも、DEPTH で前後に離れるほど中央へ寄ります
+- 前と後ろは音量が同じで、**後ろのほうがこもった音**になります
+
+#### 効く範囲
 
 - 効くのは**キャリアが音を出すところだけ**です。変調とフィードバックは、これまでどおりモノラルのままです。
   キャリアとモジュレータを兼ねるオペレータでも、ほかのオペレータへの変調は変わりません
 - つまみは、TARGET のオペレータがキャリアのときだけ動かせます。**ALG ENV** を使っているあいだは、
   いまの ALG でキャリアでないオペレータも動かせます
-- PAN は、振った側の音量をそのままにして、反対側だけを下げます。チャンネル全体の **PANPOT** と
-  ユニゾンの広がりは、このあとに掛かります
-- DEPTH は音量と高域だけを変えます。残響は付かないので、奥行きをさらに出すときは FX の
-  [REVERB](/2686V-v4-Manual/fx/reverb/) と組み合わせてください
+- チャンネル全体の **PANPOT** とユニゾンの広がりは、このあとに掛かります
+- 残響は付かないので、奥行きをさらに出すときは FX の [REVERB](/2686V-v4-Manual/fx/reverb/) と組み合わせてください
 - [PARAM ENV](/2686V-v4-Manual/chips/common/#param-env256) と
   [TAP PARAM SEQUENCER](/2686V-v4-Manual/chips/common/#tap-param-sequencer) の TARGET で **STEREO PAN** /
   **STEREO DEPTH** を選ぶと、鳴っているあいだに動かせます
 
 :::tip[離したあとの位置]
-PARAM ENV の LR（離したあとに向かう値）は、はじめは中央・手前です。離したあとも位置を
+PARAM ENV の LR（離したあとに向かう値）は、はじめは 0 m です。離したあとも位置を
 保ちたいときは、LR も同じ値にしてください。
 :::
 
