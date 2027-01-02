@@ -378,6 +378,23 @@ The options are always shown in their respective native scripts — "日本語" 
 
 By default, the plugin automatically detects your OS language (falling back to English for any language other than Japanese). Switching the language rebuilds the screen on the fly.
 
+### The `*` on the preset name — unsaved changes
+
+Changing a parameter puts a `*` in front of the preset name (from 4.5.0), to show that there are changes
+you have not saved. It appears on the preset name in the channel tabs and in the
+[mini player and minimum views](#view-modes). 2686VFX shows it in the mini player and minimum views only.
+
+It goes away when:
+
+- you save the preset
+- you export a channel parameter file (in 2686VFX, the FX parameter file)
+- the undo history becomes empty: everything is undone, a preset is loaded, or the history is cleared
+  in SETTINGS
+
+Exporting just an operator or a section leaves it on.
+
+A preset that has not been saved and has no name yet is shown as "[Untitled]".
+
 ### Simple view
 
 There are enough sections that a tab runs long, so SETTINGS carries a switch
@@ -772,7 +789,7 @@ all open the same list, covering most of the window.
 
 | Control | What it does |
 | --- | --- |
-| Keyword | While something is typed, the search reaches into the folders below. It sits with Kind and File format inside the white **Search** frame |
+| Keyword | While something is typed, the search reaches into the folders below. It sits with Kind and File format inside the white **Search** frame. When a search takes a while, "Searching" covers the list; you can keep typing in the meantime (from 4.5.0) |
 | Kind | Narrows to OPNA / OPM / wave (WT) and so on |
 | File format | Narrows to JSON / YAML / plain |
 | Heading | Each click cycles unsorted, ascending, descending |
@@ -822,8 +839,8 @@ built and shown (from 4.4.1). It is shared by every folder and saved to the sett
 - With "**Auto-generate all previews**" on in SETTINGS, opening a folder with any preview missing builds all of them (from 4.4.1; off by default)
 
 When saving, the name field holds **only the name**. The extension is shown to the right of the
-field and is added when the file is written (from 4.5.0). Double-clicking an existing file puts its
-name in the field.
+field and is added when the file is written (from 4.5.0). **Clicking** a file in the list puts its name
+in the field (from 4.5.0), so you can save under the next number without typing it all again.
 
 Rows are chosen with a **double click** — folders included: one click selects,
 two enters. The first row goes up to the parent folder.

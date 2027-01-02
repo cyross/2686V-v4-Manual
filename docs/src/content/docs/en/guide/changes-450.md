@@ -72,10 +72,22 @@ Applies to: all plugins with a sound source (not 2686VFX)
 - When saving, the name field holds only the name, and the extension is shown to its right
 - A "Channel label" column shows the label in each channel parameter file
 - Only the previews built the current way are kept, one per file
+- When saving, **clicking** a file in the list puts its name in the name field
+- When a search takes a while, "Searching" covers the list. The plugin no longer freezes while searching
 
 See [The file picker](/2686V-v4-Manual/en/guide/screen/#the-file-picker).
 
 Applies to: all plugins with a sound source (not 2686VFX)
+
+## The `*` on the preset name
+
+Changing a parameter puts a `*` in front of the preset name. It goes away when you save the preset or
+export a channel parameter file (in 2686VFX, the FX parameter file), and when the undo history becomes
+empty.
+
+See [unsaved changes](/2686V-v4-Manual/en/guide/screen/#the--on-the-preset-name--unsaved-changes).
+
+Applies to: all plugins (2686VFX shows it in the mini player and minimum views only)
 
 ## The operator wave "73 ★★ PSG/SSG"
 
@@ -277,6 +289,15 @@ Applies to: all plugins
 - While the file browser was building previews, the build process preview could be built with a
   different sound
 - The files that keep the file browser's previews kept growing in number
+- Pressing **Esc** while the file browser was building previews could crash the plugin. Closing the
+  plugin window partway could also leave the sound changed
+- Building previews in the file browser emptied the undo history
+- Previews in the file browser could be built from a sound that did not match the file. Previews built so
+  far are no longer used, so build them again
+- A change could not be undone for up to about half a second after it was made
+- Changes made one after another, or a tab switch and a change, could be undone together as one step
+- After changing the number of patterns, undo sometimes had to be pressed twice
+- After undo or redo, the pad and operator graphs kept showing the previous value
 - Writing out parameters could double the extension and make the file name longer
 - With many sections open, you could not always scroll to the very bottom
 - OPZX7's operator copy could not choose OP7 and OP8
